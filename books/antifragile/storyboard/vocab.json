@@ -1,0 +1,261 @@
+{
+  "icons": [
+    "crash",
+    "ledge",
+    "water",
+    "grave",
+    "medical",
+    "notes",
+    "phone",
+    "home",
+    "family",
+    "road",
+    "storm",
+    "star",
+    "heart",
+    "fire",
+    "tree",
+    "mask",
+    "mirror",
+    "key",
+    "law",
+    "photo",
+    "war",
+    "game",
+    "city",
+    "food",
+    "coin",
+    "door",
+    "lightbulb",
+    "puppeteer",
+    "chains",
+    "compass",
+    "boulder",
+    "crack",
+    "clock",
+    "balance",
+    "book",
+    "shield",
+    "trophy",
+    "hourglass",
+    "target",
+    "gift",
+    "inheritance",
+    "stampedPackage",
+    "stoneAndPebbles",
+    "porcelainCup",
+    "barbell",
+    "turkey",
+    "olivePress"
+  ],
+  "ownIcons": [
+    "stampedPackage",
+    "stoneAndPebbles",
+    "porcelainCup",
+    "barbell",
+    "turkey",
+    "olivePress"
+  ],
+  "sets": [
+    "office",
+    "street",
+    "room",
+    "library",
+    "cafe",
+    "hospital",
+    "court",
+    "forest",
+    "highway"
+  ],
+  "shots": [
+    "wide",
+    "medium",
+    "closeUp",
+    "twoShot",
+    "overShoulder",
+    "insert",
+    "split",
+    "silhouette",
+    "lowAngle",
+    "crowd",
+    "illustration",
+    "diorama",
+    "beforeAfter"
+  ],
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "worried",
+    "angry",
+    "smirk",
+    "blank",
+    "afraid"
+  ],
+  "actions": [
+    "idle",
+    "talk",
+    "point",
+    "celebrate",
+    "slump",
+    "think",
+    "walk",
+    "sit",
+    "hold",
+    "reach",
+    "offer",
+    "leave",
+    "flee",
+    "drink",
+    "lying",
+    "collapsed",
+    "falling",
+    "fighting",
+    "struggling",
+    "grabbing",
+    "place",
+    "take",
+    "embrace",
+    "lift",
+    "lifted",
+    "run",
+    "stop",
+    "chop",
+    "throw",
+    "sign"
+  ],
+  "holds": [
+    "book",
+    "phone",
+    "key",
+    "notes",
+    "letter",
+    "coin",
+    "cup",
+    "lightbulb",
+    "mask",
+    "photo",
+    "mirror",
+    "flower",
+    "compass",
+    "briefcase",
+    "shield",
+    "trophy",
+    "hourglass",
+    "target",
+    "magnifier",
+    "wallet",
+    "gift",
+    "cigarette",
+    "wrench",
+    "axe",
+    "shoe",
+    "pebble",
+    "ball",
+    "cash",
+    "pen"
+  ],
+  "cast": [
+    {
+      "key": "narrator",
+      "name": "Narrator",
+      "role": "the voice that frames each part; never staged as a person",
+      "look": "Off-screen narrator voice; a calm neutral presence, never a face."
+    },
+    {
+      "key": "everyman",
+      "name": "Everyman",
+      "role": "the ordinary person whose job, savings or health sits under a hidden shock: the corporate employee, the mid-level editor, the accountant-novelist",
+      "look": "A woman in her late 30s, average build, shoulder-length dark brown hair, grey cardigan over a white blouse, a lanyard badge, holding a stack of papers."
+    },
+    {
+      "key": "taleb",
+      "name": "The lifter",
+      "role": "the man at the barbell: Taleb's own body as the demonstration of overcompensation (330 lb to 335 lb)",
+      "look": "A broad, muscular man in his 50s, short grey-black hair, black sleeveless gym shirt, chalk on his hands, no necktie."
+    },
+    {
+      "key": "tony",
+      "name": "Fat Tony",
+      "role": "the trader who bets on shape, not prediction: $300,000 into $18 million in the 1991 oil bet; dies and leaves $20 million",
+      "look": "A very heavy man in his 50s, slicked black hair, charcoal pinstripe suit with an open collar, a gold chain, a smirk."
+    },
+    {
+      "key": "nero",
+      "name": "Nero Tulip",
+      "role": "the quiet reader who opens the envelope at the end of the book",
+      "look": "A lean man in his 40s, wavy dark hair, round glasses, rumpled tweed jacket over a blue shirt, holding a letter opener."
+    },
+    {
+      "key": "thales",
+      "name": "Thales",
+      "role": "the philosopher mocked for being poor who buys options on every olive press",
+      "look": "A thin ancient Greek man in his 50s, grey curly hair and beard, plain cream himation robe, sandals, holding a small bag of coins."
+    },
+    {
+      "key": "seneca",
+      "name": "Seneca",
+      "role": "the richest Stoic of Rome who rehearses poverty every day: the two-ended bar in one man",
+      "look": "An elderly Roman senator, white cropped hair, white toga with a purple band, stern lined face, holding a heel of stale bread."
+    },
+    {
+      "key": "king",
+      "name": "The king",
+      "role": "bound by a vow to crush his son with a stone; solves it with 1,000 pebbles",
+      "look": "A stern king in his 50s, dark beard, golden crown, deep red robe with fur trim."
+    },
+    {
+      "key": "son",
+      "name": "The prince",
+      "role": "the king's son lying under the pebbles, unharmed",
+      "look": "A teenage boy, short light-brown hair, plain linen tunic, wide frightened eyes."
+    },
+    {
+      "key": "grandmother",
+      "name": "The grandmother",
+      "role": "the frail widow in black who scolds armed militiamen in the Lebanese civil war",
+      "look": "A tiny elderly woman, white hair in a bun, black dress and black headscarf, one hand raised, finger pointing."
+    },
+    {
+      "key": "chef",
+      "name": "The chef",
+      "role": "the bistro owner whose bankruptcy feeds the next restaurant",
+      "look": "A man in his 40s, short black hair, tired eyes, white chef's jacket stained with sauce, an apron, a ladle in hand."
+    },
+    {
+      "key": "doctor",
+      "name": "The healer",
+      "role": "the doctor who needs to cut to be paid: iatrogenics, 389 children, the pop star's sleeping drug",
+      "look": "A middle-aged doctor, slicked grey hair, white coat, round glasses, a stethoscope, holding a scalpel."
+    },
+    {
+      "key": "child",
+      "name": "The child",
+      "role": "a child in the 1930s clinic chair with mouth open, one of the 389",
+      "look": "A small child about 7, short sandy hair, striped sweater, mouth open wide."
+    },
+    {
+      "key": "banker",
+      "name": "The executive",
+      "role": "the banker with all the upside and none of the downside: skin in the game, the $120 million bonus",
+      "look": "A man in his 50s, polished silver hair, navy three-piece suit, red tie, gold cufflinks, holding a thick envelope of cash."
+    },
+    {
+      "key": "builder",
+      "name": "The builder",
+      "role": "Hammurabi's builder whose life is the guarantee of the house",
+      "look": "A sturdy Babylonian craftsman in his 40s, black curly beard, plain brown tunic, dusty hands, a plumb line."
+    },
+    {
+      "key": "clerk",
+      "name": "The clerk",
+      "role": "the post-office clerk who stamps FRAGILE",
+      "look": "A man in his 30s, short dark hair, grey post-office shirt with a name badge, a rubber stamp in his fist."
+    }
+  ],
+  "inputs": {
+    "story-bible.json": "3721550b2466a2aadc58d179103f34f9ad27037661fcf4f2c39252cd23465e9a",
+    "motifs.json": "1e220444fb6383902c6654f79ef18afadb7ecdc0ca0348de2829644fd8fb514e"
+  }
+}

@@ -1,0 +1,2298 @@
+[
+ {
+  "i": 0,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "a built life and the random event",
+   "action": "a calm built world is hit by a storm flash",
+   "payoff": "the one problem the film solves"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-hook-built",
+    "mode": "scene",
+    "prompt": "a small tabletop world on a dark wooden desk: a toy house frame, a tiny shopfront and a jar of coins in a neat row, a dim window behind, still air, soft green lamp from camera-left, no people"
+   },
+   {
+    "id": "a1-hook-storm",
+    "mode": "scene",
+    "prompt": "the same dark wooden desk and tabletop world of a house frame, a shopfront and a coin jar, now lit by a white storm flash from the window, papers blown, a hard cold key from camera-right, no people"
+   }
+  ],
+  "hookPoster": {
+   "kicker": "ANTIFRAGILE",
+   "setup": "A shock is coming.",
+   "payoff": "What makes you better off?",
+   "beforeImage": "scenes/antifragile/a1-hook-built.png",
+   "afterImage": "scenes/antifragile/a1-hook-storm.png",
+   "beforeLabel": "Everything built",
+   "afterLabel": "The random event",
+   "changeAt": 120,
+   "revealMode": "wipe"
+  },
+  "explainedBy": "What is built sits calm, then the unpredictable event arrives: the film begins with the one problem, what could leave you better off when the shock hits.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "If the next shock cannot be predicted, what could make you better off when it hits?",
+   "concreteVisual": "A tidy desk-top world of a house frame, a shopfront and a coin jar wipes into the same desk flashed by a storm.",
+   "onScreenText": "A shock is coming. / What makes you better off?",
+   "relationToPrevious": "First beat: puts the problem on stage.",
+   "addedInformation": "The built world and the shock in one before/after."
+  }
+ },
+ {
+  "i": 1,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "a life, a business and savings",
+   "action": "three things are built in turn",
+   "payoff": "all of it waits for one random event"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-build-house",
+    "mode": "scene",
+    "prompt": "a half-built timber house frame at dusk with a ladder against it, warm work lamp from camera-left, hard shadows, no people"
+   },
+   {
+    "id": "a1-build-shop",
+    "mode": "scene",
+    "prompt": "a small shop front with its shutters half raised and a lit window, evening street, warm light from the doorway, no people"
+   },
+   {
+    "id": "a1-build-savings",
+    "mode": "scene",
+    "prompt": "a glass jar filling with coins on a kitchen counter beside a ledger, soft lamp from camera-right, no people"
+   }
+  ],
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "A life",
+     "image": "scenes/antifragile/a1-build-house.png",
+     "at": 10
+    },
+    {
+     "title": "A business",
+     "image": "scenes/antifragile/a1-build-shop.png",
+     "at": 80
+    },
+    {
+     "title": "Savings",
+     "image": "scenes/antifragile/a1-build-savings.png",
+     "at": 150
+    }
+   ]
+  },
+  "explainedBy": "Three things built in order: a life, a business, a jar of savings, each one something a random event could wipe out.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "You build a life, a business and savings, then wait for the random event that wipes it all out.",
+   "concreteVisual": "Three panels: a house frame, a shop front, a jar of coins.",
+   "onScreenText": "A life / A business / Savings",
+   "relationToPrevious": "From the question to the three things at stake.",
+   "addedInformation": "What exactly sits under the shock."
+  }
+ },
+ {
+  "i": 2,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the book taken apart",
+   "action": "a lens closes on loose chapters beside a book",
+   "payoff": "this is a dismantling, not a skim"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-book-apart",
+    "mode": "scene",
+    "prompt": "a thick hardcover book lying open on a green-baize desk, its chapters pulled out and fanned in neat loose stacks beside it, one brass lamp from camera-left, shallow depth, no people"
+   }
+  ],
+  "upClose": {
+   "image": "scenes/antifragile/a1-book-apart.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 2
+   },
+   "zoomAt": 50,
+   "lensLabel": "ONE TEXT",
+   "annotation": {
+    "headline": "Pulled apart.",
+    "detail": "Chapter by chapter.",
+    "side": "right"
+   }
+  },
+  "explainedBy": "The text itself, laid open with its chapters pulled out in stacks: the film dismantles one book.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The hosts are dismantling a single text that solves the problem.",
+   "concreteVisual": "A book open on a desk, chapters fanned in loose stacks, the lens closing in.",
+   "onScreenText": "ONE TEXT / Pulled apart.",
+   "relationToPrevious": "From the problem to the text that answers it.",
+   "addedInformation": "The book as an object being taken apart."
+  }
+ },
+ {
+  "i": 3,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "first premise to final scene",
+   "action": "the camera sweeps a desk from an open book to a sealed envelope",
+   "payoff": "the whole book, ending included"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-desk-span",
+    "mode": "scene",
+    "prompt": "a long dark mahogany desk seen from the side: a thick open book at the far left and a sealed thick cream envelope at the far right, a green banker lamp in the middle, wide eye-level 35mm, one soft key from the lamp, no people"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-desk-span.png",
+   "kenBurns": "panRight",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 430,
+     "cy": 600,
+     "rx": 220,
+     "label": "First premise",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 20
+    },
+    {
+     "cx": 1500,
+     "cy": 600,
+     "rx": 200,
+     "label": "Final scene",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 130
+    }
+   ],
+   "connectors": [
+    {
+     "from": 0,
+     "to": 1,
+     "verb": "to",
+     "at": 100
+    }
+   ]
+  },
+  "explainedBy": "A long desk with the book at one end and a sealed envelope at the other: first premise to final scene, ending included.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The analysis covers Antifragile by Taleb from its first premise to its final scene.",
+   "concreteVisual": "A long desk, an open book at the left, a sealed envelope at the right, both spotlit in turn.",
+   "onScreenText": "First premise / Final scene",
+   "relationToPrevious": "Names the book and its span.",
+   "addedInformation": "The span from opening to ending."
+  }
+ },
+ {
+  "i": 4,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "what a shock does to a thing",
+   "action": "a hairline-cracked vase beside a sapling that grows stronger",
+   "payoff": "whether a shock hurts it more than it helps"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-vase-crack",
+    "mode": "scene",
+    "prompt": "a thin glass vase on a shelf with a hairline crack and fine dust falling from a tremor, cold hard light from camera-left, dark ground, glass catching a pale highlight, clean edges, no people"
+   },
+   {
+    "id": "a1-sapling",
+    "mode": "scene",
+    "prompt": "a young green sapling bent in strong wind with fresh shoots at its base, low sun from camera-right, dark storm sky behind, light leaf against dark ground, no people"
+   }
+  ],
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "Hurt",
+     "tag": "a shock hits",
+     "image": "scenes/antifragile/a1-vase-crack.png",
+     "bullets": []
+    },
+    {
+     "heading": "Helped",
+     "tag": "a shock hits",
+     "image": "scenes/antifragile/a1-sapling.png",
+     "bullets": []
+    }
+   ]
+  },
+  "explainedBy": "Two things under the same shock: a cracked glass vase that is hurt, a bent sapling that grows stronger.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Afterwards you can tell whether a random shock hurts anything you own, build or do more than it helps.",
+   "concreteVisual": "A cracked glass vase beside a wind-bent sapling with new shoots.",
+   "onScreenText": "Hurt / Helped",
+   "relationToPrevious": "From the span of the book to the payoff for the viewer.",
+   "addedInformation": "The two outcomes the film will teach you to tell apart."
+  }
+ },
+ {
+  "i": 5,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the package on the counter",
+   "action": "the camera settles on a taped box",
+   "payoff": "part one begins with one box"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-counter-box",
+    "mode": "scene",
+    "prompt": "a brown cardboard box wrapped in thick clear tape on a cold steel post-office counter, a scale and an ink pad beside it, wide eye-level 35mm, cold overhead fluorescent from above, hard, no people"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-counter-box.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 600,
+     "rx": 260,
+     "label": "One package",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 40
+    }
+   ]
+  },
+  "explainedBy": "The taped brown box alone on a cold counter: part one starts with a single object.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A brown cardboard box sits wrapped in clear tape on a cold post office counter.",
+   "concreteVisual": "A taped box on a steel counter under cold light, circled.",
+   "onScreenText": "One package",
+   "relationToPrevious": "Opens the first part in its place.",
+   "addedInformation": "The place and the object everything turns on."
+  }
+ },
+ {
+  "i": 6,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "heroMoment": true,
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the clerk stamping the box",
+   "action": "a fist brings a heavy rubber stamp down on the box",
+   "payoff": "the red mark that says handle with care"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-counter-close",
+    "mode": "scene",
+    "prompt": "a close view of a cardboard box side on a steel counter, a red ink pad at the edge, one hard overhead cold light, shallow depth, empty of people"
+   },
+   {
+    "id": "a1-clerk-stamp",
+    "mode": "cutout",
+    "prompt": "a man in his 30s with short dark hair in a grey post-office shirt with a name badge, his fist raised high gripping a heavy wooden rubber stamp, upper body, hard side light"
+   }
+  ],
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a1-counter-close.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "closeUp",
+   "actors": [
+    {
+     "id": "clerk",
+     "image": "scenes/antifragile/a1-clerk-stamp.png",
+     "x": 1100,
+     "y": 660,
+     "height": 760,
+     "enter": "right",
+     "at": 10
+    }
+   ],
+   "props": [],
+   "focus": "clerk"
+  },
+  "explainedBy": "The clerk presses the stamp into red ink and slams it down onto the box: the deed that marks the package.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The clerk presses the stamp into red ink and slams it onto the side of the box.",
+   "concreteVisual": "The clerk with a raised heavy rubber stamp over a box and a red ink pad.",
+   "onScreenText": "none",
+   "relationToPrevious": "From the box at rest to the act that marks it.",
+   "addedInformation": "The stamp coming down."
+  }
+ },
+ {
+  "i": 7,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the red ink on the box",
+   "action": "the lens closes on the fresh stamp",
+   "payoff": "red ink means it hates volatility"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-stamp-red",
+    "mode": "scene",
+    "prompt": "a cardboard box side with a fresh red ink stamp showing a drawn wine glass icon and no letters, wet ink glistening, a rubber stamp lifting away at the top, hard overhead light, clean edges, no people"
+   }
+  ],
+  "upClose": {
+   "image": "scenes/antifragile/a1-stamp-red.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 2
+   },
+   "zoomAt": 40,
+   "lensLabel": "FRAGILE",
+   "annotation": {
+    "headline": "Wants a calm ride.",
+    "detail": "Dislikes volatility.",
+    "side": "right"
+   }
+  },
+  "explainedBy": "The wet red stamp with a wine glass on it, close up: red ink marks glass that wants calm.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The red ink means the glass inside dislikes volatility and demands tranquility.",
+   "concreteVisual": "A close view of the red stamp with a drawn wine glass on the box side.",
+   "onScreenText": "FRAGILE / Wants a calm ride.",
+   "relationToPrevious": "From the slam to what the mark means.",
+   "addedInformation": "The meaning of the mark."
+  }
+ },
+ {
+  "i": 8,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "a rough ride for a fragile box",
+   "action": "a pothole, a belt toss, then glass in pieces",
+   "payoff": "harm is guaranteed",
+   "mechanismSpec": {
+    "cause": "a pothole or a harsh toss",
+    "mechanism": [
+     "the truck hits the pothole",
+     "the sorter tosses it on the belt"
+    ],
+    "effect": "the glass shatters"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a1-pothole",
+    "mode": "scene",
+    "prompt": "a delivery truck wheel dropping into a pothole on a wet road, low wide angle, cold dawn light from camera-left, no people"
+   },
+   {
+    "id": "a1-sorter-belt",
+    "mode": "scene",
+    "prompt": "a cardboard box tossed through the air above a sorting-centre conveyor belt, cold overhead lights, hard, motion blur on the box, no people"
+   },
+   {
+    "id": "a1-glass-shards",
+    "mode": "scene",
+    "prompt": "an open cardboard box with sharp shards of broken glass inside on a steel floor, cold hard light from above, clean edges, no people"
+   }
+  ],
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "Pothole",
+     "image": "scenes/antifragile/a1-pothole.png",
+     "at": 10
+    },
+    {
+     "label": "Rough toss",
+     "image": "scenes/antifragile/a1-sorter-belt.png",
+     "at": 90
+    },
+    {
+     "label": "Shattered",
+     "image": "scenes/antifragile/a1-glass-shards.png",
+     "at": 170
+    }
+   ]
+  },
+  "explainedBy": "Each rough moment leads to the next: pothole, harsh toss, glass in pieces.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "If the truck hits a pothole or a sorter tosses it too harshly, the glass shatters.",
+   "concreteVisual": "Three pictures in order: wheel in a pothole, box thrown onto a belt, broken glass.",
+   "onScreenText": "Pothole / Rough toss / Shattered",
+   "relationToPrevious": "From the meaning of the mark to what a bump does to it.",
+   "addedInformation": "The chain from a bump to the harm."
+  }
+ },
+ {
+  "i": 9,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "the first and second state of the triad",
+   "action": "a glass box and an iron-anvil crate side by side",
+   "payoff": "fragile wants calm, robust does not care"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-glass-box",
+    "mode": "scene",
+    "prompt": "a cardboard box with a red wine glass stamp sitting alone on a smooth glossy counter, soft cold light from camera-left, clean edges, no people"
+   },
+   {
+    "id": "a1-anvil-crate",
+    "mode": "scene",
+    "prompt": "an open wooden crate holding a heavy black iron anvil on a steel counter, hard light from camera-right, clean edges, no people"
+   }
+  ],
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "Fragile",
+     "tag": "wants a smooth ride",
+     "image": "scenes/antifragile/a1-glass-box.png",
+     "bullets": []
+    },
+    {
+     "heading": "Robust",
+     "tag": "holds an iron anvil",
+     "image": "scenes/antifragile/a1-anvil-crate.png",
+     "bullets": []
+    }
+   ]
+  },
+  "explainedBy": "Two packages side by side: the glass box that needs a smooth ride and the crate with a heavy iron anvil.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The package that wants a smooth ride is the first state of the triad; the anvil package is the second.",
+   "concreteVisual": "A stamped glass box beside an open crate with an iron anvil.",
+   "onScreenText": "Fragile / Robust",
+   "relationToPrevious": "From the chain of harm to the two states.",
+   "addedInformation": "The first two states of the triad compared."
+  }
+ },
+ {
+  "i": 10,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the anvil crate and the pothole",
+   "action": "the crate rides over a pothole unmoved",
+   "payoff": "no stamp, because it does not care"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-anvil-road",
+    "mode": "scene",
+    "prompt": "a wooden crate with a black iron anvil in the bed of a delivery truck rolling over a pothole, a clean cardboard slip with no stamp on its side, low sun from camera-left, no people"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-anvil-road.png",
+   "kenBurns": "panLeft",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 760,
+     "cy": 560,
+     "rx": 230,
+     "label": "No stamp",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 30
+    },
+    {
+     "cx": 1380,
+     "cy": 760,
+     "rx": 190,
+     "label": "Pothole",
+     "labelPos": "bottom",
+     "tone": "danger",
+     "at": 100
+    }
+   ],
+   "connectors": [
+    {
+     "from": 1,
+     "to": 0,
+     "verb": "no effect",
+     "at": 140
+    }
+   ]
+  },
+  "explainedBy": "The anvil crate carries no stamp and rides over the pothole untouched.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The anvil package receives no stamp because it withstands the pothole.",
+   "concreteVisual": "An unstamped anvil crate in a truck bed above a pothole.",
+   "onScreenText": "No stamp / Pothole",
+   "relationToPrevious": "From the fragile box to the one that withstands the bump.",
+   "addedInformation": "The pothole that did nothing."
+  }
+ },
+ {
+  "i": 11,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the anvil crate sent and arrived",
+   "action": "the same crate at two ends of a journey",
+   "payoff": "exact same condition"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-crate-sent",
+    "mode": "scene",
+    "prompt": "a wooden crate with a black iron anvil on a loading dock at dawn, a worn road behind, low sun from camera-left, clean edges, no people"
+   },
+   {
+    "id": "a1-crate-arrived",
+    "mode": "scene",
+    "prompt": "the same wooden crate with a black iron anvil on a doorstep at dusk, unmarked and unchanged, low sun from camera-left, clean edges, no people"
+   }
+  ],
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 110,
+   "before": {
+    "image": "scenes/antifragile/a1-crate-sent.png",
+    "label": "Sent",
+    "headline": "Loading dock"
+   },
+   "after": {
+    "image": "scenes/antifragile/a1-crate-arrived.png",
+    "label": "Arrived",
+    "headline": "Same condition"
+   }
+  },
+  "explainedBy": "The crate at dispatch and at arrival, unchanged: robust means it comes out as it went in.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "It survives being dropped and arrives in the exact same condition it was sent.",
+   "concreteVisual": "One crate on a dock at dawn wiped into the same crate on a doorstep at dusk.",
+   "onScreenText": "Sent / Arrived",
+   "relationToPrevious": "The result of the bump: nothing changed.",
+   "addedInformation": "Before and after proving no change."
+  }
+ },
+ {
+  "i": 12,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "heroMoment": true,
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the green stamp that does not exist",
+   "action": "a glowing green stamp appears beside the red one",
+   "payoff": "a third kind of package"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-stamp-green",
+    "mode": "scene",
+    "prompt": "a rubber stamp and a pad of glowing impossible green ink on a dark steel counter beside a red ink pad, the green stamp faintly translucent, hard overhead light, shallow depth, no letters, no people"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-stamp-green.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 1100,
+     "cy": 560,
+     "rx": 240,
+     "label": "No such ink",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 40
+    },
+    {
+     "cx": 620,
+     "cy": 640,
+     "rx": 200,
+     "label": "Red: fragile",
+     "labelPos": "bottom",
+     "tone": "danger",
+     "at": 110
+    }
+   ]
+  },
+  "explainedBy": "A glowing green stamp next to the red one: the imagined third package that wants abuse.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Imagine a third package with a green stamp that does not exist in the English language.",
+   "concreteVisual": "A glowing green stamp and ink pad beside the red pad on a dark counter.",
+   "onScreenText": "No such ink / Red: fragile",
+   "relationToPrevious": "From the second state to the third.",
+   "addedInformation": "The impossible stamp as an object."
+  }
+ },
+ {
+  "i": 13,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "a package that wants abuse",
+   "action": "stamp it, drop it, then test the limit",
+   "payoff": "dropping is not the test"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-stamp-slam-green",
+    "mode": "scene",
+    "prompt": "a hand slamming a glowing green stamp onto a cardboard box, close, hard overhead light, motion blur on the hand, no letters, no people visible beyond the hand"
+   },
+   {
+    "id": "a1-box-drop",
+    "mode": "scene",
+    "prompt": "a cardboard box falling off a steel counter edge, mid-air, tilted, hard cold light from above, motion blur, no people"
+   },
+   {
+    "id": "a1-forklift-line",
+    "mode": "scene",
+    "prompt": "the front of a heavy yellow forklift lined up in a warehouse aisle pointing at a lone cardboard box on the floor, low hard light from camera-left, no people"
+   }
+  ],
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "Green stamp",
+     "image": "scenes/antifragile/a1-stamp-slam-green.png",
+     "at": 10
+    },
+    {
+     "title": "A drop",
+     "image": "scenes/antifragile/a1-box-drop.png",
+     "at": 80
+    },
+    {
+     "title": "Test the limit",
+     "image": "scenes/antifragile/a1-forklift-line.png",
+     "at": 150
+    }
+   ]
+  },
+  "explainedBy": "The wished-for package in order: stamped green, dropped, then pushed toward its limit.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A package that wants to be abused is not just dropped: the limit gets tested.",
+   "concreteVisual": "Three panels: a hand slamming the green stamp, a box falling, a forklift lined up on a box.",
+   "onScreenText": "Green stamp / A drop / Test the limit",
+   "relationToPrevious": "From the idea of the green stamp to testing it.",
+   "addedInformation": "The escalation from stamp to limit."
+  }
+ },
+ {
+  "i": 14,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the forklift test",
+   "action": "a forklift over a box becomes a heap of dust",
+   "payoff": "the limit is total ruin"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-forklift-over",
+    "mode": "scene",
+    "prompt": "a heavy yellow forklift rolling over a cardboard box in a warehouse aisle, low wide angle, hard light from camera-left, no people"
+   },
+   {
+    "id": "a1-box-dust",
+    "mode": "scene",
+    "prompt": "a flattened pile of cardboard and fine grey dust on a warehouse floor with tyre tracks across it, hard light from camera-left, empty of people"
+   }
+  ],
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 110,
+   "before": {
+    "image": "scenes/antifragile/a1-forklift-over.png",
+    "label": "The test",
+    "headline": "A 20-ton forklift"
+   },
+   "after": {
+    "image": "scenes/antifragile/a1-box-dust.png",
+    "label": "The limit",
+    "headline": "Total ruin"
+   }
+  },
+  "explainedBy": "The forklift over the box, then only dust: the limit of this property is total ruin, which cannot be a gain.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Backing a 20-ton forklift over the package crushes it to dust; the limit is total ruin.",
+   "concreteVisual": "A forklift over a box wipes diagonally into tyre tracks through grey dust.",
+   "onScreenText": "The test / The limit",
+   "relationToPrevious": "The test pushed all the way.",
+   "addedInformation": "Where abuse stops being a gain."
+  }
+ },
+ {
+  "i": 15,
+  "concept": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "auto",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "acute stress versus annihilation",
+   "action": "two spotlights ring the safe end and the ruin end of a balanced plank",
+   "payoff": "the gain needs a ceiling on the abuse"
+  },
+  "explainedBy": "A scale from acute stress to annihilation: the package gains only near the stress end, never at ruin.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "There is a ceiling to the abuse: the property needs acute stress, not annihilation.",
+   "concreteVisual": "A long balanced plank with a brass weight near one end; spotlights on \"Acute stress\" and \"Annihilation\".",
+   "onScreenText": "Acute stress / Annihilation",
+   "relationToPrevious": "From the forklift to the rule behind it.",
+   "addedInformation": "The ceiling on abuse as a scale."
+  },
+  "diagram": null,
+  "assetRequests": [
+   {
+    "id": "af-015-scale",
+    "mode": "scene",
+    "prompt": "a long wooden plank balanced across a smooth round stone, a small brass weight resting near the left end, soft warm light from camera-left, dark background, wide"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/af-015-scale.png",
+   "kenBurns": "panRight",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 520,
+     "cy": 640,
+     "rx": 260,
+     "ry": 160,
+     "label": "Acute stress",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 20
+    },
+    {
+     "cx": 1440,
+     "cy": 640,
+     "rx": 260,
+     "ry": 160,
+     "label": "Annihilation",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 90
+    }
+   ]
+  }
+ },
+ {
+  "i": 16,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Damocles at the feast",
+   "action": "a man sweats at a perfect table under a hanging blade",
+   "payoff": "a feast that cannot be enjoyed"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-banquet-blade",
+    "mode": "scene",
+    "prompt": "a lavish banquet table with roast, fruit and wine under a high ceiling, a long heavy sharpened blade hanging point-down on one single thin hair above an empty chair, warm candlelight from camera-left, deep shadow above, wide"
+   },
+   {
+    "id": "a1-damocles",
+    "mode": "cutout",
+    "prompt": "a man in a rich purple tunic seated stiff and sweating at a table, eyes fixed upward in terror, hands gripping the table edge, upper body, warm candlelight"
+   }
+  ],
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a1-banquet-blade.png",
+    "dim": 0.1,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "medium",
+   "actors": [
+    {
+     "id": "damocles",
+     "image": "scenes/antifragile/a1-damocles.png",
+     "x": 960,
+     "y": 700,
+     "height": 640,
+     "enter": "fade",
+     "at": 10
+    }
+   ],
+   "props": [],
+   "focus": "damocles"
+  },
+  "explainedBy": "Damocles at a perfect table, sweating, with a blade hanging over the chair behind him.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Damocles sits at a lavish banquet; the food is perfect and the wine flows, but he is sweating in terror.",
+   "concreteVisual": "A seated man sweating at a feast, a blade hanging over the empty chair behind.",
+   "onScreenText": "none",
+   "relationToPrevious": "From the third package to the first myth.",
+   "addedInformation": "The feast and the dread together."
+  }
+ },
+ {
+  "i": 17,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the hair holding the blade",
+   "action": "the lens closes on one thin hair",
+   "payoff": "a breeze is all it takes"
+  },
+  "upClose": {
+   "image": "scenes/antifragile/a1-banquet-blade.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.2,
+    "scale": 2.4
+   },
+   "zoomAt": 40,
+   "lensLabel": "ONE HAIR",
+   "annotation": {
+    "headline": "Held by almost nothing.",
+    "detail": "A cart passes.",
+    "side": "right"
+   }
+  },
+  "explainedBy": "A close-up of the single hair that holds the blade above the chair: the whole threat hangs on it.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The sword hangs by a single horse hair; a breeze or a passing cart could snap it.",
+   "concreteVisual": "The banquet picture with the lens closing on the thin hair above the blade.",
+   "onScreenText": "ONE HAIR / Held by almost nothing.",
+   "relationToPrevious": "Same banquet, closer on the threat.",
+   "addedInformation": "The thinness of the hair."
+  }
+ },
+ {
+  "i": 18,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the blade before and after it falls",
+   "action": "the blade hanging becomes the blade standing in the table",
+   "payoff": "fragile: maximum downside from a minor disturbance"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-blade-fallen",
+    "mode": "scene",
+    "prompt": "the same lavish banquet table with plates scattered, a long heavy blade now standing point-down in the table where the chair was, the empty chair knocked aside, warm candlelight from camera-left, deep shadow above, no people"
+   }
+  ],
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 90,
+   "before": {
+    "image": "scenes/antifragile/a1-banquet-blade.png",
+    "label": "Hanging",
+    "headline": "A minor tremor"
+   },
+   "after": {
+    "image": "scenes/antifragile/a1-blade-fallen.png",
+    "label": "Fallen",
+    "headline": "Maximum downside"
+   }
+  },
+  "explainedBy": "The blade hanging over the chair, then standing in the table where it fell: a tiny cause, the biggest loss.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The sword falls: Damocles is fragile, with maximum downside from a minor disturbance.",
+   "concreteVisual": "The blade hanging wipes into the blade planted in the table among scattered plates.",
+   "onScreenText": "Hanging / Fallen",
+   "relationToPrevious": "The payoff of the hair that held.",
+   "addedInformation": "The fall as before and after."
+  }
+ },
+ {
+  "i": 19,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "neonNight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the phoenix burning",
+   "action": "a bird turns to ash in flame",
+   "payoff": "it returns exactly as it was"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-phoenix-burn",
+    "mode": "scene",
+    "prompt": "a golden phoenix with a fanned tail wrapped in tall orange flames on a dark stone altar, sparks rising, light from the fire itself, hard orange against black ground, wide"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-phoenix-burn.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 520,
+     "rx": 260,
+     "label": "To ash",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 40
+    }
+   ]
+  },
+  "explainedBy": "The phoenix wrapped in flame on the altar: it burns completely down to ash.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The phoenix burns in fire, turning completely to ash.",
+   "concreteVisual": "A golden phoenix wrapped in tall flames, circled.",
+   "onScreenText": "To ash",
+   "relationToPrevious": "From the sword to the second myth.",
+   "addedInformation": "The burning as a picture."
+  }
+ },
+ {
+  "i": 20,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the ashes and the bird",
+   "action": "a swirl of ash becomes the same bird again",
+   "payoff": "resilient but identical"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-phoenix-ash",
+    "mode": "scene",
+    "prompt": "a heap of grey ash on a stone altar swirling upward in a spiral, pale morning light from camera-left, clean edges, empty of people"
+   },
+   {
+    "id": "a1-phoenix-risen",
+    "mode": "scene",
+    "prompt": "a golden phoenix with a fanned tail rising from grey ash on a stone altar, shaking dust off its wings, pale morning light from camera-left"
+   }
+  ],
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 100,
+   "before": {
+    "image": "scenes/antifragile/a1-phoenix-ash.png",
+    "label": "Ashes",
+    "headline": "A swirl of dust"
+   },
+   "after": {
+    "image": "scenes/antifragile/a1-phoenix-risen.png",
+    "label": "Risen",
+    "headline": "The same bird"
+   }
+  },
+  "explainedBy": "Ash swirls, then the same bird stands on the altar shaking off the dust: it comes back as it was.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The ashes swirl and the exact same bird rises, shaking off the dust; it is resilient.",
+   "concreteVisual": "A spiral of ash wipes into the golden bird rising from it.",
+   "onScreenText": "Ashes / Risen",
+   "relationToPrevious": "From the burning to the return.",
+   "addedInformation": "The return as before and after."
+  }
+ },
+ {
+  "i": 21,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "the phoenix before and after",
+   "action": "the same bird twice, identical",
+   "payoff": "robust, but it gained nothing"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "Before the fire",
+     "tag": "the bird",
+     "image": "scenes/antifragile/a1-phoenix-risen.png",
+     "bullets": []
+    },
+    {
+     "heading": "After the fire",
+     "tag": "the same bird",
+     "image": "scenes/antifragile/a1-phoenix-risen.png",
+     "bullets": []
+    }
+   ]
+  },
+  "explainedBy": "Two identical pictures of the bird: the fire changed nothing, so it is robust but gained nothing.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "It is robust, but identical: it gained nothing from the shock.",
+   "concreteVisual": "The same phoenix picture twice, side by side.",
+   "onScreenText": "Before the fire / After the fire",
+   "relationToPrevious": "Judges the return: no gain.",
+   "addedInformation": "Identical before and after."
+  }
+ },
+ {
+  "i": 22,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Hercules and the hydra",
+   "action": "a hero swings at a rearing many-necked beast",
+   "payoff": "the fight begins"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-swamp",
+    "mode": "scene",
+    "prompt": "a dark misty swamp with twisted trees and black water under a low green sky, cold light from camera-right, wide eye-level 35mm, empty of people"
+   },
+   {
+    "id": "a1-hercules",
+    "mode": "cutout",
+    "prompt": "a powerful bearded warrior in a lion-skin cloak raising a heavy bronze blade overhead in both hands, braced stance, upper body, hard side light"
+   },
+   {
+    "id": "a1-hydra",
+    "mode": "cutout",
+    "prompt": "a green scaled serpent beast with several long necks, one head rearing and hissing with open jaws, upper body, hard side light"
+   }
+  ],
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a1-swamp.png",
+    "dim": 0.15,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "twoShot",
+   "actors": [
+    {
+     "id": "hercules",
+     "image": "scenes/antifragile/a1-hercules.png",
+     "x": 560,
+     "y": 700,
+     "height": 640,
+     "enter": "left",
+     "at": 10
+    },
+    {
+     "id": "hydra",
+     "image": "scenes/antifragile/a1-hydra.png",
+     "x": 1380,
+     "y": 680,
+     "height": 760,
+     "flip": true,
+     "enter": "right",
+     "at": 30
+    }
+   ],
+   "props": [],
+   "focus": "hercules"
+  },
+  "explainedBy": "Hercules with his blade raised faces the rearing hydra in the swamp.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Hercules steps into the swamp to face the hydra, which hisses and rears; he swings his blade.",
+   "concreteVisual": "A warrior with a raised blade facing a many-necked beast in a misty swamp.",
+   "onScreenText": "none",
+   "relationToPrevious": "From the phoenix to the third myth.",
+   "addedInformation": "The two fighters in their place."
+  }
+ },
+ {
+  "i": 23,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "neonNight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the stump",
+   "action": "the lens closes on a neck stump splitting",
+   "payoff": "the cut starts something"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-stump-split",
+    "mode": "scene",
+    "prompt": "a scaly green neck stump in a dark swamp splitting open at the top into two glowing orange cracks, no blood, mist around, hard orange glow from inside, shallow depth, no people"
+   }
+  ],
+  "upClose": {
+   "image": "scenes/antifragile/a1-stump-split.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.45,
+    "scale": 2
+   },
+   "zoomAt": 40,
+   "lensLabel": "SPLITS",
+   "annotation": {
+    "headline": "Not an ending.",
+    "detail": "The stump opens.",
+    "side": "right"
+   }
+  },
+  "explainedBy": "The cut neck splits open at the top: the hydra does not die, something starts.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The head falls into the muck, but the stump instantly splits open.",
+   "concreteVisual": "A scaly neck stump splitting at the top with an orange glow.",
+   "onScreenText": "SPLITS / Not an ending.",
+   "relationToPrevious": "From the blow to its immediate result.",
+   "addedInformation": "The stump opening."
+  }
+ },
+ {
+  "i": 24,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "harm to the hydra",
+   "action": "one head, the cut, two heads",
+   "payoff": "the beast uses the damage",
+   "mechanismSpec": {
+    "cause": "a head is cut off",
+    "mechanism": [
+     "the stump splits open"
+    ],
+    "effect": "two heads grow back in its place"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a1-hydra-one",
+    "mode": "scene",
+    "prompt": "a green scaled serpent beast rearing with one head in a dark swamp, hard side light, wide"
+   },
+   {
+    "id": "a1-hydra-two",
+    "mode": "scene",
+    "prompt": "the same green scaled serpent beast rearing with two roaring heads where one was, bone and scale erupting, hard side light, wide"
+   }
+  ],
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "One head",
+     "image": "scenes/antifragile/a1-hydra-one.png",
+     "at": 10
+    },
+    {
+     "label": "The cut",
+     "image": "scenes/antifragile/a1-stump-split.png",
+     "at": 80
+    },
+    {
+     "label": "Two heads",
+     "image": "scenes/antifragile/a1-hydra-two.png",
+     "at": 160
+    }
+   ]
+  },
+  "explainedBy": "One head is cut, the stump splits, and two heads grow back: the damage becomes more.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Two new roaring heads grow back in place of the one; the hydra uses the damage.",
+   "concreteVisual": "Three pictures: one head, the split stump, two heads.",
+   "onScreenText": "One head / The cut / Two heads",
+   "relationToPrevious": "The result of the split.",
+   "addedInformation": "Harm turning into more."
+  }
+ },
+ {
+  "i": 25,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the steady job",
+   "action": "a calm worker sits with an anvil on her desk, a blade overhead",
+   "payoff": "she thinks she is the anvil but sits under the sword"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-office-blade",
+    "mode": "scene",
+    "prompt": "an open-plan office cubicle with a laptop and a heavy black iron anvil on the desk, a long heavy blade hanging point-down on one thin hair from the ceiling above the chair, cold fluorescent light from above, hard, wide"
+   },
+   {
+    "id": "a1-office-worker",
+    "mode": "cutout",
+    "prompt": "a woman in her late 30s with shoulder-length dark brown hair, grey cardigan over a white blouse and a lanyard badge, seated calmly and typing, upper body, cold light"
+   }
+  ],
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a1-office-blade.png",
+    "dim": 0.1,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "medium",
+   "actors": [
+    {
+     "id": "worker",
+     "image": "scenes/antifragile/a1-office-worker.png",
+     "x": 960,
+     "y": 720,
+     "height": 600,
+     "enter": "fade",
+     "at": 10
+    }
+   ],
+   "props": [],
+   "focus": "worker"
+  },
+  "explainedBy": "An office worker calmly at her desk beside an anvil while a blade hangs by a hair over her chair.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "People live as if they are the anvil when they are actually sitting under the sword, assuming a steady corporate job is robust.",
+   "concreteVisual": "A calm worker at a desk with an iron anvil on it, a blade hanging above her.",
+   "onScreenText": "none",
+   "relationToPrevious": "From the myths to the viewer's own life.",
+   "addedInformation": "The anvil they imagine and the sword they sit under."
+  }
+ },
+ {
+  "i": 26,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the supply chain",
+   "action": "a solid-looking warehouse with one weak link",
+   "payoff": "hidden fragilities"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-supply-chain",
+    "mode": "scene",
+    "prompt": "a vast warehouse of tall shelving packed with identical stacked cartons, one carton low in the stack with a visible hairline split at its corner, wide eye-level 35mm, cold overhead light, hard, empty of people"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-supply-chain.png",
+   "kenBurns": "panRight",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 640,
+     "cy": 420,
+     "rx": 260,
+     "label": "Looks solid",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 20
+    },
+    {
+     "cx": 1380,
+     "cy": 820,
+     "rx": 170,
+     "label": "Weak link",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 100
+    }
+   ],
+   "connectors": [
+    {
+     "from": 0,
+     "to": 1,
+     "verb": "rests on",
+     "at": 120
+    }
+   ]
+  },
+  "explainedBy": "A warehouse that looks solid with one carton at the base split along its corner: the hidden weakness.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "They assume the supply chain is robust but it is operating with hidden fragilities.",
+   "concreteVisual": "A packed warehouse with a split carton low in the stack, two spots circled.",
+   "onScreenText": "Looks solid / Weak link",
+   "relationToPrevious": "From the job to the supply chain.",
+   "addedInformation": "The hidden weak spot."
+  }
+ },
+ {
+  "i": 27,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "the stone",
+   "action": "a quarry yard at dawn with a boulder",
+   "payoff": "how harm accelerates"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-mason-yard",
+    "mode": "scene",
+    "prompt": "a stonemason yard at dawn with a huge rough grey boulder on a timber sled, chisels and hammers on a bench, pale low sun from camera-left, wide establishing shot, empty of people"
+   }
+  ],
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "bridge": true,
+   "image": "scenes/antifragile/a1-mason-yard.png",
+   "kicker": "THE MATH OF DAMAGE",
+   "title": "The Stone",
+   "subtitle": "How harm accelerates"
+  },
+  "explainedBy": "A bridge into the next part: the mason's yard with the boulder, the new part named on it briefly.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The triad maps the states but leaves the math of the damage; part two is the stone.",
+   "concreteVisual": "A dawn mason yard with a big rough boulder, the part named over it for under two seconds.",
+   "onScreenText": "The Stone / How harm accelerates",
+   "relationToPrevious": "Closes the triad, opens the stone part.",
+   "addedInformation": "A change of place and question."
+  }
+ },
+ {
+  "i": 28,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "heroMoment": true,
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the suspended stone",
+   "action": "a heavy rock hangs on a rope over a man",
+   "payoff": "a vow forces it to drop"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-stone-hanging",
+    "mode": "scene",
+    "prompt": "a massive grey boulder suspended on a thick rope from a dark beam above a bare stone floor, a man in a plain linen tunic lying calm and face-up far below it, low wide angle, hard light from camera-left, tonal step between pale stone and dark ground"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-stone-hanging.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "pin",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 340,
+     "rx": 260,
+     "label": "10 kg",
+     "labelPos": "right",
+     "tone": "danger",
+     "at": 30
+    }
+   ]
+  },
+  "explainedBy": "A huge stone hangs on a rope above a man lying on the floor: the weight over his chest.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A massive 10 kg rock is held suspended over a man's chest.",
+   "concreteVisual": "A boulder hanging by a rope from a beam over a man lying on the floor, weight marked.",
+   "onScreenText": "10 kg",
+   "relationToPrevious": "Opens the stone story with its threat.",
+   "addedInformation": "The weight over the body."
+  }
+ },
+ {
+  "i": 29,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the king and his son",
+   "action": "a king stands bound by a vow beside his frightened son",
+   "payoff": "a vow he cannot break"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-hall",
+    "mode": "scene",
+    "prompt": "a bare stone throne hall at night with tall dark columns and a single torch on the wall, warm torchlight from camera-left, wide eye-level 35mm, empty of people"
+   },
+   {
+    "id": "a1-king",
+    "mode": "cutout",
+    "prompt": "a stern king in his 50s with a dark beard, golden crown and deep red fur-trimmed robe, standing rigid with clenched fists, upper body, warm torchlight"
+   },
+   {
+    "id": "a1-prince",
+    "mode": "cutout",
+    "prompt": "a teenage boy with short light-brown hair in a plain linen tunic, wide frightened eyes, standing small, upper body, warm torchlight"
+   }
+  ],
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a1-hall.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "twoShot",
+   "actors": [
+    {
+     "id": "king",
+     "image": "scenes/antifragile/a1-king.png",
+     "x": 620,
+     "y": 700,
+     "height": 680,
+     "enter": "left",
+     "at": 10
+    },
+    {
+     "id": "prince",
+     "image": "scenes/antifragile/a1-prince.png",
+     "x": 1300,
+     "y": 740,
+     "height": 560,
+     "flip": true,
+     "enter": "right",
+     "at": 30
+    }
+   ],
+   "props": [],
+   "connectors": [
+    {
+     "from": {
+      "x": 800,
+      "y": 480
+     },
+     "to": {
+      "x": 1180,
+      "y": 520
+     },
+     "label": "bound to",
+     "at": 80
+    }
+   ],
+   "focus": "king"
+  },
+  "explainedBy": "The stern king and his frightened son face each other in the torchlit hall: he is bound to do something terrible to him.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A king is forced by an unbreakable vow to crush his own son with the stone.",
+   "concreteVisual": "A crowned king and a frightened boy in a torchlit hall, an arc between them.",
+   "onScreenText": "bound to",
+   "relationToPrevious": "From the stone to the people it threatens.",
+   "addedInformation": "Who is bound, and to whom."
+  }
+ },
+ {
+  "i": 30,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the king's solution",
+   "action": "the son frozen, the king walks to the mason, the mason takes up chisels",
+   "payoff": "the solution is geometric"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-prince-floor",
+    "mode": "scene",
+    "prompt": "a teenage boy in a plain linen tunic lying on his back on a bare stone floor with wide frightened eyes, a heavy grey boulder hanging high above on a rope, hard light from camera-left"
+   },
+   {
+    "id": "a1-king-walk",
+    "mode": "scene",
+    "prompt": "a stern bearded king in a golden crown and red fur robe walking across a dusty courtyard toward a stonemason yard, determined stride, low sun from camera-left, wide"
+   },
+   {
+    "id": "a1-mason-chisel",
+    "mode": "scene",
+    "prompt": "a stonemason in a leather apron swinging a hammer onto a chisel set against a huge rough grey boulder, stone chips flying, hard side light from camera-right"
+   }
+  ],
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "Terrified",
+     "image": "scenes/antifragile/a1-prince-floor.png",
+     "at": 10
+    },
+    {
+     "title": "A solution",
+     "image": "scenes/antifragile/a1-king-walk.png",
+     "at": 80
+    },
+    {
+     "title": "The mason",
+     "image": "scenes/antifragile/a1-mason-chisel.png",
+     "at": 150
+    }
+   ]
+  },
+  "explainedBy": "The son lies frozen, the king takes the stone to the mason, the mason starts chiselling: the solution starts to move.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The son lies terrified, but the king finds a geometric solution and takes his stone to a stonemason.",
+   "concreteVisual": "Three panels: the frightened son on the floor, the king striding to the yard, the mason chiselling the stone.",
+   "onScreenText": "Terrified / A solution / The mason",
+   "relationToPrevious": "From the vow to the way out.",
+   "addedInformation": "The way out in three steps."
+  }
+ },
+ {
+  "i": 31,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the stone broken into pebbles",
+   "action": "a single rock becomes a heap of small pebbles",
+   "payoff": "the same weight, in 1,000 pieces"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-stone-whole",
+    "mode": "scene",
+    "prompt": "one huge rough grey boulder on a timber sled in a stonemason yard, pale low sun from camera-left, clean edges, empty of people"
+   },
+   {
+    "id": "a1-pebble-heap",
+    "mode": "scene",
+    "prompt": "a wide heap of many small grey pebbles of equal size on a timber sled in a stonemason yard, chisels beside it, pale low sun from camera-left, clean edges, empty of people"
+   }
+  ],
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 110,
+   "before": {
+    "image": "scenes/antifragile/a1-stone-whole.png",
+    "label": "One rock",
+    "headline": "10 kg"
+   },
+   "after": {
+    "image": "scenes/antifragile/a1-pebble-heap.png",
+    "label": "1,000 pebbles",
+    "headline": "The same weight"
+   }
+  },
+  "explainedBy": "One boulder wipes into a heap of equal small pebbles: the hammers and chisels turn it into a thousand.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The mason breaks the 10 kg rock into 1,000 tiny pebbles of equal weight.",
+   "concreteVisual": "A big boulder wipes into a heap of identical small pebbles.",
+   "onScreenText": "One rock / 1,000 pebbles",
+   "relationToPrevious": "From the chiselling to its result.",
+   "addedInformation": "One stone became a thousand pebbles."
+  }
+ },
+ {
+  "i": 32,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the first pebble",
+   "action": "a hand lets a pebble fall onto a tunic chest",
+   "payoff": "it bounces off harmlessly"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-pebble-drop",
+    "mode": "scene",
+    "prompt": "a king's ringed hand above a plain linen tunic chest releasing one small grey pebble that bounces off the cloth, mid-bounce, low hard light from camera-left, shallow depth, no faces"
+   }
+  ],
+  "upClose": {
+   "image": "scenes/antifragile/a1-pebble-drop.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.55,
+    "scale": 2
+   },
+   "zoomAt": 50,
+   "lensLabel": "1",
+   "annotation": {
+    "headline": "Harmless.",
+    "detail": "It bounces off.",
+    "side": "right"
+   }
+  },
+  "explainedBy": "A hand lets one pebble fall on the tunic and it bounces off: the first drop does nothing.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The king drops the first pebble and it bounces off the son's chest harmlessly.",
+   "concreteVisual": "A ringed hand above a tunic, a pebble mid-bounce.",
+   "onScreenText": "1 / Harmless.",
+   "relationToPrevious": "From the heap to the first drop.",
+   "addedInformation": "The first drop in close-up."
+  }
+ },
+ {
+  "i": 33,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the pebbles dropping one by one",
+   "action": "the second, the third, then all thousand",
+   "payoff": "nothing happens however many"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-pile-2",
+    "mode": "scene",
+    "prompt": "two small grey pebbles resting on a plain linen tunic chest, a third falling, low hard light from camera-left, no faces"
+   },
+   {
+    "id": "a1-pile-3",
+    "mode": "scene",
+    "prompt": "a small scatter of grey pebbles on a linen tunic chest, more falling, hard light from camera-left, no faces"
+   },
+   {
+    "id": "a1-pile-all",
+    "mode": "scene",
+    "prompt": "a large heap of small grey pebbles covering a linen tunic and spilling to a stone floor, hard light from camera-left, no faces"
+   }
+  ],
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "The second",
+     "image": "scenes/antifragile/a1-pile-2.png",
+     "at": 10
+    },
+    {
+     "title": "The third",
+     "image": "scenes/antifragile/a1-pile-3.png",
+     "at": 70
+    },
+    {
+     "title": "All 1,000",
+     "image": "scenes/antifragile/a1-pile-all.png",
+     "at": 140
+    }
+   ]
+  },
+  "explainedBy": "The pile on the tunic grows panel by panel as each pebble lands: second, third, all thousand.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He drops the second, the third, and all 1,000 pebbles one by one.",
+   "concreteVisual": "Three panels of the pebble pile growing on a tunic.",
+   "onScreenText": "The second / The third / All 1,000",
+   "relationToPrevious": "The repeated drop.",
+   "addedInformation": "The accumulation of drops."
+  }
+ },
+ {
+  "i": 34,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "one boulder versus a thousand pebbles",
+   "action": "same weight, different harm",
+   "payoff": "harm bends: it is not a straight line"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "One boulder",
+     "tag": "10 kg",
+     "image": "scenes/antifragile/a1-stone-whole.png",
+     "bullets": []
+    },
+    {
+     "heading": "1,000 pebbles",
+     "tag": "10 kg",
+     "image": "scenes/antifragile/a1-pebble-heap.png",
+     "bullets": []
+    }
+   ]
+  },
+  "explainedBy": "The boulder and the heap side by side, both tagged 10 kg: the weight is identical, the harm is not.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Dropping 1,000 pebbles would cause the same damage as one boulder if harm were a straight line, but the weight is identical and the son is unscratched.",
+   "concreteVisual": "The boulder beside the pebble heap, both labelled 10 kg.",
+   "onScreenText": "One boulder / 1,000 pebbles / 10 kg",
+   "relationToPrevious": "Compares the two drops.",
+   "addedInformation": "Same weight, different harm."
+  }
+ },
+ {
+  "i": 35,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a 1 ft wall jumped 30 times",
+   "action": "a man lands softly again and again",
+   "payoff": "knees absorb it perfectly"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-low-wall",
+    "mode": "scene",
+    "prompt": "a man's legs in grey trousers and trainers landing softly from a knee-high concrete wall onto a dirt yard, knees bending easily, low warm sun from camera-left, shallow depth, no face"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-low-wall.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 560,
+     "rx": 260,
+     "label": "Knees absorb it",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 40
+    }
+   ],
+   "stickers": [
+    {
+     "title": "1 ft x 30",
+     "subtitle": "small jumps",
+     "icon": "spark",
+     "x": 1480,
+     "y": 820,
+     "rot": -3,
+     "tone": "accent",
+     "at": 90
+    }
+   ]
+  },
+  "explainedBy": "Legs landing easily from a knee-high wall, again and again: thirty small jumps, each absorbed.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "You jump off a 1 ft wall 30 times and your knees absorb the impact perfectly.",
+   "concreteVisual": "Legs landing softly off a low wall with a sticker 1 ft x 30.",
+   "onScreenText": "Knees absorb it / 1 ft x 30",
+   "relationToPrevious": "From the nonlinear claim to the first example.",
+   "addedInformation": "Many small shocks absorbed."
+  }
+ },
+ {
+  "i": 36,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "thirty small jumps versus one big one",
+   "action": "a low wall becomes a tall one",
+   "payoff": "the harm is nonlinear"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-tall-wall",
+    "mode": "scene",
+    "prompt": "a tall bare concrete wall thirty feet high seen from the foot, a small figure far above on the top edge against a pale sky, low wide angle, hard light from camera-left"
+   }
+  ],
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 110,
+   "before": {
+    "image": "scenes/antifragile/a1-low-wall.png",
+    "label": "1 ft, 30 times",
+    "headline": "Absorbed"
+   },
+   "after": {
+    "image": "scenes/antifragile/a1-tall-wall.png",
+    "label": "30 ft, once",
+    "headline": "A hospital trip"
+   }
+  },
+  "explainedBy": "The low wall jumped thirty times, then a wall thirty feet high jumped once: the same total, a different result.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "You jump off a 30 ft wall once, you shatter your legs and go to the hospital; the harm is nonlinear.",
+   "concreteVisual": "Legs on a low wall wipe into a tall wall with a small figure on top.",
+   "onScreenText": "1 ft, 30 times / 30 ft, once",
+   "relationToPrevious": "Contrasts the small repeated jump with one big one.",
+   "addedInformation": "The same total, different harm."
+  }
+ },
+ {
+  "i": 37,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the European highway",
+   "action": "a packed road at 90% capacity",
+   "payoff": "fragility is accelerating sensitivity to a concentrated shock"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-highway-full",
+    "mode": "scene",
+    "prompt": "a long curved concrete overpass above a ribbon of road, tiny pale cars as dots below, soft golden afternoon light from camera-left, wide, calm"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-highway-full.png",
+   "kenBurns": "panRight",
+   "markerStyle": "bracket",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 640,
+     "rx": 420,
+     "ry": 200,
+     "label": "90% capacity",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 40
+    }
+   ]
+  },
+  "explainedBy": "A packed European highway moving smoothly at 90% capacity: the shape of a system that cannot take a sudden extra shock.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Fragility is accelerating sensitivity to a single concentrated shock, seen on a highway at 90% capacity.",
+   "concreteVisual": "A packed multi-lane highway bracketed with 90% capacity.",
+   "onScreenText": "90% capacity",
+   "relationToPrevious": "From the walls to the system.",
+   "addedInformation": "The system that looks efficient."
+  }
+ },
+ {
+  "i": 38,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the central planners",
+   "action": "two people look at smooth traffic on a wall of screens",
+   "payoff": "they celebrate their efficiency"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-control-room",
+    "mode": "scene",
+    "prompt": "a dim room with a wall of green glowing screens and an empty chair at a console, cold green glow from camera-front, wide"
+   },
+   {
+    "id": "a1-planner-a",
+    "mode": "cutout",
+    "prompt": "a man in his 50s in a grey suit and tie, a satisfied smile, arms folded, upper body, cold screen light"
+   },
+   {
+    "id": "a1-planner-b",
+    "mode": "cutout",
+    "prompt": "a woman in her 40s in a navy blazer, smiling and nodding with a tablet, upper body, cold screen light"
+   }
+  ],
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a1-control-room.png",
+    "dim": 0.2,
+    "kenBurns": "pullOut"
+   },
+   "shotScale": "twoShot",
+   "actors": [
+    {
+     "id": "planner-a",
+     "image": "scenes/antifragile/a1-planner-a.png",
+     "x": 640,
+     "y": 720,
+     "height": 600,
+     "enter": "left",
+     "at": 10
+    },
+    {
+     "id": "planner-b",
+     "image": "scenes/antifragile/a1-planner-b.png",
+     "x": 1300,
+     "y": 720,
+     "height": 580,
+     "flip": true,
+     "enter": "right",
+     "at": 30
+    }
+   ],
+   "props": [],
+   "focus": "planner-a"
+  },
+  "explainedBy": "Two planners smiling before a wall of green screens showing smooth traffic: they celebrate their efficiency.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The traffic moves smoothly and the central planners celebrate their efficiency.",
+   "concreteVisual": "Two smiling planners in front of monitors of smooth traffic.",
+   "onScreenText": "none",
+   "relationToPrevious": "From the road to the people who run it.",
+   "addedInformation": "The planners' satisfaction."
+  }
+ },
+ {
+  "i": 39,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "data-proof",
+   "subject": "the planners' arithmetic",
+   "action": "a 5% rise in cars beside a guessed 5% drop in speed",
+   "payoff": "a linear guess"
+  },
+  "statSlam": {
+   "kicker": "THE PLANNERS' GUESS",
+   "value": "+5%",
+   "label": "more cars",
+   "note": "They expect 5% slower.",
+   "bars": [
+    {
+     "label": "More cars",
+     "value": 0.05,
+     "text": "5%",
+     "at": 20
+    },
+    {
+     "label": "Speed lost, their guess",
+     "value": 0.05,
+     "text": "5%",
+     "at": 90
+    }
+   ]
+  },
+  "explainedBy": "Two matching small bars: the planners assume 5% more cars costs exactly 5% of speed.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Five percent more cars enter, and the planners think a 5% rise in volume equals a 5% decrease in speed.",
+   "concreteVisual": "Two equal short bars, more cars and their guessed speed loss.",
+   "onScreenText": "+5% / more cars / Their guess",
+   "relationToPrevious": "From their pride to their arithmetic.",
+   "addedInformation": "The linear guess as equal bars."
+  }
+ },
+ {
+  "i": 40,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the first brake tap",
+   "action": "one red light, then the car behind brakes harder",
+   "payoff": "the shock grows as it passes back"
+  },
+  "assetRequests": [
+   {
+    "id": "a1-brake-lights",
+    "mode": "scene",
+    "prompt": "two small red glowing lamps on a dark empty road at dusk, the left one faint and the right one much brighter, low close view, hard red light"
+   }
+  ],
+  "annotatedScene": {
+   "image": "scenes/antifragile/a1-brake-lights.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 760,
+     "cy": 560,
+     "rx": 180,
+     "label": "Car ahead taps its brakes",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 30
+    },
+    {
+     "cx": 1260,
+     "cy": 600,
+     "rx": 220,
+     "label": "Car behind brakes harder",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 110
+    }
+   ],
+   "connectors": [
+    {
+     "from": 0,
+     "to": 1,
+     "verb": "so",
+     "at": 90
+    }
+   ]
+  },
+  "explainedBy": "A faint brake light on the car ahead, a stronger one on the car behind: each driver brakes harder than the one before.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "One driver taps his brakes and the car behind him brakes harder.",
+   "concreteVisual": "Two red brake lamps on a dark road, a faint one ringed \"Car ahead taps its brakes\" and a brighter one \"Car behind brakes harder\", linked by \"so\".",
+   "onScreenText": "Car ahead taps its brakes / Car behind brakes harder",
+   "relationToPrevious": "It doesn't: the break in the planners' math.",
+   "addedInformation": "The amplification step."
+  }
+ },
+ {
+  "i": 41,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "the shock wave",
+   "action": "a tap turns into a wave that stops the whole road",
+   "payoff": "the system has zero slack",
+   "mechanismSpec": {
+    "cause": "one driver taps the brakes",
+    "mechanism": [
+     "the brake lights spread backward"
+    ],
+    "effect": "the highway stops completely"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a1-wave-back",
+    "mode": "scene",
+    "prompt": "a long dark road at dusk seen from above, rows of small red lights glowing along it and fading into the distance, wide"
+   },
+   {
+    "id": "a1-gridlock",
+    "mode": "scene",
+    "prompt": "a night road seen from high above, a long dense strip of small warm lights packed along the lanes, wide"
+   }
+  ],
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "One tap",
+     "image": "scenes/antifragile/a1-brake-lights.png",
+     "at": 10
+    },
+    {
+     "label": "A wave back",
+     "image": "scenes/antifragile/a1-wave-back.png",
+     "at": 90
+    },
+    {
+     "label": "Dead stop",
+     "image": "scenes/antifragile/a1-gridlock.png",
+     "at": 170
+    }
+   ]
+  },
+  "explainedBy": "A single tap, a wave of red lights running backward, then a stopped road: a system with no slack.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A shock wave travels backward through the packed vehicles and the highway grinds to gridlock: zero slack.",
+   "concreteVisual": "Three pictures: one brake light, a wave of red lights, a gridlocked highway.",
+   "onScreenText": "One tap / A wave back / Dead stop",
+   "relationToPrevious": "From the amplified brake to the whole road.",
+   "addedInformation": "The wave from tap to standstill."
+  }
+ }
+]

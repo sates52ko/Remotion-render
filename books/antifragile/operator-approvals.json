@@ -1,0 +1,25 @@
+{
+  "note": "operator approvals for routine production work (preview-state.js approve). Append-only. A record matches only its attempt (engine, pin, audio, VTT). Quality debt, render, upload, publish and cleanup are NEVER recorded here.",
+  "approvals": [
+    {
+      "id": "appr-1",
+      "at": "2026-12-15T07:19:28.273Z",
+      "by": "savas",
+      "book": "antifragile",
+      "words": "uygun devam et",
+      "scope": "lookdev",
+      "attempt": {
+        "engine": "antidote",
+        "productionBase": "c8975244fc1f5c7c02e18fa227d44b6781f81e92",
+        "productionStartAt": "2026-12-14T16:15:45.121Z",
+        "audioSha256": "d888a4f27435e55c5a4fb69975e07ecfb900458e2127e7591c6349c6728f6818",
+        "vttSha256": "4fa7df76efa8a2ce840af9a2743c78d6789b233f94feff1f787ba52593225682"
+      },
+      "limits": {
+        "specSha256": "fe1e4ef79f540f42db9b727f3177094859ed42bc833df6e50edb4208d2b453da",
+        "reportSha256": "db56ee000de9eb98f721e476d9944f4ed4cc00ea97bbc957b63d10ac7d22cd72"
+      },
+      "used": []
+    }
+  ]
+}

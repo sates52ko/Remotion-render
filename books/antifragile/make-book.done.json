@@ -1,0 +1,36 @@
+{
+  "status": "done",
+  "startedAt": "2026-12-15T09:50:06.718Z",
+  "at": "2026-12-15T09:52:44.939Z",
+  "config": "config.antidote.json",
+  "configSha256": "366291abfaa7e7ee4bfa3a3a254362c246b3c6e003a3ae84870ba9716d1d77d5",
+  "inputs": {
+    "storyboard": {
+      "path": "books/antifragile/art.json",
+      "sha256": "fcdb013561f47ce13682f94bb8527b2a2636600e88f146f396fa02478117df47"
+    },
+    "storyBible": {
+      "path": "books/antifragile/story-bible.json",
+      "sha256": "3721550b2466a2aadc58d179103f34f9ad27037661fcf4f2c39252cd23465e9a"
+    },
+    "motifs": {
+      "path": "books/antifragile/motifs.json",
+      "sha256": "1e220444fb6383902c6654f79ef18afadb7ecdc0ca0348de2829644fd8fb514e"
+    },
+    "vtt": {
+      "path": "public/captions/antifragile.vtt",
+      "sha256": "4fa7df76efa8a2ce840af9a2743c78d6789b233f94feff1f787ba52593225682"
+    },
+    "audio": {
+      "path": "public/audio/antifragile.mp3",
+      "sha256": "d888a4f27435e55c5a4fb69975e07ecfb900458e2127e7591c6349c6728f6818"
+    },
+    "singleRelation": {
+      "path": "books/antifragile/single-relation/active.json",
+      "sha256": null
+    }
+  },
+  "head": "c8975244fc1f5c7c02e18fa227d44b6781f81e92",
+  "previewOnly": true,
+  "skipPack": true
+}

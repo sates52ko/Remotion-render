@@ -1,0 +1,362 @@
+[
+  {
+    "id": "hook",
+    "role": "hookPoster",
+    "scene": {
+      "durationFrames": 171,
+      "shotScale": "wide",
+      "lighting": "noirSpotlight",
+      "hud": {
+        "hidden": true
+      },
+      "hookPoster": {
+        "kicker": "ANTIFRAGILE",
+        "setup": "What most people believe about this book",
+        "payoff": "Antifragile just means resilient?",
+        "payoffCue": "resilient",
+        "changeCue": "resilient",
+        "beforeImage": "scenes/antifragile/lookdev-hook-one-box.png",
+        "afterImage": "scenes/antifragile/lookdev-hook-two-boxes.png",
+        "beforeLabel": "ROBUST",
+        "afterLabel": "ANTIFRAGILE",
+        "anomalyBadge": "Not the same thing",
+        "revealMode": "wipe",
+        "tone": "accent"
+      }
+    },
+    "assetRequests": [
+      {
+        "id": "lookdev-hook-one-box",
+        "mode": "scene",
+        "prompt": "A sealed brown cardboard shipping box with a red stamp glyph of a wine glass on its side, sitting on a cold steel post-office counter, single hard overhead light, dark green shadows, empty of people"
+      },
+      {
+        "id": "lookdev-hook-two-boxes",
+        "mode": "scene",
+        "prompt": "Two brown cardboard shipping boxes on a steel post-office counter, one with a red wine glass stamp and one with a green upward arrow stamp, hard overhead light, dark green shadows, empty of people"
+      }
+    ]
+  },
+  {
+    "id": "tony-stage",
+    "role": "cutoutStage",
+    "scene": {
+      "durationFrames": 210,
+      "shotScale": "twoShot",
+      "lighting": "noirSpotlight",
+      "cutoutStage": {
+        "backdrop": {
+          "image": "scenes/antifragile/lookdev-trading-room.png",
+          "dim": 0.25,
+          "kenBurns": "pushIn"
+        },
+        "banner": {
+          "text": "SHAPE, NOT FORECAST",
+          "at": 10
+        },
+        "actors": [
+          {
+            "id": "tony",
+            "image": "scenes/antifragile/lookdev-tony.png",
+            "x": 620,
+            "y": 760,
+            "height": 760,
+            "enter": "left",
+            "at": 0,
+            "plane": "mid",
+            "action": "calm",
+            "says": {
+              "text": "I just need the right shape.",
+              "at": 40,
+              "side": "right",
+              "tone": "accent"
+            }
+          },
+          {
+            "id": "analyst",
+            "image": "scenes/antifragile/lookdev-analyst.png",
+            "x": 1300,
+            "y": 760,
+            "height": 720,
+            "flip": true,
+            "enter": "right",
+            "at": 10,
+            "plane": "mid",
+            "action": "overwhelmed"
+          }
+        ],
+        "props": [],
+        "callout": "Capped loss, open upside",
+        "calloutAt": 80,
+        "shotScale": "twoShot",
+        "focus": "tony"
+      }
+    },
+    "assetRequests": [
+      {
+        "id": "lookdev-trading-room",
+        "mode": "scene",
+        "prompt": "An empty 1991 commodities trading room at dusk, rows of desks with glowing green lamps, a steel oil barrel by the window, anamorphic cinema frame, no people"
+      },
+      {
+        "id": "lookdev-tony",
+        "mode": "cutout",
+        "prompt": "Full-body fictional character: a very heavy man in his 50s with slicked black hair, charcoal pinstripe suit, open collar, gold chain, calm smirk, standing relaxed, painterly cinema style"
+      },
+      {
+        "id": "lookdev-analyst",
+        "mode": "cutout",
+        "prompt": "Full-body fictional character: a thin anxious analyst in his 30s with round glasses, grey suit, clutching a stack of printed charts against his chest, painterly cinema style"
+      }
+    ]
+  },
+  {
+    "id": "barbell",
+    "role": "annotatedScene",
+    "scene": {
+      "durationFrames": 210,
+      "shotScale": "wide",
+      "lighting": "starkContrast",
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-barbell.png",
+        "kenBurns": "pushIn",
+        "framing": "fullBleed",
+        "markerStyle": "spotlightMask",
+        "spotlights": [
+          {
+            "cx": 430,
+            "cy": 540,
+            "rx": 210,
+            "label": "Safe end",
+            "labelPos": "top",
+            "tone": "accent",
+            "at": 20
+          },
+          {
+            "cx": 1490,
+            "cy": 540,
+            "rx": 210,
+            "label": "Wild end",
+            "labelPos": "top",
+            "tone": "accent",
+            "at": 70
+          },
+          {
+            "cx": 960,
+            "cy": 545,
+            "rx": 230,
+            "ry": 90,
+            "label": "Nothing in the middle",
+            "labelPos": "bottom",
+            "tone": "danger",
+            "at": 120
+          }
+        ]
+      }
+    },
+    "assetRequests": [
+      {
+        "id": "lookdev-barbell",
+        "mode": "scene",
+        "prompt": "A steel barbell resting on a rubber gym floor with heavy iron plates only at both far ends and a bare bar in the middle, bare concrete wall, one harsh side light, wide anamorphic framing, empty of people"
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "role": "annotatedScene2",
+    "scene": {
+      "durationFrames": 210,
+      "shotScale": "medium",
+      "lighting": "warmDaylight",
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-turkey.png",
+        "kenBurns": "pullOut",
+        "framing": "fullBleed",
+        "markerStyle": "circle",
+        "spotlights": [
+          {
+            "cx": 780,
+            "cy": 560,
+            "rx": 200,
+            "label": "Day 1,000: safest day",
+            "labelPos": "top",
+            "tone": "positive",
+            "at": 20
+          },
+          {
+            "cx": 1330,
+            "cy": 620,
+            "rx": 170,
+            "label": "The farmer's grain",
+            "labelPos": "right",
+            "tone": "danger",
+            "at": 90
+          }
+        ],
+        "connectors": [
+          {
+            "from": 1,
+            "to": 0,
+            "verb": "holds the option",
+            "tone": "danger",
+            "at": 130
+          }
+        ]
+      }
+    },
+    "assetRequests": [
+      {
+        "id": "lookdev-turkey",
+        "mode": "scene",
+        "prompt": "A plump brown turkey standing in a sunny farmyard beside a tin bowl of golden grain, a red barn and a wooden fence behind it, calm golden hour light, painterly cinematic"
+      }
+    ]
+  },
+  {
+    "id": "healer",
+    "role": "editorialSpread",
+    "scene": {
+      "durationFrames": 210,
+      "shotScale": "medium",
+      "lighting": "coldFluorescent",
+      "editorialSpread": {
+        "image": "scenes/antifragile/lookdev-clinic.png",
+        "mediaSide": "left",
+        "kicker": "PART 6",
+        "headline": "The healer's hand",
+        "quote": "The doctor needs to cut to get paid.",
+        "points": [
+          {
+            "label": "389 children",
+            "detail": "1930s New York clinic",
+            "at": 30
+          },
+          {
+            "label": "174, then 99, then 52",
+            "detail": "each new doctor finds new tonsils to cut",
+            "at": 70,
+            "tone": "accent"
+          }
+        ],
+        "attribution": "Antifragile, Part 6"
+      }
+    },
+    "assetRequests": [
+      {
+        "id": "lookdev-clinic",
+        "mode": "scene",
+        "prompt": "A 1930s clinic examination room: an empty leather examination chair under a bright round lamp, a tray of steel instruments, tiled wall, cold light, empty of people"
+      }
+    ]
+  },
+  {
+    "id": "convexity",
+    "role": "diagram",
+    "scene": {
+      "durationFrames": 240,
+      "shotScale": "wide",
+      "lighting": "auto",
+      "diagram": {
+        "type": "spectrum",
+        "title": "Which way does the payoff bend?",
+        "labels": [
+          "Concave: gains capped, loss open",
+          "Convex: loss capped, gains open"
+        ],
+        "values": [
+          0.85
+        ],
+        "at": 20
+      }
+    }
+  },
+  {
+    "id": "fat-tony-bet",
+    "role": "heroMoment",
+    "scene": {
+      "durationFrames": 240,
+      "shotScale": "closeUp",
+      "lighting": "noirSpotlight",
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-oil.png",
+        "kenBurns": "pushIn",
+        "framing": "fullBleed",
+        "markerStyle": "pin",
+        "spotlights": [
+          {
+            "cx": 650,
+            "cy": 560,
+            "rx": 210,
+            "label": "Maximum loss: $300,000",
+            "labelPos": "top",
+            "tone": "danger",
+            "at": 20
+          },
+          {
+            "cx": 1350,
+            "cy": 480,
+            "rx": 240,
+            "label": "Upside: open",
+            "labelPos": "top",
+            "tone": "positive",
+            "at": 90
+          }
+        ],
+        "stickers": [
+          {
+            "title": "$300,000 → $18 million",
+            "subtitle": "January 1991",
+            "icon": "spark",
+            "x": 1450,
+            "y": 820,
+            "rot": -3,
+            "tone": "accent",
+            "at": 140
+          }
+        ]
+      }
+    },
+    "assetRequests": [
+      {
+        "id": "lookdev-oil",
+        "mode": "scene",
+        "prompt": "A steel oil barrel beside a folded paper sheet on a dark desk, a blurred trading board glowing orange behind, 1991 mood, anamorphic cinema frame, empty of people"
+      }
+    ]
+  },
+  {
+    "id": "thumb",
+    "role": "thumbnail",
+    "scene": {
+      "durationFrames": 150,
+      "shotScale": "closeUp",
+      "lighting": "noirSpotlight",
+      "thumbnailHero": true,
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-cup.png",
+        "kenBurns": "none",
+        "framing": "fullBleed",
+        "markerStyle": "circle",
+        "spotlights": [
+          {
+            "cx": 960,
+            "cy": 560,
+            "rx": 260,
+            "label": "Fragile",
+            "labelPos": "top",
+            "tone": "danger",
+            "at": 0
+          }
+        ]
+      }
+    },
+    "assetRequests": [
+      {
+        "id": "lookdev-cup",
+        "mode": "scene",
+        "prompt": "A single white porcelain coffee cup on a wooden table that is shaking, a hairline crack running down the cup, dark phthalo green background, hard rim light, cadmium orange glow behind, empty of people"
+      }
+    ]
+  }
+]

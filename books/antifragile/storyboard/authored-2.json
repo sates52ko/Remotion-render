@@ -1,0 +1,2389 @@
+[
+ {
+  "i": 42,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-airport-floor",
+    "mode": "scene",
+    "prompt": "wide eye-level 35mm shot of an airport concourse at night, rows of travellers asleep on the floor beside suitcases, a dark departures board far back, cold overhead tube light from above, hard; the sleepers are pale against the dark floor, grimy tile edges"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the packed airport schedule",
+   "action": "one delay cascades into travellers sleeping on terminal floors",
+   "payoff": "redundancy stripped out means one small delay breaks everything"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-airport-floor.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 700,
+     "cy": 640,
+     "rx": 210,
+     "label": "One 10-minute delay",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 92
+    },
+    {
+     "cx": 1300,
+     "cy": 700,
+     "rx": 260,
+     "label": "Thousands on the floor",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 239
+    }
+   ]
+  },
+  "explainedBy": "A schedule with no slack turns a 10-minute delay into thousands sleeping on the terminal floor",
+  "storyboard": {
+   "claim": "Efficiency without redundancy makes the whole airport fragile.",
+   "concreteVisual": "A night concourse with travellers asleep on the floor; one circle on the first sleeper, a second on the wide rows.",
+   "onScreenText": "One 10-minute delay / Thousands on the floor",
+   "relationToPrevious": "Moves from the gridlocked highway to a second system with zero slack.",
+   "addedInformation": "Shows the cost of the cascade as people on the floor."
+  }
+ },
+ {
+  "i": 43,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "assetRequests": [
+   {
+    "id": "c2-stone-overhead",
+    "mode": "scene",
+    "prompt": "low angle looking up at a grey ten-kilogram stone hanging from a thin rope over a crowded open-plan office, hard single ceiling spot from above, the stone bright against the dark ceiling, clean edges on the stone, rope slightly frayed"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the 10 kg stone of efficiency",
+   "action": "the stone hangs over everyone's heads",
+   "payoff": "efficiency builds the stone and hangs it overhead"
+  },
+  "upClose": {
+   "image": "scenes/antifragile/c2-stone-overhead.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 2
+   },
+   "zoomAt": 82,
+   "lensLabel": "10 kg stone",
+   "annotation": {
+    "headline": "Built from efficiency.",
+    "detail": "Hung over our heads.",
+    "side": "right"
+   }
+  },
+  "explainedBy": "The planners built the 10 kg stone out of efficiency and it hangs over everyone",
+  "storyboard": {
+   "claim": "Pure efficiency builds the stone that hangs above us.",
+   "concreteVisual": "Low angle on a grey stone dangling by a thin rope above desks; the camera zooms onto the rope.",
+   "onScreenText": "10 kg stone / Built from efficiency. / Hung over our heads.",
+   "relationToPrevious": "From the sleeping travellers to the stone the planners built.",
+   "addedInformation": "Brings back the book's stone as the cost of efficiency."
+  }
+ },
+ {
+  "i": 44,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-cup-saucer-wide",
+    "mode": "scene",
+    "prompt": "wide eye-level 35mm, a single white porcelain coffee cup on a saucer at the centre of a plain wooden table, soft window light from camera-left, hard-edged shadow to the right, the cup bright against a dark wall, clean edges, nobody in the room"
+   }
+  ],
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "Part three, the cup",
+   "action": "the film bridges from the fragile system to the thing being harmed",
+   "payoff": "a new part opens on the cup"
+  },
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "bridge": true,
+   "image": "scenes/antifragile/c2-cup-saucer-wide.png",
+   "kicker": "PART THREE",
+   "title": "The cup",
+   "at": 202
+  },
+  "explainedBy": "The narration asks what shape the harmed thing has and opens part three on the cup",
+  "storyboard": {
+   "claim": "Part three opens on the cup.",
+   "concreteVisual": "A bridge into the cup on its saucer, the part's name riding over the picture.",
+   "onScreenText": "PART THREE / The cup",
+   "relationToPrevious": "Closes the system argument and opens a new part.",
+   "addedInformation": "Names the new part and shows its object before it is explained."
+  }
+ },
+ {
+  "i": 45,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-cup-table",
+    "mode": "scene",
+    "prompt": "medium close, chest height, an empty white porcelain cup on a wooden saucer, a hairline of window light along the rim from camera-left, soft, a still wooden tabletop, dark green wall behind, clean edges"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the empty porcelain cup",
+   "action": "the cup sits still on its saucer",
+   "payoff": "the cup is dead matter"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-cup-table.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 560,
+     "rx": 250,
+     "label": "Porcelain cup",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 36
+    },
+    {
+     "cx": 960,
+     "cy": 760,
+     "rx": 300,
+     "ry": 90,
+     "label": "Dead matter",
+     "labelPos": "bottom",
+     "tone": "neutral",
+     "at": 119
+    }
+   ]
+  },
+  "explainedBy": "A delicate empty cup on a wooden saucer is dead matter",
+  "storyboard": {
+   "claim": "The cup is inanimate and fragile.",
+   "concreteVisual": "The cup on its saucer, a circle on the cup, then the saucer.",
+   "onScreenText": "Porcelain cup / Dead matter",
+   "relationToPrevious": "From the chapter bridge into the object itself.",
+   "addedInformation": "Names the cup as dead matter."
+  }
+ },
+ {
+  "i": 46,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "closeUp",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-cup-still-table",
+    "mode": "scene",
+    "prompt": "close, low angle along a wooden table top, a white cup on a saucer at the far end, a level glass of water beside it with a perfectly flat surface, soft window light from camera-left, a hard shadow edge, dark background"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the cup that wants a still table",
+   "action": "a flat glass of water shows the table is perfectly still",
+   "payoff": "the cup wants stillness"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-cup-still-table.png",
+   "kenBurns": "pullOut",
+   "markerStyle": "underline",
+   "spotlights": [
+    {
+     "cx": 600,
+     "cy": 720,
+     "rx": 300,
+     "ry": 80,
+     "label": "A perfectly still table",
+     "labelPos": "bottom",
+     "tone": "accent",
+     "at": 86
+    }
+   ]
+  },
+  "explainedBy": "The cup physically contains a dislike of volatility and wants the table to stay still",
+  "storyboard": {
+   "claim": "The still table is what the cup needs.",
+   "concreteVisual": "A low view along a still tabletop; the water glass flat, one underline.",
+   "onScreenText": "A perfectly still table",
+   "relationToPrevious": "Zooms from the cup alone to the table it depends on.",
+   "addedInformation": "Makes the cup's need legible as a level glass."
+  }
+ },
+ {
+  "i": 47,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "assetRequests": [
+   {
+    "id": "c2-table-shakes",
+    "mode": "scene",
+    "prompt": "a wooden table shaking, a white porcelain cup tipping off the saucer at the edge, curved motion lines in the paint, hard side light from the left, dark green background"
+   },
+   {
+    "id": "c2-cup-shards",
+    "mode": "scene",
+    "prompt": "white porcelain shards and a broken cup handle scattered on a dark stone floor, hard overhead light, clean bright edges against black"
+   },
+   {
+    "id": "c2-vault-cup",
+    "mode": "scene",
+    "prompt": "a single intact white porcelain cup on a steel shelf inside a bank vault, the round vault door open behind it, cold steel light from above, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the cup falls, breaks, then survives the vault",
+   "action": "shake, break, ten years in a vault and perfect",
+   "payoff": "the cup suffers under shocks and keeps perfectly in isolation"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "step": "1",
+     "title": "The table shakes",
+     "image": "scenes/antifragile/c2-table-shakes.png",
+     "at": 24,
+     "tone": "neutral"
+    },
+    {
+     "step": "2",
+     "title": "The cup breaks",
+     "image": "scenes/antifragile/c2-cup-shards.png",
+     "at": 123,
+     "tone": "danger"
+    },
+    {
+     "step": "3",
+     "title": "Ten years in a vault",
+     "image": "scenes/antifragile/c2-vault-cup.png",
+     "at": 247,
+     "tone": "positive"
+    }
+   ]
+  },
+  "explainedBy": "A shaken cup falls and breaks, yet locked in a vault for 10 years it comes out perfect",
+  "storyboard": {
+   "claim": "Shock breaks the cup; isolation keeps it perfect.",
+   "concreteVisual": "Three painted panels: a tipping cup, shards on the floor, an intact cup on a vault shelf.",
+   "onScreenText": "The table shakes / The cup breaks / Ten years in a vault",
+   "relationToPrevious": "From the cup's wish for stillness to what shaking and isolation do to it.",
+   "addedInformation": "Both outcomes are drawn: shatters when shaken, perfect when sealed away."
+  }
+ },
+ {
+  "i": 48,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-vault-cup-ten",
+    "mode": "scene",
+    "prompt": "medium shot inside a steel bank vault, an intact white porcelain cup on a shelf, cold steel light from above, hard"
+   },
+   {
+    "id": "c2-vault-cat-bed",
+    "mode": "scene",
+    "prompt": "medium shot inside a steel bank vault, a small empty grey cushion on the floor, dust on it, a dry bowl beside it, cold steel light from above, hard; no animal, no person"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the same vault for the cup and for the cat",
+   "action": "the cup is perfect; the cat's cushion is empty",
+   "payoff": "the cat dies where the cup stays perfect"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 87,
+   "before": {
+    "image": "scenes/antifragile/c2-vault-cup-ten.png",
+    "label": "The cup, 10 years",
+    "headline": "Perfect",
+    "tone": "positive",
+    "focalY": 0.55
+   },
+   "after": {
+    "image": "scenes/antifragile/c2-vault-cat-bed.png",
+    "label": "The cat, 10 years",
+    "headline": "It dies",
+    "tone": "danger",
+    "focalY": 0.55
+   },
+   "matchLine": {
+    "y": 0.55,
+    "style": "horizon",
+    "label": "same vault"
+   }
+  },
+  "explainedBy": "The same vault for 10 years leaves the cup perfect and kills the cat",
+  "storyboard": {
+   "claim": "The vault keeps the cup but kills the cat.",
+   "concreteVisual": "A split of the same steel vault: the cup on its shelf, then an empty cushion and a dry bowl.",
+   "onScreenText": "The cup, 10 years / Perfect / The cat, 10 years / It dies",
+   "relationToPrevious": "Turns the cup's vault result into its mirror image.",
+   "addedInformation": "The death is shown by an empty cushion, named in two words."
+  }
+ },
+ {
+  "i": 49,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "assetRequests": [
+   {
+    "id": "c2-cup-gears",
+    "mode": "scene",
+    "prompt": "a white porcelain cup beside a cracked brass gear and a worn washing machine drum, hard side light from the left, dark background, clean edges"
+   },
+   {
+    "id": "c2-cat-sunbeam",
+    "mode": "scene",
+    "prompt": "a ginger cat stretching on a sunlit stone step, warm light from camera-right, soft edges, dark green wall behind"
+   }
+  ],
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "engineered cup versus organic cat",
+   "action": "the machine wears with use, the organism does not",
+   "payoff": "engineered things wear out; organisms are organic"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "The cup",
+     "tag": "engineered",
+     "image": "scenes/antifragile/c2-cup-gears.png",
+     "bullets": []
+    },
+    {
+     "heading": "The cat",
+     "tag": "organic",
+     "image": "scenes/antifragile/c2-cat-sunbeam.png",
+     "bullets": []
+    }
+   ]
+  },
+  "explainedBy": "The cup is engineered and wears out with use while the cat is organic",
+  "storyboard": {
+   "claim": "Engineered versus organic.",
+   "concreteVisual": "A split: a cup with worn gears beside a ginger cat stretching in a sunbeam.",
+   "onScreenText": "The cup engineered / The cat organic",
+   "relationToPrevious": "Pairs the two objects the last beats contrasted.",
+   "addedInformation": "Names the machine-versus-organism rule."
+  }
+ },
+ {
+  "i": 50,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-cat-hunger",
+    "mode": "scene",
+    "prompt": "a thin ginger cat sitting by an empty steel bowl on a tiled kitchen floor, window light from camera-left, hard"
+   },
+   {
+    "id": "c2-cat-play",
+    "mode": "scene",
+    "prompt": "a ginger cat leaping to bat a red ball on a wooden floor, motion in its tail, warm light from camera-right, clean edges"
+   },
+   {
+    "id": "c2-cat-cold",
+    "mode": "scene",
+    "prompt": "a cat on a snowy stone windowsill, breath cloud in the cold air, pale blue north light from camera-left, hard"
+   },
+   {
+    "id": "c2-cat-heat",
+    "mode": "scene",
+    "prompt": "a cat lying on sun-baked flat rooftop tiles under a high hard midday sun, heat haze above the tiles"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "what an organism needs",
+   "action": "hunger, play, cold, heat",
+   "payoff": "living things need variation to stay healthy"
+  },
+  "comicStrip": {
+   "layout": "quad2x2",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Hunger",
+     "image": "scenes/antifragile/c2-cat-hunger.png",
+     "at": 17,
+     "tone": "neutral"
+    },
+    {
+     "step": "2",
+     "title": "Play",
+     "image": "scenes/antifragile/c2-cat-play.png",
+     "at": 40,
+     "tone": "neutral"
+    },
+    {
+     "step": "3",
+     "title": "Cold",
+     "image": "scenes/antifragile/c2-cat-cold.png",
+     "at": 63,
+     "tone": "neutral"
+    },
+    {
+     "step": "4",
+     "title": "Heat",
+     "image": "scenes/antifragile/c2-cat-heat.png",
+     "at": 86,
+     "tone": "neutral"
+    }
+   ]
+  },
+  "explainedBy": "The biological organism demands variation, hunger, play, cold, and heat",
+  "storyboard": {
+   "claim": "A living body needs all four kinds of variation.",
+   "concreteVisual": "Four painted panels of a cat: hungry at a bowl, leaping at a ball, on a snowy sill, on hot tiles.",
+   "onScreenText": "Hunger / Play / Cold / Heat",
+   "relationToPrevious": "From the cat's death in the vault to the variation it needs.",
+   "addedInformation": "Each named stressor gets its own picture."
+  }
+ },
+ {
+  "i": 51,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "assetRequests": [
+   {
+    "id": "c2-cat-padded-box",
+    "mode": "scene",
+    "prompt": "a ginger cat curled on a cushion inside a clear padded cabinet in a sterile white room, flat even light from above, the cabinet glass catching a hard highlight, dark floor"
+   }
+  ],
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "a cat sealed from all stress",
+   "action": "remove stress from a cat or a human and both fail",
+   "payoff": "removing all stress kills the cat and produces touristification in humans"
+  },
+  "editorialSpread": {
+   "image": "scenes/antifragile/c2-cat-padded-box.png",
+   "mediaSide": "left",
+   "kicker": "NO STRESS AT ALL",
+   "headline": "Touristification",
+   "points": [
+    {
+     "label": "The cat",
+     "detail": "remove all stress and you kill it",
+     "at": 116,
+     "tone": "danger"
+    },
+    {
+     "label": "A human",
+     "detail": "remove all stress and you get touristification",
+     "at": 233,
+     "tone": "accent"
+    }
+   ]
+  },
+  "explainedBy": "The cat consumes volatility to stay healthy; remove its stress and it dies; remove a human's and you get touristification",
+  "storyboard": {
+   "claim": "The same removal that kills the cat damages people.",
+   "concreteVisual": "A cat in a padded glass cabinet beside a spread that names the cat, then the human result.",
+   "onScreenText": "NO STRESS AT ALL / Touristification / The cat / A human",
+   "relationToPrevious": "Generalises the cat's need to people.",
+   "addedInformation": "Introduces the book's word for the human case."
+  }
+ },
+ {
+  "i": 52,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-old-town-lane",
+    "mode": "scene",
+    "prompt": "wide eye-level, a narrow cobbled old-town lane with crooked stone houses, a small cafe with mismatched chairs at the end, warm sun from camera-right, hard shadows, dark doorway on the left, nobody there"
+   },
+   {
+    "id": "c2-tourist-man",
+    "mode": "cutout",
+    "prompt": "a man in his 40s, tourist in a pale shirt and sun hat, holding a folded paper map, lost and curious, facing slightly right, upper body"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the traveller who could wander",
+   "action": "a man could get lost and find a random cafe",
+   "payoff": "he forgoes minor chaos"
+  },
+  "cutoutStage": {
+   "shotScale": "medium",
+   "focus": "man",
+   "backdrop": {
+    "image": "scenes/antifragile/c2-old-town-lane.png",
+    "dim": 0.15,
+    "kenBurns": "pushIn"
+   },
+   "actors": [
+    {
+     "id": "man",
+     "image": "scenes/antifragile/c2-tourist-man.png",
+     "x": 700,
+     "y": 600,
+     "height": 700,
+     "enter": "left",
+     "action": "stepIn",
+     "actionAt": 119
+    }
+   ],
+   "banner": {
+    "text": "A random cafe",
+    "at": 179
+   }
+  },
+  "explainedBy": "A man on vacation could wander a new city and find a random cafe, but does not",
+  "storyboard": {
+   "claim": "The chaos he gives up is the good part.",
+   "concreteVisual": "A traveller in a cobbled lane with a map, the banner naming the random cafe at the end.",
+   "onScreenText": "A random cafe",
+   "relationToPrevious": "From the cat to the human case.",
+   "addedInformation": "Shows the minor chaos he could have had."
+  }
+ },
+ {
+  "i": 53,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-package-tour-bus",
+    "mode": "scene",
+    "prompt": "a tour bus interior, identical rows of seated tourists seen from behind, each holding a schedule card, flat cold light from above, hard"
+   },
+   {
+    "id": "c2-bicep-machine",
+    "mode": "scene",
+    "prompt": "a gym bicep curl machine with a steel guide rail and a weight stack, the pad on a smooth track, cold white light from above, empty gym"
+   },
+   {
+    "id": "c2-front-door-dusk",
+    "mode": "scene",
+    "prompt": "a front door of a suburban house at dusk, one lit window, a suitcase on the step, warm light from the window onto the step"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the scripted package",
+   "action": "every hour planned, the machine on a rail, then home",
+   "payoff": "the traveller's life is scripted and frictionless"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Every hour planned",
+     "image": "scenes/antifragile/c2-package-tour-bus.png",
+     "at": 40,
+     "tone": "neutral"
+    },
+    {
+     "step": "2",
+     "title": "A muscle on a rail",
+     "image": "scenes/antifragile/c2-bicep-machine.png",
+     "at": 180,
+     "tone": "neutral"
+    },
+    {
+     "step": "3",
+     "title": "Then home",
+     "image": "scenes/antifragile/c2-front-door-dusk.png",
+     "at": 321,
+     "tone": "neutral"
+    }
+   ]
+  },
+  "explainedBy": "He buys a scripted package, uses a machine that isolates his bicep on a smooth guided track, and goes home",
+  "storyboard": {
+   "claim": "His whole day is planned and frictionless.",
+   "concreteVisual": "Three painted panels: a coach of identical tourists, a bicep curl machine, a lit front door.",
+   "onScreenText": "Every hour planned / A muscle on a rail / Then home",
+   "relationToPrevious": "From the unplanned lane to the scripted package.",
+   "addedInformation": "Each step of the scripted life is drawn."
+  }
+ },
+ {
+  "i": 54,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "closeUp",
+  "lighting": "neonNight",
+  "assetRequests": [
+   {
+    "id": "c2-bed-tv",
+    "mode": "scene",
+    "prompt": "close, a soft unmade bed with a man in a grey t-shirt sitting propped on pillows, a television glow from camera-left blue-white and flickering on his face, a dark bedroom behind, a remote in his hand, takeout boxes on the bedside table"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "30 days in bed",
+   "action": "thirty days of television in a soft bed",
+   "payoff": "he spends 30 days watching 86 episodes"
+  },
+  "upClose": {
+   "image": "scenes/antifragile/c2-bed-tv.png",
+   "zoomTarget": {
+    "x": 0.25,
+    "y": 0.4,
+    "scale": 2
+   },
+   "zoomAt": 60,
+   "lensLabel": "86 episodes",
+   "annotation": {
+    "headline": "30 days in a soft bed",
+    "detail": "Nothing on the way.",
+    "side": "right"
+   }
+  },
+  "explainedBy": "He goes home and spends 30 days in a soft bed watching 86 continuous episodes",
+  "storyboard": {
+   "claim": "The vacation turns into a month in bed.",
+   "concreteVisual": "A man propped in bed in television light; the camera zooms in on the glow.",
+   "onScreenText": "86 episodes / 30 days in a soft bed",
+   "relationToPrevious": "From the planned package to the final step: the soft bed.",
+   "addedInformation": "The 86 episodes as a glow on his face."
+  }
+ },
+ {
+  "i": 55,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-slack-arm",
+    "mode": "scene",
+    "prompt": "a thin slack upper arm and forearm resting on a grey blanket, hard side light from camera-left, dark background, clean edges"
+   },
+   {
+    "id": "c2-weak-heart",
+    "mode": "scene",
+    "prompt": "an anatomical painted heart drawn small and pale on a dark ground, a faint weak glow, a flat line of light beside it"
+   },
+   {
+    "id": "c2-thin-bone",
+    "mode": "scene",
+    "prompt": "a thin porous bone cross-section on a dark ground, pale lead white, cold light from above, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "the body without variation",
+   "action": "muscles waste, heart weakens, bones thin",
+   "payoff": "no stress leads to wasting",
+   "mechanismSpec": {
+    "cause": "30 days with no variation",
+    "mechanism": [
+     "muscles",
+     "cardiovascular system",
+     "bones"
+    ],
+    "effect": "the body is weakened"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "Muscles waste away",
+     "image": "scenes/antifragile/c2-slack-arm.png",
+     "at": 13
+    },
+    {
+     "label": "Heart weakens",
+     "image": "scenes/antifragile/c2-weak-heart.png",
+     "at": 55
+    },
+    {
+     "label": "Bones lose density",
+     "image": "scenes/antifragile/c2-thin-bone.png",
+     "at": 96
+    }
+   ]
+  },
+  "explainedBy": "Removing stress makes his muscles waste, his heart weaken, his bones lose density",
+  "storyboard": {
+   "claim": "No stress leads to muscles, heart and bones all weakening.",
+   "concreteVisual": "A three-step chain with a slack arm, a pale weak heart, a thin porous bone.",
+   "onScreenText": "Muscles waste away / Heart weakens / Bones lose density",
+   "relationToPrevious": "From the 30 days in bed to the damage they cause.",
+   "addedInformation": "Each system that is damaged is a drawn step."
+  }
+ },
+ {
+  "i": 56,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "assetRequests": [
+   {
+    "id": "c2-beirut-street",
+    "mode": "scene",
+    "prompt": "a narrow empty street between old stone apartment buildings, dust on the road, closed shutters, low hard sun from camera-right, long shadows, wide eye-level"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the Lebanese civil war street",
+   "action": "a chaotic zone of mortar fire and terror",
+   "payoff": "the street is chaos"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-beirut-street.png",
+   "kenBurns": "panRight",
+   "markerStyle": "circle",
+   "banner": {
+    "text": "Lebanon, civil war",
+    "at": 119
+   },
+   "spotlights": [
+    {
+     "cx": 1250,
+     "cy": 420,
+     "rx": 220,
+     "label": "Mortar fire",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 209
+    }
+   ]
+  },
+  "explainedBy": "The narration opens on a street of the Lebanese civil war, a chaotic zone of mortar fire and terror",
+  "storyboard": {
+   "claim": "A chaotic, dangerous street is the stage for the story.",
+   "concreteVisual": "A rubble-strewn street with smoke in the distance; the banner names the war.",
+   "onScreenText": "Lebanon, civil war / Mortar fire",
+   "relationToPrevious": "From the touristified man to the opposite: an extreme stress zone.",
+   "addedInformation": "Sets the world of the grandmother story."
+  }
+ },
+ {
+  "i": 57,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "candlelight",
+  "assetRequests": [
+   {
+    "id": "c2-livingroom-window",
+    "mode": "scene",
+    "prompt": "wide shot of a small living room, a window with a shattered pane and glass on the sill, plaster dust on the floor, a worn armchair and a lamp, grey daylight through the broken window from camera-left, hard; empty"
+   },
+   {
+    "id": "c2-grandmother-black",
+    "mode": "cutout",
+    "prompt": "a tiny elderly woman, white hair in a bun, black dress and black headscarf, one hand raised, finger pointing, stern face, facing slightly right, full body"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the grandmother in her living room",
+   "action": "a frail woman stands before her shattered window",
+   "payoff": "she stands where fighting broke her glass"
+  },
+  "cutoutStage": {
+   "shotScale": "wide",
+   "focus": "grandmother",
+   "backdrop": {
+    "image": "scenes/antifragile/c2-livingroom-window.png",
+    "dim": 0.1,
+    "kenBurns": "pushIn"
+   },
+   "actors": [
+    {
+     "id": "grandmother",
+     "image": "scenes/antifragile/c2-grandmother-black.png",
+     "x": 1000,
+     "y": 780,
+     "height": 520,
+     "enter": "fade",
+     "action": "stand",
+     "actionAt": 106,
+     "plane": "mid"
+    }
+   ],
+   "banner": {
+    "text": "Window shattered",
+    "at": 195
+   }
+  },
+  "explainedBy": "A tiny frail grandmother in black stands in her living room whose window has been shattered by the fighting",
+  "storyboard": {
+   "claim": "A fragile woman stands by a broken window.",
+   "concreteVisual": "A small woman in black before a shattered window with plaster dust on the floor.",
+   "onScreenText": "Window shattered",
+   "relationToPrevious": "From the war street into a room where she stands.",
+   "addedInformation": "Puts the frail woman into the room the war just reached."
+  }
+ },
+ {
+  "i": 58,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "overShoulder",
+  "lighting": "noirSpotlight",
+  "assetRequests": [
+   {
+    "id": "c2-street-through-window",
+    "mode": "scene",
+    "prompt": "a view through a broken window frame onto a rubble street, three men in olive jackets standing in the road below, hands at their sides, grey light from camera-right, hard, long shadows"
+   },
+   {
+    "id": "c2-grandmother-pointing",
+    "mode": "cutout",
+    "prompt": "a tiny elderly woman in black dress and headscarf seen from behind and the side, one arm raised, finger pointing out, full body"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the grandmother and the militiamen",
+   "action": "she walks to the window and chastises them",
+   "payoff": "she scolds armed men"
+  },
+  "cutoutStage": {
+   "shotScale": "overShoulder",
+   "focus": "grandmother",
+   "backdrop": {
+    "image": "scenes/antifragile/c2-street-through-window.png",
+    "dim": 0.1,
+    "kenBurns": "pushIn"
+   },
+   "actors": [
+    {
+     "id": "grandmother",
+     "image": "scenes/antifragile/c2-grandmother-pointing.png",
+     "x": 700,
+     "y": 800,
+     "height": 680,
+     "enter": "left",
+     "action": "stepIn",
+     "actionAt": 86,
+     "plane": "near",
+     "says": {
+      "text": "Look at my glass!",
+      "at": 172,
+      "side": "right",
+      "tone": "accent"
+     }
+    }
+   ],
+   "banner": {
+    "text": "Armed militiamen",
+    "at": 28
+   }
+  },
+  "explainedBy": "She walks to the window and screams at the armed militiamen in the street for the damage",
+  "storyboard": {
+   "claim": "A tiny woman scolds armed men from her window.",
+   "concreteVisual": "Over her shoulder: she points from the broken window at three men in the street; a line of her scolding.",
+   "onScreenText": "Armed militiamen / Look at my glass!",
+   "relationToPrevious": "From her standing in the room to what she does at the window.",
+   "addedInformation": "Shows who she is facing and the act of chastising."
+  }
+ },
+ {
+  "i": 59,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "closeUp",
+  "lighting": "starkContrast",
+  "assetRequests": [
+   {
+    "id": "c2-rubble-street-low",
+    "mode": "scene",
+    "prompt": "low angle on a rubble street with a broken window frame at the top of the picture, grey hard light from camera-left, empty"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the street the militiamen shrink back in",
+   "action": "a spotlight rings the empty street where armed men backed away",
+   "payoff": "the killers are terrified of her"
+  },
+  "explainedBy": "The militiamen who could kill with a trigger pull shrink back, visibly terrified of her",
+  "storyboard": {
+   "claim": "Armed men flinch before a frail woman.",
+   "concreteVisual": "The rubble street under its broken window frame, a spotlight ringing the spot where the men stepped back: \"Terrified of her\".",
+   "onScreenText": "Terrified of her",
+   "relationToPrevious": "From her scolding to their reaction.",
+   "addedInformation": "The reversal: the strong are afraid of the frail."
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-rubble-street-low.png",
+   "kenBurns": "pullOut",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 640,
+     "rx": 360,
+     "ry": 300,
+     "label": "Terrified of her",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 40
+    }
+   ]
+  }
+ },
+ {
+  "i": 60,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "closeUp",
+  "lighting": "candlelight",
+  "assetRequests": [
+   {
+    "id": "c2-grandmother-portrait",
+    "mode": "cutout",
+    "prompt": "portrait, a tiny elderly woman, white hair in a bun, black headscarf, lined stern face, deep set eyes, looking straight ahead, soft lamp light from camera-left, hard shadow side on the right, dark ground"
+   },
+   {
+    "id": "c2-room-dark-wall",
+    "mode": "scene",
+    "prompt": "a plain dark plaster wall of a small living room with a window shaped patch of grey light on it, no one in the room"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the grandmother's character",
+   "action": "a frail body with a forged character",
+   "payoff": "fragile in body, antifragile in character"
+  },
+  "cutoutStage": {
+   "shotScale": "closeUp",
+   "focus": "grandmother",
+   "backdrop": {
+    "image": "scenes/antifragile/c2-room-dark-wall.png",
+    "dim": 0.2,
+    "kenBurns": "none"
+   },
+   "actors": [
+    {
+     "id": "grandmother",
+     "image": "scenes/antifragile/c2-grandmother-portrait.png",
+     "x": 960,
+     "y": 680,
+     "height": 820,
+     "enter": "fade",
+     "action": "calm",
+     "actionAt": 73
+    }
+   ],
+   "banner": {
+    "text": "Forged by decades of stress",
+    "at": 101
+   }
+  },
+  "explainedBy": "She is physically fragile but her character, forged by decades of stressors, is antifragile",
+  "storyboard": {
+   "claim": "Physical frailty beside a character the years hardened.",
+   "concreteVisual": "A close portrait of the grandmother; a banner names where her strength came from.",
+   "onScreenText": "Forged by decades of stress",
+   "relationToPrevious": "From the scene to its meaning.",
+   "addedInformation": "Names her as antifragile in character."
+  }
+ },
+ {
+  "i": 61,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-smooth-road",
+    "mode": "scene",
+    "prompt": "a perfectly smooth new asphalt road running straight to the horizon, empty, low sun from camera-left, hard"
+   },
+   {
+    "id": "c2-thermostat-dial",
+    "mode": "scene",
+    "prompt": "a wall thermostat dial set at a middle temperature beside a white vent, a clean white wall, flat even light, hard"
+   },
+   {
+    "id": "c2-full-planner",
+    "mode": "scene",
+    "prompt": "a desk diary open with every hour of the page filled with neat blocks of colour, a pen, a bright lamp from camera-right, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "a life built like a cup",
+   "action": "smooth roads, regulated temperatures, scheduled days",
+   "payoff": "we engineer our lives to be cups"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Smooth roads",
+     "image": "scenes/antifragile/c2-smooth-road.png",
+     "at": 79,
+     "tone": "neutral"
+    },
+    {
+     "step": "2",
+     "title": "Regulated temperature",
+     "image": "scenes/antifragile/c2-thermostat-dial.png",
+     "at": 145,
+     "tone": "neutral"
+    },
+    {
+     "step": "3",
+     "title": "Scheduled days",
+     "image": "scenes/antifragile/c2-full-planner.png",
+     "at": 211,
+     "tone": "neutral"
+    }
+   ]
+  },
+  "explainedBy": "We build smooth roads, regulated temperatures and scheduled days, making ourselves cups instead of cats",
+  "storyboard": {
+   "claim": "Modern life is built to remove stressors.",
+   "concreteVisual": "Three painted panels: an empty smooth road, a thermostat dial, a diary filled in hour by hour.",
+   "onScreenText": "Smooth roads / Regulated temperature / Scheduled days",
+   "relationToPrevious": "From the grandmother to our own lives.",
+   "addedInformation": "Concrete examples of the cup-making."
+  }
+ },
+ {
+  "i": 62,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-washing-machine",
+    "mode": "scene",
+    "prompt": "a white front-loading washing machine in a clean utility room, wrapped in a clear protective plastic cover, flat cold light from above, hard"
+   },
+   {
+    "id": "c2-wild-cat-roof",
+    "mode": "scene",
+    "prompt": "a lean ginger cat balanced on a wet slate rooftop edge in wind and rain, grey light from camera-left, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "machine to be preserved, organism that needs stress",
+   "action": "we treat ourselves as washing machines",
+   "payoff": "we are preserved like machines instead of stressed like organisms"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "Preserved",
+     "tag": "washing machine",
+     "image": "scenes/antifragile/c2-washing-machine.png",
+     "bullets": []
+    },
+    {
+     "heading": "Stressed",
+     "tag": "biological system",
+     "image": "scenes/antifragile/c2-wild-cat-roof.png",
+     "bullets": []
+    }
+   ]
+  },
+  "explainedBy": "We treat ourselves like machines to be preserved rather than biological systems that need stress",
+  "storyboard": {
+   "claim": "The wrong model is the machine; the right one is the living body.",
+   "concreteVisual": "A split: a washing machine in plastic wrap beside a cat on a wet roof edge.",
+   "onScreenText": "Preserved / Stressed",
+   "relationToPrevious": "From the engineered life to the model that justifies it.",
+   "addedInformation": "Contrasts the two models."
+  }
+ },
+ {
+  "i": 63,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-cat-farm",
+    "mode": "scene",
+    "prompt": "wide shot of a fenced farmyard packed with hundreds of identical ginger cats sitting in neat rows, a red barn, soft warm light from camera-left, hard fence shadows, clean fence edges"
+   }
+  ],
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "Part four, the turkey",
+   "action": "the question about protected cats becomes the turkey farm",
+   "payoff": "a new part opens on a farm"
+  },
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "bridge": true,
+   "image": "scenes/antifragile/c2-cat-farm.png",
+   "kicker": "PART FOUR",
+   "title": "The turkey",
+   "at": 96
+  },
+  "explainedBy": "What happens when millions of cats are put on a farm to protect them; part four, the turkey",
+  "storyboard": {
+   "claim": "Part four opens on a farm.",
+   "concreteVisual": "A farmyard full of identical cats, the part's name over it.",
+   "onScreenText": "PART FOUR / The turkey",
+   "relationToPrevious": "From the cats to the farm and the next story.",
+   "addedInformation": "Bridges into the turkey's farm."
+  }
+ },
+ {
+  "i": 64,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-farmer-palm-grain",
+    "mode": "scene",
+    "prompt": "a shallow tin dish heaped with golden wheat on a wooden fence post, a red barn softly behind, warm low sun from camera-right, close"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the turkey and the farmer's hand",
+   "action": "a well-fed turkey eats from an open hand",
+   "payoff": "the turkey is a statistician"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-farmer-palm-grain.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 1000,
+     "cy": 640,
+     "rx": 230,
+     "label": "The open hand",
+     "labelPos": "top",
+     "tone": "neutral",
+     "at": 51
+    },
+    {
+     "cx": 760,
+     "cy": 480,
+     "rx": 210,
+     "label": "A statistician",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 144
+    }
+   ]
+  },
+  "explainedBy": "A large well-fed turkey eats grain from a farmer's open hand and is a statistician",
+  "storyboard": {
+   "claim": "The turkey learns from every feed.",
+   "concreteVisual": "A turkey eating from a farmer's open palm; circles on the hand, then the turkey.",
+   "onScreenText": "The open hand / A statistician",
+   "relationToPrevious": "Opens the turkey story.",
+   "addedInformation": "The turkey as a record-keeper."
+  }
+ },
+ {
+  "i": 65,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-butcher-approach",
+    "mode": "scene",
+    "prompt": "a farmer in a white apron walking toward a turkey across a yard, the turkey backing away, long shadows from low sun on camera-left, hard"
+   },
+   {
+    "id": "c2-premium-feed",
+    "mode": "scene",
+    "prompt": "a larger shiny tin dish brimming with golden wheat on a wooden crate, warm light from camera-right, clean edges, close"
+   },
+   {
+    "id": "c2-turkey-note",
+    "mode": "scene",
+    "prompt": "a turkey beside a tiny notebook and a pencil on a wooden crate, soft warm light from the left, dark barn behind"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "day one of the turkey",
+   "action": "fear, feed, a note",
+   "payoff": "the first day teaches the turkey the butcher is kind"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Day one: fear",
+     "image": "scenes/antifragile/c2-butcher-approach.png",
+     "at": 36,
+     "tone": "danger"
+    },
+    {
+     "step": "2",
+     "title": "Premium feed",
+     "image": "scenes/antifragile/c2-premium-feed.png",
+     "at": 147,
+     "tone": "positive"
+    },
+    {
+     "step": "3",
+     "title": "A note made",
+     "image": "scenes/antifragile/c2-turkey-note.png",
+     "at": 276,
+     "tone": "neutral"
+    }
+   ]
+  },
+  "explainedBy": "On day one the butcher approaches and the turkey fears for its life, but he delivers feed and the turkey makes a note",
+  "storyboard": {
+   "claim": "The first day flips the turkey's fear into a lesson.",
+   "concreteVisual": "Three painted panels: a turkey backing from the farmer, grain in a bowl, a notebook.",
+   "onScreenText": "Day one: fear / Premium feed / A note made",
+   "relationToPrevious": "From the statistician to the first data point.",
+   "addedInformation": "Fear is replaced by a recorded fact."
+  }
+ },
+ {
+  "i": 66,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-bowl-day2",
+    "mode": "scene",
+    "prompt": "an empty tin dish on bare dirt beside a wooden fence post, warm light from camera-left, close"
+   },
+   {
+    "id": "c2-bowl-day50",
+    "mode": "scene",
+    "prompt": "a tin bowl overflowing with grain, many turkey feathers around it, sun from camera-left, hard"
+   },
+   {
+    "id": "c2-bowl-day500",
+    "mode": "scene",
+    "prompt": "a farmyard dirt covered with hundreds of turkey feathers and a heap of grain, warm low sun from camera-left, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "days of feed",
+   "action": "each day the same feed arrives",
+   "payoff": "evidence accumulates",
+   "mechanismSpec": {
+    "cause": "daily feed",
+    "mechanism": [
+     "day 2",
+     "day 50",
+     "day 500"
+    ],
+    "effect": "the turkey's evidence grows"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "Day 2",
+     "image": "scenes/antifragile/c2-bowl-day2.png",
+     "at": 13
+    },
+    {
+     "label": "Day 50",
+     "image": "scenes/antifragile/c2-bowl-day50.png",
+     "at": 55
+    },
+    {
+     "label": "Day 500",
+     "image": "scenes/antifragile/c2-bowl-day500.png",
+     "at": 96
+    }
+   ]
+  },
+  "explainedBy": "Day two, day 50, day 500: the same feed returns",
+  "storyboard": {
+   "claim": "The routine repeats and the evidence piles up.",
+   "concreteVisual": "Three steps: a bowl with one feather, a fuller bowl, a yard full of feathers.",
+   "onScreenText": "Day 2 / Day 50 / Day 500",
+   "relationToPrevious": "From the first note to the passing days.",
+   "addedInformation": "The days are drawn as a growing pile."
+  }
+ },
+ {
+  "i": 67,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-barn-chart",
+    "mode": "scene",
+    "prompt": "a rough chalk drawing of a line steadily rising up and to the right on a dark barn door, a plump turkey standing in front of it looking at it, warm light from camera-left, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the turkey's statistical model",
+   "action": "a line that goes steadily up",
+   "payoff": "a robust model drawn on a barn door"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-barn-chart.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "underline",
+   "spotlights": [
+    {
+     "cx": 1220,
+     "cy": 460,
+     "rx": 280,
+     "label": "Up and to the right",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 138
+    },
+    {
+     "cx": 640,
+     "cy": 740,
+     "rx": 210,
+     "label": "A robust model",
+     "labelPos": "bottom",
+     "tone": "accent",
+     "at": 69
+    }
+   ]
+  },
+  "explainedBy": "The turkey builds a robust statistical model whose line goes steadily up and to the right",
+  "storyboard": {
+   "claim": "A rising line on the barn door is the turkey's proof.",
+   "concreteVisual": "A chalk line rising up and right on a barn door, a turkey studying it.",
+   "onScreenText": "A robust model / Up and to the right",
+   "relationToPrevious": "From the days to the chart they produce.",
+   "addedInformation": "The model is a line on a wall."
+  }
+ },
+ {
+  "i": 68,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "twoShot",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-farm-bg-sunset",
+    "mode": "scene",
+    "prompt": "a farmyard at golden hour with a wooden fence and a red barn, warm light from camera-right, empty"
+   },
+   {
+    "id": "c2-turkey-content",
+    "mode": "cutout",
+    "prompt": "a plump turkey with a fanned tail standing relaxed and content, facing right, full body"
+   },
+   {
+    "id": "c2-kind-farmer",
+    "mode": "cutout",
+    "prompt": "a smiling farmer in a white apron and straw hat holding a bucket of grain, facing left, full body"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the turkey and the butcher",
+   "action": "a calm turkey trusts a kind-looking butcher",
+   "payoff": "the turkey believes the butcher loves turkeys"
+  },
+  "cutoutStage": {
+   "shotScale": "twoShot",
+   "focus": "turkey",
+   "backdrop": {
+    "image": "scenes/antifragile/c2-farm-bg-sunset.png",
+    "dim": 0.1,
+    "kenBurns": "pushIn"
+   },
+   "actors": [
+    {
+     "id": "turkey",
+     "image": "scenes/antifragile/c2-turkey-content.png",
+     "x": 620,
+     "y": 780,
+     "height": 520,
+     "enter": "left",
+     "action": "calm",
+     "actionAt": 69
+    },
+    {
+     "id": "farmer",
+     "image": "scenes/antifragile/c2-kind-farmer.png",
+     "x": 1320,
+     "y": 740,
+     "height": 720,
+     "enter": "right",
+     "at": 15,
+     "action": "stand",
+     "actionAt": 69
+    }
+   ],
+   "connectors": [
+    {
+     "fromActor": "turkey",
+     "toActor": "farmer",
+     "verb": "trusts",
+     "tone": "accent",
+     "at": 149
+    }
+   ],
+   "banner": {
+    "text": "Zero volatility, zero risk",
+    "at": 34
+   }
+  },
+  "explainedBy": "The volatility seems practically zero, the risk non-existent, and the turkey believes the butcher loves turkeys",
+  "storyboard": {
+   "claim": "A calm turkey trusts a smiling man.",
+   "concreteVisual": "A relaxed turkey beside a smiling farmer with a bucket; an arc labelled trusts between them.",
+   "onScreenText": "Zero volatility, zero risk / trusts",
+   "relationToPrevious": "From the model to the belief it supports.",
+   "addedInformation": "The calm and the trust are two faces."
+  }
+ },
+ {
+  "i": 69,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "assetRequests": [
+   {
+    "id": "c2-yard-day1000",
+    "mode": "scene",
+    "prompt": "a sunny farmyard with a wooden fence and a full tin bowl of grain, red barn behind, sun from camera-left, wide"
+   },
+   {
+    "id": "c2-yard-empty-wed",
+    "mode": "scene",
+    "prompt": "the same farmyard on a grey cold day, an overturned tin bowl, a single turkey feather on the dirt, the barn door half open, flat grey light from camera-left, no animals no people"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "day 1000 and Thanksgiving week",
+   "action": "confidence peaks, then the yard is empty",
+   "payoff": "the model's peak is the day before the end"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 164,
+   "before": {
+    "image": "scenes/antifragile/c2-yard-day1000.png",
+    "label": "Day 1,000",
+    "headline": "Confidence peaks",
+    "tone": "positive",
+    "focalY": 0.58
+   },
+   "after": {
+    "image": "scenes/antifragile/c2-yard-empty-wed.png",
+    "label": "Wednesday before Thanksgiving",
+    "headline": "The butcher ends it",
+    "tone": "danger",
+    "focalY": 0.58
+   },
+   "matchLine": {
+    "y": 0.58,
+    "style": "horizon",
+    "label": "then"
+   }
+  },
+  "explainedBy": "Confidence peaks on day 1000, then on the Wednesday before Thanksgiving the butcher ends the turkey's life",
+  "storyboard": {
+   "claim": "The turkey's confidence peaks on the day before it ends.",
+   "concreteVisual": "A split: the sunny yard with a full bowl, then the same yard grey, bowl overturned, one feather.",
+   "onScreenText": "Day 1,000 / Confidence peaks / Wednesday before Thanksgiving / The butcher ends it",
+   "relationToPrevious": "From the model to what the day-1000 data missed.",
+   "addedInformation": "The act is carried by the aftermath and a four-word title, never drawn."
+  }
+ },
+ {
+  "i": 70,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-barn-chart-cliff",
+    "mode": "scene",
+    "prompt": "a long chalk line on a dark barn wall that rises slowly and gently for many marks then drops straight down a cliff at its right end, a single grey turkey feather on the floor in front, flat cold light from above, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the shape of the turkey's reality",
+   "action": "a thousand days of small gains and one terminal loss",
+   "payoff": "a concave shape: small gains, one wipeout"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-barn-chart-cliff.png",
+   "kenBurns": "panRight",
+   "markerStyle": "bracket",
+   "spotlights": [
+    {
+     "cx": 700,
+     "cy": 560,
+     "rx": 330,
+     "label": "A thousand small gains",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 71
+    },
+    {
+     "cx": 1480,
+     "cy": 640,
+     "rx": 230,
+     "label": "One terminal loss",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 200
+    }
+   ]
+  },
+  "explainedBy": "Its model of reality was concave: a thousand days of small steady gains wiped out by one terminal loss",
+  "storyboard": {
+   "claim": "The model rises slowly and falls off a cliff.",
+   "concreteVisual": "A chalk line rising gently then dropping at the end, a bracket on the climb then on the drop.",
+   "onScreenText": "A thousand small gains / One terminal loss",
+   "relationToPrevious": "From the shape the turkey believed to the shape it really had.",
+   "addedInformation": "The concave shape drawn as a line on the wall."
+  }
+ },
+ {
+  "i": 71,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "assetRequests": [
+   {
+    "id": "c2-bet-desk",
+    "mode": "scene",
+    "prompt": "a polished desk at night, a single paper chart with a long rising line held down by a brass weight, a green banker's lamp from camera-left, hard, dark wood behind"
+   }
+  ],
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "betting against the turkey",
+   "action": "artificial calm mistaken for safety",
+   "payoff": "absence of volatility is not safety"
+  },
+  "editorialSpread": {
+   "image": "scenes/antifragile/c2-bet-desk.png",
+   "mediaSide": "right",
+   "kicker": "THE MISTAKE",
+   "headline": "Calm is not safety",
+   "quote": "I bet against the turkey every time.",
+   "points": [
+    {
+     "label": "Artificial calm",
+     "detail": "no volatility, no information",
+     "at": 58,
+     "tone": "neutral"
+    },
+    {
+     "label": "Genuine safety",
+     "detail": "a different thing",
+     "at": 117,
+     "tone": "accent"
+    }
+   ]
+  },
+  "explainedBy": "The turkey mistook artificial absence of volatility for genuine safety, and the speaker bets against the turkey every time",
+  "storyboard": {
+   "claim": "Calm that is artificial is not safety.",
+   "concreteVisual": "A desk with a rising chart under a weight; a spread splitting artificial calm from safety, with the bet quoted.",
+   "onScreenText": "THE MISTAKE / Calm is not safety / I bet against the turkey every time. / Artificial calm / Genuine safety",
+   "relationToPrevious": "From the cliff to the lesson drawn from it.",
+   "addedInformation": "Names the exact confusion and the bet against it."
+  }
+ },
+ {
+  "i": 72,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "assetRequests": [
+   {
+    "id": "c2-barn-forest-edge",
+    "mode": "scene",
+    "prompt": "wide shot of a farmyard fence, a barn with its door half open in shadow on the left, and past the fence a dense wild forest in dusk light, low light from camera-right, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the butcher's hidden option",
+   "action": "the butcher holds an option the turkey cannot see",
+   "payoff": "the turkey is protected from the forest's small variations"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-barn-forest-edge.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 560,
+     "cy": 560,
+     "rx": 230,
+     "label": "The butcher's hidden option",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 71
+    },
+    {
+     "cx": 1400,
+     "cy": 500,
+     "rx": 330,
+     "label": "The forest it never met",
+     "labelPos": "top",
+     "tone": "neutral",
+     "at": 195
+    }
+   ],
+   "banner": {
+    "text": "Next: New York restaurants",
+    "at": 300
+   }
+  },
+  "explainedBy": "The butcher holds the hidden option; the turkey was kept from the forest's minor variations; now the restaurant industry",
+  "storyboard": {
+   "claim": "The hidden option sits in the barn, the missing variation in the forest.",
+   "concreteVisual": "A barn door in shadow at the left and a wild forest beyond the fence; two spotlights; a closing banner.",
+   "onScreenText": "The butcher's hidden option / The forest it never met / Next: New York restaurants",
+   "relationToPrevious": "From the turkey's end to what it was kept from.",
+   "addedInformation": "Closes the turkey and points at the next story."
+  }
+ },
+ {
+  "i": 73,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-bistro-loan",
+    "mode": "scene",
+    "prompt": "a bank counter with a stack of loan papers and a pen, soft warm light from camera-left, hard shadow on the right"
+   },
+   {
+    "id": "c2-bistro-lease",
+    "mode": "scene",
+    "prompt": "a hand holding a pen above a lease paper on a landlord's desk, a small set of keys beside it, warm light from camera-left, hard"
+   },
+   {
+    "id": "c2-bistro-open",
+    "mode": "scene",
+    "prompt": "the front of a small neighbourhood bistro at dusk with a lit window, tables set behind the glass, a striped awning, warm light from the window onto the pavement"
+   },
+   {
+    "id": "c2-kitchen-clock",
+    "mode": "scene",
+    "prompt": "a hot busy restaurant kitchen at night, steam above a stove, a wall clock showing past midnight, a chef's jacket hanging on a hook, warm light from the stove, hard"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the chef's start",
+   "action": "borrow, lease, open, work",
+   "payoff": "he commits his money and time"
+  },
+  "comicStrip": {
+   "layout": "quad2x2",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Borrows money",
+     "image": "scenes/antifragile/c2-bistro-loan.png",
+     "at": 12,
+     "tone": "neutral"
+    },
+    {
+     "step": "2",
+     "title": "Signs a lease",
+     "image": "scenes/antifragile/c2-bistro-lease.png",
+     "at": 75,
+     "tone": "neutral"
+    },
+    {
+     "step": "3",
+     "title": "Opens a bistro",
+     "image": "scenes/antifragile/c2-bistro-open.png",
+     "at": 126,
+     "tone": "positive"
+    },
+    {
+     "step": "4",
+     "title": "90 hours a week",
+     "image": "scenes/antifragile/c2-kitchen-clock.png",
+     "at": 189,
+     "tone": "neutral"
+    }
+   ]
+  },
+  "explainedBy": "A chef borrows money, signs a lease, opens a bistro, works 90 hours a week and perfects his menu",
+  "storyboard": {
+   "claim": "He risks money and time on a single bistro.",
+   "concreteVisual": "Four painted panels: a loan counter, a lease on a desk, a lit bistro front, a late-night kitchen clock.",
+   "onScreenText": "Borrows money / Signs a lease / Opens a bistro / 90 hours a week",
+   "relationToPrevious": "From the economic stage to the first restaurant story.",
+   "addedInformation": "Each commitment is a drawn step."
+  }
+ },
+ {
+  "i": 74,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-empty-bistro",
+    "mode": "scene",
+    "prompt": "an empty bistro dining room, chairs upturned on tables, a dark stove in the open kitchen, cold light from a street lamp through the window from camera-left, hard, dust on the counter"
+   },
+   {
+    "id": "c2-chef-tired",
+    "mode": "cutout",
+    "prompt": "a tired chef in his 40s in a stained white jacket and apron, shoulders dropped, hands hanging, looking at the floor, facing right, upper body"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the bankrupt chef",
+   "action": "the bistro fails and he loses the business",
+   "payoff": "bankruptcy"
+  },
+  "cutoutStage": {
+   "shotScale": "medium",
+   "focus": "chef",
+   "backdrop": {
+    "image": "scenes/antifragile/c2-empty-bistro.png",
+    "dim": 0.25,
+    "kenBurns": "pullOut"
+   },
+   "actors": [
+    {
+     "id": "chef",
+     "image": "scenes/antifragile/c2-chef-tired.png",
+     "x": 900,
+     "y": 640,
+     "height": 760,
+     "enter": "fade",
+     "action": "overwhelmed",
+     "actionAt": 96
+    }
+   ],
+   "banner": {
+    "text": "Bankrupt",
+    "at": 132
+   }
+  },
+  "explainedBy": "The location is slightly off, the margins thin, the restaurant goes bankrupt and the chef loses his business",
+  "storyboard": {
+   "claim": "The bistro fails and the chef is left in an empty room.",
+   "concreteVisual": "A tired chef in a closed bistro with chairs on the tables.",
+   "onScreenText": "Bankrupt",
+   "relationToPrevious": "From the opening to the failure.",
+   "addedInformation": "The loss is carried by a man in an empty room."
+  }
+ },
+ {
+  "i": 75,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "neonNight",
+  "assetRequests": [
+   {
+    "id": "c2-bistro-dark",
+    "mode": "scene",
+    "prompt": "a bistro front on a street at night with dark windows and an empty door, cold street light from camera-left, hard"
+   },
+   {
+    "id": "c2-next-door-expanded",
+    "mode": "scene",
+    "prompt": "the bistro next door at night with a wider lit dining room, an extended awning and busy tables behind the glass, warm light spilling onto the pavement"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the dead restaurant and its neighbour",
+   "action": "one closes, the next door expands",
+   "payoff": "failure lets the neighbour grow"
+  },
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 69,
+   "before": {
+    "image": "scenes/antifragile/c2-bistro-dark.png",
+    "label": "The bistro dies",
+    "headline": "Dark windows",
+    "tone": "danger",
+    "focalY": 0.55
+   },
+   "after": {
+    "image": "scenes/antifragile/c2-next-door-expanded.png",
+    "label": "A month later",
+    "headline": "Next door expands",
+    "tone": "positive",
+    "focalY": 0.55
+   },
+   "matchLine": {
+    "y": 0.55,
+    "style": "horizon",
+    "label": "a month later"
+   }
+  },
+  "explainedBy": "The restaurant dies; a month later the restaurant next door expands",
+  "storyboard": {
+   "claim": "One failure becomes the neighbour's growth.",
+   "concreteVisual": "A wipe from a dark bistro front to the lit, extended restaurant next door.",
+   "onScreenText": "The bistro dies / Dark windows / A month later / Next door expands",
+   "relationToPrevious": "From the failure to its consequence on the block.",
+   "addedInformation": "Both states of the street are drawn."
+  }
+ },
+ {
+  "i": 76,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "assetRequests": [
+   {
+    "id": "c2-ovens-moving",
+    "mode": "scene",
+    "prompt": "two stainless steel ovens on a hand truck being wheeled into a bright restaurant kitchen, warm light from camera-right, hard, tiled wall behind, nobody else in the room"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "what the neighbour takes",
+   "action": "ovens at a discount and the best sous chef",
+   "payoff": "the failure feeds the neighbour"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-ovens-moving.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 780,
+     "cy": 620,
+     "rx": 260,
+     "label": "His ovens, half price",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 55
+    },
+    {
+     "cx": 1380,
+     "cy": 520,
+     "rx": 200,
+     "label": "His best sous chef",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 128
+    }
+   ]
+  },
+  "explainedBy": "The neighbour buys the bankrupt chef's ovens at a heavy discount and hires his best sous chef",
+  "storyboard": {
+   "claim": "The neighbour gets the ovens and the best cook.",
+   "concreteVisual": "Two ovens on a hand truck in a bright kitchen, circled; a second circle on the empty station for the new cook.",
+   "onScreenText": "His ovens, half price / His best sous chef",
+   "relationToPrevious": "From the neighbour's expansion to how it grows.",
+   "addedInformation": "The two assets are named and circled."
+  }
+ },
+ {
+  "i": 77,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "c2-fail-bistro",
+    "mode": "scene",
+    "prompt": "a closed bistro with dark windows, dusk light from camera-left, hard"
+   },
+   {
+    "id": "c2-neighbour-buys",
+    "mode": "scene",
+    "prompt": "the neighbour restaurant in a bright kitchen with new ovens installed, warm light from camera-right, hard"
+   },
+   {
+    "id": "c2-city-feast",
+    "mode": "scene",
+    "prompt": "a city street of busy lit restaurants with diners at pavement tables, warm evening light from camera-left, hard, many small figures"
+   }
+  ],
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "restaurants as a system",
+   "action": "failure feeds the whole",
+   "payoff": "the system improves",
+   "mechanismSpec": {
+    "cause": "one bistro fails",
+    "mechanism": [
+     "neighbour buys ovens and hires staff",
+     "the system learns"
+    ],
+    "effect": "the whole city eats better"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "One bistro dies",
+     "image": "scenes/antifragile/c2-fail-bistro.png",
+     "at": 39
+    },
+    {
+     "label": "The block learns",
+     "image": "scenes/antifragile/c2-neighbour-buys.png",
+     "at": 136
+    },
+    {
+     "label": "The city eats better",
+     "image": "scenes/antifragile/c2-city-feast.png",
+     "at": 234
+    }
+   ]
+  },
+  "explainedBy": "The local system learns from the failure and the death of the individual unit feeds the whole",
+  "storyboard": {
+   "claim": "One failure strengthens the neighbourhood.",
+   "concreteVisual": "A three-step chain: a dark bistro, a kitchen with new ovens, a street full of lit restaurants.",
+   "onScreenText": "One bistro dies / The block learns / The city eats better",
+   "relationToPrevious": "From what the neighbour gains to what the system gains.",
+   "addedInformation": "The chain turns one death into a gain for the whole city."
+  }
+ },
+ {
+  "i": 78,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "assetRequests": [
+   {
+    "id": "c2-saved-diners",
+    "mode": "scene",
+    "prompt": "a city block of identical dim diners with the same grey awning and the same empty tables under flat cold light from above, hard, dull, rows repeating"
+   },
+   {
+    "id": "c2-grey-plate",
+    "mode": "scene",
+    "prompt": "a plain white plate with a limp grey meal on it, flat cold light from above, a dull table"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the bailout",
+   "action": "every chef saved",
+   "payoff": "the food becomes terrible and the system stagnates"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 86,
+   "before": {
+    "image": "scenes/antifragile/c2-saved-diners.png",
+    "label": "Every failure bailed out",
+    "headline": "No chef goes bankrupt",
+    "tone": "neutral",
+    "focalY": 0.5
+   },
+   "after": {
+    "image": "scenes/antifragile/c2-grey-plate.png",
+    "label": "The whole city",
+    "headline": "Terrible food",
+    "tone": "danger",
+    "focalY": 0.5
+   },
+   "matchLine": {
+    "y": 0.5,
+    "style": "axis",
+    "label": "so"
+   }
+  },
+  "explainedBy": "If the government bailed out every failing restaurant, no chef would go bankrupt and the food would become terrible",
+  "storyboard": {
+   "claim": "Saving every restaurant makes the whole city stagnate.",
+   "concreteVisual": "A split: identical dull diners, then a limp grey meal.",
+   "onScreenText": "Every failure bailed out / No chef goes bankrupt / The whole city / Terrible food",
+   "relationToPrevious": "From the learning system to the counterfactual.",
+   "addedInformation": "The stagnation is the after-state."
+  }
+ },
+ {
+  "i": 79,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "assetRequests": [
+   {
+    "id": "c2-central-bank-hall",
+    "mode": "scene",
+    "prompt": "a marble central-bank hall with a long polished table, empty chairs, a big round clock on the wall, cold light from tall windows on camera-left, hard, dark floor"
+   }
+  ],
+  "shotIntent": {
+   "job": "framework-map",
+   "subject": "fragile parts, antifragile whole",
+   "action": "economic managers refuse this",
+   "payoff": "central bankers try to remove the cycle"
+  },
+  "editorialSpread": {
+   "image": "scenes/antifragile/c2-central-bank-hall.png",
+   "mediaSide": "left",
+   "kicker": "THE REFUSAL",
+   "headline": "Parts fragile, whole antifragile",
+   "points": [
+    {
+     "label": "The managers",
+     "detail": "refuse to accept it",
+     "at": 149,
+     "tone": "danger"
+    },
+    {
+     "label": "The central bankers",
+     "detail": "try to remove the boom-bust cycle",
+     "at": 249,
+     "tone": "danger"
+    }
+   ]
+  },
+  "explainedBy": "Parts must be fragile for the whole to be antifragile, yet economic managers and central bankers refuse this",
+  "storyboard": {
+   "claim": "The system's strength needs its parts to fail; the managers deny it.",
+   "concreteVisual": "A marble bank room beside a spread naming the rule, then the managers and central bankers.",
+   "onScreenText": "THE REFUSAL / Parts fragile, whole antifragile / The managers / The central bankers",
+   "relationToPrevious": "From the restaurant lesson to the managers who reject it.",
+   "addedInformation": "Names who refuses and what they try to do."
+  }
+ },
+ {
+  "i": 80,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "assetRequests": [
+   {
+    "id": "c2-fire-trucks-forest",
+    "mode": "scene",
+    "prompt": "wide shot at the edge of a forest, firefighters spraying water on a small grass fire at the tree line, a thin column of smoke, hard midday light from camera-left, clean edges on the figures against dark trees"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the central bankers as butcher",
+   "action": "small fires are put out",
+   "payoff": "they suppress small recessions"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/c2-fire-trucks-forest.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 780,
+     "cy": 680,
+     "rx": 230,
+     "label": "Small fire, put out",
+     "labelPos": "top",
+     "tone": "neutral",
+     "at": 112
+    },
+    {
+     "cx": 1380,
+     "cy": 520,
+     "rx": 230,
+     "label": "A recession, suppressed",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 225
+    }
+   ]
+  },
+  "explainedBy": "They act as the butcher, extinguishing every small economic forest fire and keeping interest rates low",
+  "storyboard": {
+   "claim": "Every small fire is put out.",
+   "concreteVisual": "Firefighters spraying a small fire at the edge of the forest, two circles.",
+   "onScreenText": "Small fire, put out / A recession, suppressed",
+   "relationToPrevious": "From the managers' wish to their method.",
+   "addedInformation": "The forest fire becomes the economic fire."
+  }
+ },
+ {
+  "i": 81,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "assetRequests": [
+   {
+    "id": "c2-forest-deadwood",
+    "mode": "scene",
+    "prompt": "close, a forest floor piled high with dry dead branches and brown leaves, low hard sun from camera-right raking across the pile, dark trunks behind, clean edges on the wood"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the dead wood",
+   "action": "flammable wood piles up",
+   "payoff": "the risk accumulates unseen"
+  },
+  "upClose": {
+   "image": "scenes/antifragile/c2-forest-deadwood.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.65,
+    "scale": 2.2
+   },
+   "zoomAt": 68,
+   "lensLabel": "Dead wood",
+   "annotation": {
+    "headline": "It piles up.",
+    "detail": "Every year, a little more.",
+    "side": "left"
+   }
+  },
+  "explainedBy": "They allow highly flammable dead wood to accumulate on the forest floor",
+  "storyboard": {
+   "claim": "Suppressed fires leave the fuel behind.",
+   "concreteVisual": "A forest floor heaped with dry branches; the camera zooms in on the pile.",
+   "onScreenText": "Dead wood / It piles up.",
+   "relationToPrevious": "From suppressing fires to the cost of suppressing them.",
+   "addedInformation": "The hidden risk is a heap of dead wood."
+  }
+ },
+ {
+  "i": 82,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "assetRequests": [
+   {
+    "id": "c2-spark-dry-forest",
+    "mode": "scene",
+    "prompt": "wide shot of a dry forest floor thick with dead wood, a single orange spark landing on it, dusk light from camera-left, hard, dark trunks"
+   },
+   {
+    "id": "c2-burned-giants",
+    "mode": "scene",
+    "prompt": "the black charred trunks of huge old trees standing in a burned forest, orange embers glowing at their bases, grey smoke, low hard light from camera-right, nobody there"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the fire that finally sparks",
+   "action": "a spark, then the oldest trees destroyed",
+   "payoff": "the hidden risk burns the strongest"
+  },
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 164,
+   "before": {
+    "image": "scenes/antifragile/c2-spark-dry-forest.png",
+    "label": "One spark",
+    "headline": "The dead wood catches",
+    "tone": "danger",
+    "focalY": 0.55
+   },
+   "after": {
+    "image": "scenes/antifragile/c2-burned-giants.png",
+    "label": "After",
+    "headline": "The oldest trees fall",
+    "tone": "danger",
+    "focalY": 0.55
+   },
+   "matchLine": {
+    "y": 0.55,
+    "style": "horizon",
+    "label": "burns hot"
+   }
+  },
+  "explainedBy": "When the fire sparks it burns so hot it destroys the oldest, most robust trees, as the hidden risk the turkey ran",
+  "storyboard": {
+   "claim": "The hidden risk burns the strongest trees.",
+   "concreteVisual": "A split: a spark on a dry forest floor, then black trunks of the old giants.",
+   "onScreenText": "One spark / The dead wood catches / After / The oldest trees fall",
+   "relationToPrevious": "From the accumulated fuel to the result.",
+   "addedInformation": "The result is the destroyed giants."
+  }
+ },
+ {
+  "i": 83,
+  "cast": [],
+  "concept": null,
+  "noVisual": null,
+  "shotScale": "medium",
+  "lighting": "noirSpotlight",
+  "assetRequests": [
+   {
+    "id": "c2-fire-glow-horizon",
+    "mode": "scene",
+    "prompt": "wide eye-level, a burning forest far away on a ridge, orange glow on the horizon under dark smoke, a dirt road in front, hard orange key from the horizon, dark foreground"
+   },
+   {
+    "id": "c2-lone-person-back",
+    "mode": "cutout",
+    "prompt": "a person standing alone seen from behind in a plain dark jacket, arms by the sides, looking out, full body"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "how to survive the fire",
+   "action": "one person facing the fire glow",
+   "payoff": "how to build yourself up to the heat"
+  },
+  "cutoutStage": {
+   "shotScale": "medium",
+   "focus": "person",
+   "backdrop": {
+    "image": "scenes/antifragile/c2-fire-glow-horizon.png",
+    "dim": 0.05,
+    "kenBurns": "pushIn"
+   },
+   "actors": [
+    {
+     "id": "person",
+     "image": "scenes/antifragile/c2-lone-person-back.png",
+     "x": 960,
+     "y": 780,
+     "height": 600,
+     "enter": "fade",
+     "action": "stand",
+     "actionAt": 82,
+     "plane": "near"
+    }
+   ],
+   "banner": {
+    "text": "Built for the heat?",
+    "at": 113
+   }
+  },
+  "explainedBy": "The question is how a person builds up to survive the forest fire",
+  "storyboard": {
+   "claim": "One person faces the glow and has to be ready.",
+   "concreteVisual": "A person from behind on a dirt road facing a burning ridge.",
+   "onScreenText": "Built for the heat?",
+   "relationToPrevious": "From the economy's fire to the individual's.",
+   "addedInformation": "Ends the part on the question the next part answers."
+  }
+ }
+]

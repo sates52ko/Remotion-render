@@ -1,0 +1,32 @@
+{
+  "slug": "antifragile",
+  "at": "2026-12-15T05:59:21.298Z",
+  "input": {
+    "sha256": "4fa7df76efa8a2ce840af9a2743c78d6789b233f94feff1f787ba52593225682",
+    "source": "public/captions/antifragile.vtt"
+  },
+  "corpus": 57,
+  "policy": {
+    "reviewRunsPer1000": 0.6
+  },
+  "runs": {
+    "per1000": 0,
+    "said": []
+  },
+  "answerWords": 2.6,
+  "style": {
+    "nn": "dracula-case-file-v4-2026-11-18",
+    "sim": 0.718
+  },
+  "topic": {
+    "nn": "essentialism-the-disciplined-pursuit-of-less",
+    "sim": 0.219
+  },
+  "channelMedian": {
+    "runs": 1.2,
+    "answerWords": 9.6,
+    "style": 0.583,
+    "topic": 0.267
+  },
+  "verdict": "OK"
+}

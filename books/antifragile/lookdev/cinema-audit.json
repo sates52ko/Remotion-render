@@ -1,0 +1,293 @@
+{
+  "at": "2026-12-15T06:22:59.824Z",
+  "lookdev": true,
+  "cinema": 4,
+  "summary": {
+    "singleWorld": {
+      "illustratedBook": true,
+      "flatRigScenes": 1,
+      "paletteGrade": true
+    },
+    "illustrated": {
+      "share": 0.875,
+      "fluxImages": 8,
+      "goal": [
+        0.6,
+        0.75
+      ]
+    },
+    "composition": {
+      "shots": {
+        "wide": 3,
+        "twoShot": 1,
+        "medium": 2,
+        "closeUp": 2
+      },
+      "shotEntropy": 1.906,
+      "placeEntropy": 2.807,
+      "topPlace": {
+        "id": "img:scenes/antifragile/lookdev-hook-one-box.png",
+        "share": 0.125
+      },
+      "sameShotRuns": 0,
+      "toldShare": 0
+    },
+    "text": {
+      "voEcho": {
+        "count": 0,
+        "of": 4,
+        "share": 0,
+        "short": {
+          "count": 0,
+          "of": 5,
+          "share": 0
+        }
+      },
+      "structureLeaks": 1,
+      "namePlateRepeatShare": 0,
+      "geometryViolations": 3
+    },
+    "hero": {
+      "count": 7,
+      "covered": 0
+    },
+    "cards": {
+      "textCardShare": 0,
+      "max": 0.25
+    },
+    "motion": {
+      "eventsPerMin": 27.4,
+      "deadStretches": 4,
+      "kenBurnsRuns": 0
+    },
+    "meliesCraft": {
+      "transitions": 7,
+      "hardCutShare": 1,
+      "markedScenes": 0,
+      "markedShare": 0,
+      "longestMarkedRun": 0,
+      "axisFlips": 0,
+      "deadOnNonHero": 4,
+      "heldScenes": 0,
+      "buzzwordPrompts": 0,
+      "promptsChecked": 0,
+      "explainBeats": 1,
+      "readyOfAll": 0,
+      "causalOpportunities": 0
+    }
+  },
+  "hero": {
+    "count": 7,
+    "covered": 0,
+    "moments": [
+      {
+        "title": "The green stamp",
+        "beats": [
+          1,
+          1
+        ],
+        "scenes": 0,
+        "pictureRun": 0,
+        "covered": false,
+        "why": "longest picture run 0 (< 2)"
+      },
+      {
+        "title": "One stone, a thousand pebbles",
+        "beats": [
+          2,
+          2
+        ],
+        "scenes": 0,
+        "pictureRun": 0,
+        "covered": false,
+        "why": "longest picture run 0 (< 2)"
+      },
+      {
+        "title": "The turkey on day 1000",
+        "beats": [
+          4,
+          4
+        ],
+        "scenes": 0,
+        "pictureRun": 0,
+        "covered": false,
+        "why": "longest picture run 0 (< 2)"
+      },
+      {
+        "title": "330 becomes 335",
+        "beats": [
+          5,
+          5
+        ],
+        "scenes": 0,
+        "pictureRun": 0,
+        "covered": false,
+        "why": "longest picture run 0 (< 2)"
+      },
+      {
+        "title": "Fat Tony turns $300,000 into $18 million",
+        "beats": [
+          7,
+          7
+        ],
+        "scenes": 0,
+        "pictureRun": 0,
+        "covered": false,
+        "why": "longest picture run 0 (< 2)"
+      },
+      {
+        "title": "Thales rents the olive presses",
+        "beats": [
+          8,
+          8
+        ],
+        "scenes": 0,
+        "pictureRun": 0,
+        "covered": false,
+        "why": "longest picture run 0 (< 2)"
+      },
+      {
+        "title": "The envelope",
+        "beats": [
+          12,
+          12
+        ],
+        "scenes": 0,
+        "pictureRun": 0,
+        "covered": false,
+        "why": "longest picture run 0 (< 2)"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "area": "composition",
+      "code": "FLAT_RIG_IN_ILLUSTRATED_BOOK",
+      "message": "castMode \"illustrated\": 1 scene(s) use the flat-vector rig (told/figure) — the book's world is painted: stage them as cutoutStage / annotatedScene / editorialSpread / upClose / comicStrip"
+    },
+    {
+      "area": "text",
+      "code": "STRUCTURE_LEAK",
+      "message": "lookdev-healer: \"PART 6\" puts the narration's structure on screen (only a chapterInterstitial names a part)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "lookdev-hook: \"What most people believe about this book\" (headline) overlaps \"Antifragile just means resilient?\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "lookdev-tony-stage: \"Capped loss, open upside\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "lookdev-fat-tony-bet: \"$300,000 → $18 million\" (sticker) ends at y 874 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "lookdev-hook: 5.7 s with no visual event (frames 0–171) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "lookdev-tony-stage: 4.3 s with no visual event (frames 80–210) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "lookdev-healer: 4.7 s with no visual event (frames 70–210) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "lookdev-convexity: 7.3 s with no visual event (frames 20–240) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "lookdev-hook: 5.7 s with no visual event (frames 0–171) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "lookdev-tony-stage: 4.3 s with no visual event (frames 80–210) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "lookdev-healer: 4.7 s with no visual event (frames 70–210) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "lookdev-convexity: 7.3 s with no visual event (frames 20–240) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "EXPLAINS_CEILING",
+      "message": "explain-ready beats are 0 % of all beats (the ceiling of a mute sample's EXPLAINS); 0 causal beat(s) staged as a static place / photograph"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"The green stamp\" (beats 1–1): longest picture run 0 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"One stone, a thousand pebbles\" (beats 2–2): longest picture run 0 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"The turkey on day 1000\" (beats 4–4): longest picture run 0 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"330 becomes 335\" (beats 5–5): longest picture run 0 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"Fat Tony turns $300,000 into $18 million\" (beats 7–7): longest picture run 0 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"Thales rents the olive presses\" (beats 8–8): longest picture run 0 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"The envelope\" (beats 12–12): longest picture run 0 (< 2)"
+    }
+  ],
+  "geometry": {
+    "violations": [
+      {
+        "code": "OVERLAP",
+        "scene": "lookdev-hook",
+        "message": "lookdev-hook: \"What most people believe about this book\" (headline) overlaps \"Antifragile just means resilient?\" (headline)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "lookdev-tony-stage",
+        "message": "lookdev-tony-stage: \"Capped loss, open upside\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "lookdev-fat-tony-bet",
+        "message": "lookdev-fat-tony-bet: \"$300,000 → $18 million\" (sticker) ends at y 874 — below the v1 mute crop (810)"
+      }
+    ],
+    "byCode": {
+      "OVERLAP": 1,
+      "CROP_V1": 2
+    },
+    "scenesChecked": 6
+  }
+}

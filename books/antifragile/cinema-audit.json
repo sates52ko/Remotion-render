@@ -1,0 +1,1165 @@
+{
+  "at": "2026-12-15T09:52:30.015Z",
+  "config": "books/antifragile/config.antidote.json",
+  "cinema": 4,
+  "summary": {
+    "singleWorld": {
+      "illustratedBook": true,
+      "flatRigScenes": 0,
+      "paletteGrade": true
+    },
+    "illustrated": {
+      "share": 0.963,
+      "fluxImages": 260,
+      "goal": [
+        0.6,
+        0.75
+      ]
+    },
+    "composition": {
+      "shots": {
+        "wide": 71,
+        "medium": 76,
+        "closeUp": 32,
+        "twoShot": 11,
+        "overShoulder": 1
+      },
+      "shotEntropy": 1.768,
+      "placeEntropy": 7.246,
+      "topPlace": {
+        "id": "img:scenes/antifragile/lookdev-trading-room.png",
+        "share": 0.020942408376963352
+      },
+      "sameShotRuns": 0,
+      "toldShare": 0
+    },
+    "text": {
+      "voEcho": {
+        "count": 13,
+        "of": 19,
+        "share": 0.6842105263157895,
+        "short": {
+          "count": 51,
+          "of": 156,
+          "share": 0.3269230769230769
+        }
+      },
+      "structureLeaks": 0,
+      "namePlateRepeatShare": 0,
+      "geometryViolations": 36
+    },
+    "hero": {
+      "count": 7,
+      "covered": 0
+    },
+    "cards": {
+      "textCardShare": 0.026,
+      "max": 0.25
+    },
+    "motion": {
+      "eventsPerMin": 25.3,
+      "deadStretches": 52,
+      "kenBurnsRuns": 1
+    },
+    "meliesCraft": {
+      "transitions": 199,
+      "hardCutShare": 0.658,
+      "markedScenes": 1,
+      "markedShare": 0.005,
+      "longestMarkedRun": 1,
+      "axisFlips": 0,
+      "deadOnNonHero": 52,
+      "heldScenes": 6,
+      "buzzwordPrompts": 0,
+      "promptsChecked": 298,
+      "explainBeats": 147,
+      "readyOfAll": 0.395,
+      "causalOpportunities": 2
+    }
+  },
+  "hero": {
+    "count": 7,
+    "covered": 0,
+    "moments": [
+      {
+        "title": "The green stamp",
+        "beats": [
+          1,
+          1
+        ],
+        "scenes": 1,
+        "pictureRun": 1,
+        "covered": false,
+        "why": "longest picture run 1 (< 2)"
+      },
+      {
+        "title": "One stone, a thousand pebbles",
+        "beats": [
+          2,
+          2
+        ],
+        "scenes": 1,
+        "pictureRun": 1,
+        "covered": false,
+        "why": "longest picture run 1 (< 2)"
+      },
+      {
+        "title": "The turkey on day 1000",
+        "beats": [
+          4,
+          4
+        ],
+        "scenes": 1,
+        "pictureRun": 1,
+        "covered": false,
+        "why": "longest picture run 1 (< 2)"
+      },
+      {
+        "title": "330 becomes 335",
+        "beats": [
+          5,
+          5
+        ],
+        "scenes": 1,
+        "pictureRun": 1,
+        "covered": false,
+        "why": "longest picture run 1 (< 2)"
+      },
+      {
+        "title": "Fat Tony turns $300,000 into $18 million",
+        "beats": [
+          7,
+          7
+        ],
+        "scenes": 1,
+        "pictureRun": 1,
+        "covered": false,
+        "why": "longest picture run 1 (< 2)"
+      },
+      {
+        "title": "Thales rents the olive presses",
+        "beats": [
+          8,
+          8
+        ],
+        "scenes": 1,
+        "pictureRun": 1,
+        "covered": false,
+        "why": "longest picture run 1 (< 2)"
+      },
+      {
+        "title": "The envelope",
+        "beats": [
+          12,
+          12
+        ],
+        "scenes": 1,
+        "pictureRun": 1,
+        "covered": false,
+        "why": "longest picture run 1 (< 2)"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-51: \"remove all stress and you kill it\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-51: \"remove all stress and you get touristification\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-54: \"30 days in a soft bed\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-71: \"I bet against the turkey every time.\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-79: \"try to remove the boom-bust cycle\" repeats the narration (80% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-89: \"Back to 330 lb, and not only that\" repeats the narration (75% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-103: \"389 children, first group of doctors\" repeats the narration (80% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-104: \"The 215 go to a second group\" repeats the narration (75% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-108: \"The third group, the final 116\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-111: \"He finds a reason to cut\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-119: \"They predict. He does not care.\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-124: \"I just needed the right shape.\" repeats the narration (100% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "text",
+      "code": "VO_ECHO",
+      "message": "scene-171: \"A patented pill on a bad diet\" repeats the narration (75% of its words are being said) — 2–5 words the image does not say, or no headline"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-35: \"1 ft x 30\" (sticker) ends at y 855 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-56: \"Lebanon, civil war\" (banner) overlaps \"Mortar fire\" (label)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-69: \"Wednesday before Thanksgiving\" (label) overlaps \"The butcher ends it\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-78: \"Every failure bailed out\" (label) overlaps \"No chef goes bankrupt\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-82: \"One spark\" (label) overlaps \"The dead wood catches\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-82: \"After\" (label) overlaps \"The oldest trees fall\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-87: \"A biological telegram\" (sticker) ends at y 834 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-92: \"Never ruined\" (sticker) ends at y 895 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-96: \"A false calm\" (sticker) ends at y 915 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-99: \"330 times\" (label) overlaps \"1 lb, again and again\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-102: \"New York, 1930s: 389 children\" (sticker) ends at y 814 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-110: \"Doing nothing is not billable\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-111: \"He finds a reason to cut\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-117: \"Oil, January 1991\" (caption) overlaps \"The Gulf War begins\" (label)"
+    },
+    {
+      "area": "geometry",
+      "code": "EDGE_CLIP",
+      "message": "scene-118: \"Cut loose from supply and demand\" (sticker) ends at y 954 — under the 2.39:1 bottom matte (942)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-118: \"Cut loose from supply and demand\" (sticker) ends at y 954 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-119: \"They predict. He does not care.\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-120: \"No foreign ministers' names\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-124: \"Shape beats prediction\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-135: \"Summer\" (label) overlaps \"Harvest overflowing\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-140: \"Decades later\" (label) overlaps \"Bags carried by hand\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-150: \"Market down 40%\" (label) overlaps \"Half the retirement gone\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-167: \"Processed, synthetic food\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-169: \"Body and tech both fail\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-171: \"ADD\" (label) overlaps \"A patented pill on a bad diet\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-171: \"REMOVE\" (label) overlaps \"Refined sugar, gone\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-176: \"No fine, no suit\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-180: \"Other people's money\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-183: \"Upside: all\" (sticker) ends at y 855 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-185: \"THE DECREE\" (label) overlaps \"Regulate it or shut it down\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-185: \"THE RETURN\" (label) overlaps \"Back to the mansion\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-191: \"He picks it up\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-193: \"The final statement\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-196: \"PREDICTION\" (label) overlaps \"Guessing the future\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "OVERLAP",
+      "message": "scene-196: \"POSITIONING\" (label) overlaps \"Downside bolted down\" (headline)"
+    },
+    {
+      "area": "geometry",
+      "code": "CROP_V1",
+      "message": "scene-199: \"Which he did\" (callout) ends at y 931 — below the v1 mute crop (810)"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-04: 9.9 s with no visual event (frames 0–297) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-09: 10.6 s with no visual event (frames 0–319) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-11: 4.1 s with no visual event (frames 110–233) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-13: 5.5 s with no visual event (frames 150–316) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-14: 8.0 s with no visual event (frames 110–351) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-18: 5.2 s with no visual event (frames 90–247) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-21: 9.0 s with no visual event (frames 0–269) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-31: 5.7 s with no visual event (frames 110–281) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-34: 10.7 s with no visual event (frames 0–321) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-39: 4.2 s with no visual event (frames 90–216) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-47: 4.1 s with no visual event (frames 123–247) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-47: 5.6 s with no visual event (frames 247–415) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-49: 6.5 s with no visual event (frames 0–196) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-53: 4.2 s with no visual event (frames 10–137) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-53: 4.3 s with no visual event (frames 137–265) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-62: 8.5 s with no visual event (frames 0–256) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-65: 4.1 s with no visual event (frames 116–240) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-69: 4.7 s with no visual event (frames 0–140) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-69: 4.3 s with no visual event (frames 140–269) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-82: 4.2 s with no visual event (frames 0–125) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-89: 5.9 s with no visual event (frames 91–269) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-90: 8.0 s with no visual event (frames 12–252) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-95: 7.0 s with no visual event (frames 80–291) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-99: 5.4 s with no visual event (frames 72–235) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-103: 8.9 s with no visual event (frames 0–267) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-104: 11.6 s with no visual event (frames 0–348) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-105: 6.8 s with no visual event (frames 0–204) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-106: 6.7 s with no visual event (frames 40–240) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-108: 11.0 s with no visual event (frames 0–329) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-123: 4.5 s with no visual event (frames 58–194) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-127: 7.6 s with no visual event (frames 100–328) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-128: 8.1 s with no visual event (frames 150–394) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-130: 13.4 s with no visual event (frames 0–401) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-135: 4.3 s with no visual event (frames 100–230) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-140: 9.8 s with no visual event (frames 90–384) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-143: 5.1 s with no visual event (frames 0–154) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-149: 7.5 s with no visual event (frames 0–225) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-150: 8.9 s with no visual event (frames 100–367) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-151: 10.0 s with no visual event (frames 70–370) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-155: 8.0 s with no visual event (frames 100–339) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-159: 11.4 s with no visual event (frames 0–343) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-160: 4.2 s with no visual event (frames 150–276) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-161: 6.0 s with no visual event (frames 190–369) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-163: 5.3 s with no visual event (frames 90–250) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-165: 4.3 s with no visual event (frames 10–138) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-165: 4.5 s with no visual event (frames 138–273) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-166: 5.1 s with no visual event (frames 110–264) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-175: 4.3 s with no visual event (frames 10–139) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-177: 12.3 s with no visual event (frames 0–370) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-181: 4.5 s with no visual event (frames 130–264) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-182: 5.2 s with no visual event (frames 0–156) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "DEAD_MOTION_STRETCH",
+      "message": "scene-196: 4.3 s with no visual event (frames 0–130) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "motion",
+      "code": "KEN_BURNS_RUN",
+      "message": "scene-103…scene-105: 3 scenes in a row whose only motion is the background drift"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-04: 9.9 s with no visual event (frames 0–297) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-09: 10.6 s with no visual event (frames 0–319) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-11: 4.1 s with no visual event (frames 110–233) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-13: 5.5 s with no visual event (frames 150–316) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-14: 8.0 s with no visual event (frames 110–351) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-18: 5.2 s with no visual event (frames 90–247) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-21: 9.0 s with no visual event (frames 0–269) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-31: 5.7 s with no visual event (frames 110–281) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-34: 10.7 s with no visual event (frames 0–321) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-39: 4.2 s with no visual event (frames 90–216) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-47: 4.1 s with no visual event (frames 123–247) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-47: 5.6 s with no visual event (frames 247–415) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-49: 6.5 s with no visual event (frames 0–196) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-53: 4.2 s with no visual event (frames 10–137) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-53: 4.3 s with no visual event (frames 137–265) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-62: 8.5 s with no visual event (frames 0–256) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-65: 4.1 s with no visual event (frames 116–240) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-69: 4.7 s with no visual event (frames 0–140) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-69: 4.3 s with no visual event (frames 140–269) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-82: 4.2 s with no visual event (frames 0–125) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-89: 5.9 s with no visual event (frames 91–269) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-90: 8.0 s with no visual event (frames 12–252) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-95: 7.0 s with no visual event (frames 80–291) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-99: 5.4 s with no visual event (frames 72–235) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-103: 8.9 s with no visual event (frames 0–267) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-104: 11.6 s with no visual event (frames 0–348) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-105: 6.8 s with no visual event (frames 0–204) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-106: 6.7 s with no visual event (frames 40–240) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-108: 11.0 s with no visual event (frames 0–329) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-123: 4.5 s with no visual event (frames 58–194) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-127: 7.6 s with no visual event (frames 100–328) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-128: 8.1 s with no visual event (frames 150–394) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-130: 13.4 s with no visual event (frames 0–401) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-135: 4.3 s with no visual event (frames 100–230) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-140: 9.8 s with no visual event (frames 90–384) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-143: 5.1 s with no visual event (frames 0–154) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-149: 7.5 s with no visual event (frames 0–225) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-150: 8.9 s with no visual event (frames 100–367) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-151: 10.0 s with no visual event (frames 70–370) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-155: 8.0 s with no visual event (frames 100–339) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-159: 11.4 s with no visual event (frames 0–343) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-160: 4.2 s with no visual event (frames 150–276) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-161: 6.0 s with no visual event (frames 190–369) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-163: 5.3 s with no visual event (frames 90–250) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-165: 4.3 s with no visual event (frames 10–138) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-165: 4.5 s with no visual event (frames 138–273) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-166: 5.1 s with no visual event (frames 110–264) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-175: 4.3 s with no visual event (frames 10–139) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-177: 12.3 s with no visual event (frames 0–370) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-181: 4.5 s with no visual event (frames 130–264) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-182: 5.2 s with no visual event (frames 0–156) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "DEAD_STRETCH_ON_NON_HERO",
+      "message": "scene-196: 4.3 s with no visual event (frames 0–130) — a camera-tour stop, an in-scene cut, a pose or an entry on a word"
+    },
+    {
+      "area": "meliesCraft",
+      "code": "EXPLAINS_CEILING",
+      "message": "explain-ready beats are 40 % of all beats (the ceiling of a mute sample's EXPLAINS); 2 causal beat(s) staged as a static place / photograph (scene-52, scene-129)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"The green stamp\" (beats 1–1): longest picture run 1 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"One stone, a thousand pebbles\" (beats 2–2): longest picture run 1 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"The turkey on day 1000\" (beats 4–4): longest picture run 1 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"330 becomes 335\" (beats 5–5): longest picture run 1 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"Fat Tony turns $300,000 into $18 million\" (beats 7–7): longest picture run 1 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"Thales rents the olive presses\" (beats 8–8): longest picture run 1 (< 2)"
+    },
+    {
+      "area": "hero",
+      "code": "HERO_MOMENT_THIN",
+      "message": "hero moment \"The envelope\" (beats 12–12): longest picture run 1 (< 2)"
+    }
+  ],
+  "geometry": {
+    "violations": [
+      {
+        "code": "CROP_V1",
+        "scene": "scene-35",
+        "message": "scene-35: \"1 ft x 30\" (sticker) ends at y 855 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-56",
+        "message": "scene-56: \"Lebanon, civil war\" (banner) overlaps \"Mortar fire\" (label)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-69",
+        "message": "scene-69: \"Wednesday before Thanksgiving\" (label) overlaps \"The butcher ends it\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-78",
+        "message": "scene-78: \"Every failure bailed out\" (label) overlaps \"No chef goes bankrupt\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-82",
+        "message": "scene-82: \"One spark\" (label) overlaps \"The dead wood catches\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-82",
+        "message": "scene-82: \"After\" (label) overlaps \"The oldest trees fall\" (headline)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-87",
+        "message": "scene-87: \"A biological telegram\" (sticker) ends at y 834 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-92",
+        "message": "scene-92: \"Never ruined\" (sticker) ends at y 895 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-96",
+        "message": "scene-96: \"A false calm\" (sticker) ends at y 915 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-99",
+        "message": "scene-99: \"330 times\" (label) overlaps \"1 lb, again and again\" (headline)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-102",
+        "message": "scene-102: \"New York, 1930s: 389 children\" (sticker) ends at y 814 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-110",
+        "message": "scene-110: \"Doing nothing is not billable\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-111",
+        "message": "scene-111: \"He finds a reason to cut\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-117",
+        "message": "scene-117: \"Oil, January 1991\" (caption) overlaps \"The Gulf War begins\" (label)"
+      },
+      {
+        "code": "EDGE_CLIP",
+        "scene": "scene-118",
+        "message": "scene-118: \"Cut loose from supply and demand\" (sticker) ends at y 954 — under the 2.39:1 bottom matte (942)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-118",
+        "message": "scene-118: \"Cut loose from supply and demand\" (sticker) ends at y 954 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-119",
+        "message": "scene-119: \"They predict. He does not care.\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-120",
+        "message": "scene-120: \"No foreign ministers' names\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-124",
+        "message": "scene-124: \"Shape beats prediction\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-135",
+        "message": "scene-135: \"Summer\" (label) overlaps \"Harvest overflowing\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-140",
+        "message": "scene-140: \"Decades later\" (label) overlaps \"Bags carried by hand\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-150",
+        "message": "scene-150: \"Market down 40%\" (label) overlaps \"Half the retirement gone\" (headline)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-167",
+        "message": "scene-167: \"Processed, synthetic food\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-169",
+        "message": "scene-169: \"Body and tech both fail\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-171",
+        "message": "scene-171: \"ADD\" (label) overlaps \"A patented pill on a bad diet\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-171",
+        "message": "scene-171: \"REMOVE\" (label) overlaps \"Refined sugar, gone\" (headline)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-176",
+        "message": "scene-176: \"No fine, no suit\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-180",
+        "message": "scene-180: \"Other people's money\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-183",
+        "message": "scene-183: \"Upside: all\" (sticker) ends at y 855 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-185",
+        "message": "scene-185: \"THE DECREE\" (label) overlaps \"Regulate it or shut it down\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-185",
+        "message": "scene-185: \"THE RETURN\" (label) overlaps \"Back to the mansion\" (headline)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-191",
+        "message": "scene-191: \"He picks it up\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-193",
+        "message": "scene-193: \"The final statement\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-196",
+        "message": "scene-196: \"PREDICTION\" (label) overlaps \"Guessing the future\" (headline)"
+      },
+      {
+        "code": "OVERLAP",
+        "scene": "scene-196",
+        "message": "scene-196: \"POSITIONING\" (label) overlaps \"Downside bolted down\" (headline)"
+      },
+      {
+        "code": "CROP_V1",
+        "scene": "scene-199",
+        "message": "scene-199: \"Which he did\" (callout) ends at y 931 — below the v1 mute crop (810)"
+      }
+    ],
+    "byCode": {
+      "CROP_V1": 19,
+      "OVERLAP": 16,
+      "EDGE_CLIP": 1
+    },
+    "scenesChecked": 172
+  }
+}

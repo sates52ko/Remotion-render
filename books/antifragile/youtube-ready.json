@@ -1,0 +1,15 @@
+{
+  "slug": "antifragile",
+  "status": "NOT_READY",
+  "at": "2026-12-15T13:22:20.283Z",
+  "metaSha256": "7cd3f8ff78f20e9420e4b8d33eae02bfa2392758f80da740737842c75ef38eea",
+  "mdSha256": "c2b6e31986dd11bfbb367b8be647ef404b913c1d82c62371640af2e616e0e458",
+  "cleanVttSha256": "2cf0bf46769e2abfc367bef7a44c5702fa689866e50190b97835b64413d55e15",
+  "errors": [
+    "CHAPTERS_NOT_IN_DESCRIPTION: 1 chapter(s) missing from the description's timestamp list (e.g. \"16:03 Fat Tony's Bet: $300,000 Into $18 Million\") — YouTube reads chapters only from the description"
+  ],
+  "warnings": [
+    "TITLES PRIMARY_LACKS_CTR_ANCHOR: titles[0] is bare search-only — stack a book-specific anchor/curiosity hook after \"Antifragile Summary/Explained:\" for higher Browse CTR",
+    "HOOK_UNVERIFIED: no books/antifragile/thumbnail-check.json — run render-thumbnails.js (it checks the hook pixels in every variant)"
+  ]
+}

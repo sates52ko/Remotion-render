@@ -1,0 +1,2199 @@
+[
+ {
+  "i": 125,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the commodities trading pit",
+   "action": "a spotlight rings the centre of the pit where the fortune was made",
+   "payoff": "the master of green lumber"
+  },
+  "assetRequests": [
+   {
+    "id": "a4-pit",
+    "mode": "scene",
+    "prompt": "A 1990s commodities trading pit seen from the rail, a stepped octagonal floor scattered with paper slips, banks of bright overhead lights with a hard top key, dark edges, no people"
+   }
+  ],
+  "explainedBy": "One confident trader stands alone in the pit, the man who made a fortune on green lumber contracts.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A pit trader makes a fortune on green lumber contracts",
+   "concreteVisual": "The stepped trading pit under hard lights, a spotlight ringing its centre: \"A fortune in the pit\".",
+   "onScreenText": "A trader makes a fortune on lumber contracts",
+   "relationToPrevious": "Opens the new story after the Fat Tony bet",
+   "addedInformation": "Introduces the trader the anecdote is about"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/a4-pit.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 640,
+     "rx": 420,
+     "ry": 260,
+     "label": "A trader makes a fortune on lumber contracts",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 30
+    }
+   ]
+  }
+ },
+ {
+  "i": 126,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "continue": true,
+  "shotScale": "twoShot",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the master and the questioner",
+   "action": "a second trader corners the master and asks his view",
+   "payoff": "revered, but about to be asked something he cannot answer"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a4-pit.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "twoShot",
+   "actors": [
+    {
+     "id": "pit-trader",
+     "image": "scenes/antifragile/a4-pit-trader.png",
+     "x": 620,
+     "y": 640,
+     "height": 640,
+     "enter": "fade",
+     "at": 0
+    },
+    {
+     "id": "pit-trader2",
+     "image": "scenes/antifragile/a4-pit-trader2.png",
+     "x": 1340,
+     "y": 640,
+     "height": 620,
+     "enter": "right",
+     "at": 15
+    }
+   ],
+   "props": [],
+   "connectors": [
+    {
+     "from": {
+      "x": 1150,
+      "y": 420
+     },
+     "to": {
+      "x": 800,
+      "y": 420
+     },
+     "label": "asks his insight",
+     "at": 70
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-pit-trader2",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: an eager younger trader in his 30s in a trading jacket, leaning forward, one hand raised to ask a question, a small notepad in the other hand"
+   }
+  ],
+  "explainedBy": "The second trader steps up to the revered master and puts a question to him: the asker and the one asked.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Revered as a master, he is cornered by another trader who asks about forestry",
+   "concreteVisual": "Younger trader leaning toward the master with a question, an arc between them",
+   "onScreenText": "asks his insight",
+   "relationToPrevious": "Same pit, a second person enters and addresses the first",
+   "addedInformation": "Shows the master being asked for expertise"
+  }
+ },
+ {
+  "i": 127,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "what green lumber means",
+   "action": "planks painted green wipe into freshly cut wood",
+   "payoff": "the master never knew the real meaning"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 100,
+   "before": {
+    "image": "scenes/antifragile/a4-painted-planks.png",
+    "label": "What he pictured",
+    "headline": "Wood painted green"
+   },
+   "after": {
+    "image": "scenes/antifragile/a4-fresh-logs.png",
+    "label": "What it is",
+    "headline": "Fresh-cut, undried"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-painted-planks",
+    "mode": "scene",
+    "prompt": "A neat stack of lumber planks each painted bright green with a brush, a paint can and brush on a sawhorse, flat daylight from an open yard door camera-left, no people"
+   },
+   {
+    "id": "a4-fresh-logs",
+    "mode": "scene",
+    "prompt": "A pile of freshly cut pale logs with wet sap beading on the cut ends, peeled bark and sawdust on the ground, soft daylight from camera-left, no people"
+   }
+  ],
+  "explainedBy": "Green planks wipe into freshly cut, undried logs: his picture of the term against what it really means.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The master trader thought green lumber was wood painted green; it means freshly cut wood",
+   "concreteVisual": "Wipe from painted green planks to fresh logs with sap",
+   "onScreenText": "What he pictured / What it is",
+   "relationToPrevious": "Answers the question the previous beat asked",
+   "addedInformation": "Gives the two meanings side by side"
+  }
+ },
+ {
+  "i": 128,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "knowledge crowding out the trade",
+   "action": "studying trees pulls attention off the prices",
+   "payoff": "the narrative gets in the way of the mechanism",
+   "mechanismSpec": {
+    "cause": "he studies tree biology and sap drying times",
+    "mechanism": [
+     "the narrative of knowledge takes his attention"
+    ],
+    "effect": "he loses focus on pricing, order flow and options"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "Tree biology",
+     "image": "scenes/antifragile/a4-tree-rings.png",
+     "at": 10
+    },
+    {
+     "label": "Sap drying times",
+     "image": "scenes/antifragile/a4-sap-drying.png",
+     "at": 80
+    },
+    {
+     "label": "Eyes off the prices",
+     "image": "scenes/antifragile/a4-blurred-board.png",
+     "at": 150
+    }
+   ],
+   "callout": "Knowledge in the way.",
+   "calloutAt": 200
+  },
+  "assetRequests": [
+   {
+    "id": "a4-tree-rings",
+    "mode": "scene",
+    "prompt": "A cross-section of a tree trunk with dark growth rings and a trickle of sap, a hand lens beside it on a wooden bench, warm desk-lamp key from camera-right, no people"
+   },
+   {
+    "id": "a4-sap-drying",
+    "mode": "scene",
+    "prompt": "Rows of cut planks stacked to dry in a lumber yard with thin spacer sticks between boards, low sun from camera-left, no people"
+   },
+   {
+    "id": "a4-blurred-board",
+    "mode": "scene",
+    "prompt": "A trading board of glowing price columns seen out of focus, soft green and amber lights, dark room, no people"
+   }
+  ],
+  "explainedBy": "Tree biology, then sap drying times, then the price board going out of focus: studying the story costs him the practical mechanism.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "If he studied the narrative he would lose focus on the pricing and the options",
+   "concreteVisual": "Three pictures in order: tree rings, planks drying, a blurred price board",
+   "onScreenText": "Tree biology / Sap drying times / Eyes off the prices",
+   "relationToPrevious": "Explains why the master did not need to know the wood",
+   "addedInformation": "Shows attention moving from the practical mechanism to the story"
+  }
+ },
+ {
+  "i": 129,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the Soviet Harvard illusion",
+   "action": "a flight lecture is delivered to birds that already fly",
+   "payoff": "theory does not make the birds fly"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/a4-bird-lecture.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 640,
+     "cy": 380,
+     "rx": 270,
+     "label": "Aerodynamics lecture",
+     "at": 20
+    },
+    {
+     "cx": 1300,
+     "cy": 760,
+     "rx": 340,
+     "label": "The audience",
+     "at": 90
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-bird-lecture",
+    "mode": "scene",
+    "prompt": "A bare lecture hall seen from the back, a chalkboard covered with a wing cross-section and airflow arrows, rows of small sparrows perched along the wooden benches facing it, cool window light from camera-left, no people"
+   }
+  ],
+  "explainedBy": "A chalkboard lecture on wing aerodynamics, delivered to rows of perched sparrows: lecturing birds on flight.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The Soviet Harvard illusion: lecturing birds on aerodynamics is what makes them fly",
+   "concreteVisual": "A lecture hall with a wing diagram on the board and sparrows on the benches",
+   "onScreenText": "Aerodynamics lecture / The audience",
+   "relationToPrevious": "Moves from the trader to the idea behind the anecdote",
+   "addedInformation": "Makes the absurd belief literal"
+  }
+ },
+ {
+  "i": 130,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "the tinkerer and the academic",
+   "action": "one finds the result, the other writes it up later",
+   "payoff": "practice comes first, the history after"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "Tinkerer",
+     "tag": "Gets there first",
+     "image": "scenes/antifragile/a4-workbench.png",
+     "bullets": []
+    },
+    {
+     "heading": "Academic",
+     "tag": "Tells it afterwards",
+     "image": "scenes/antifragile/a4-academic-desk.png",
+     "bullets": []
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-workbench",
+    "mode": "scene",
+    "prompt": "A cluttered tinkerer's workbench with half-built gadgets, a soldering iron and scattered parts, one hard desk lamp from camera-right, no people"
+   },
+   {
+    "id": "a4-academic-desk",
+    "mode": "scene",
+    "prompt": "A tidy scholar's desk with a manuscript, an inkwell and a closed leather history book, cold north window light from camera-left, no people"
+   }
+  ],
+  "explainedBy": "Two desks side by side: the tinkerer's workbench full of working parts, the academic's desk with the finished history.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The tinkerer finds the result and the academic writes the history",
+   "concreteVisual": "Split frame: messy workbench left, tidy manuscript desk right",
+   "onScreenText": "Tinkerer / Academic",
+   "relationToPrevious": "Turns the bird lecture into the general claim",
+   "addedInformation": "Contrasts who does and who reports"
+  }
+ },
+ {
+  "i": 131,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "the idle olive press",
+   "action": "a heavy press stands unused in a dusty winter courtyard",
+   "payoff": "Part 8 begins"
+  },
+  "transitionOverride": "matchCut",
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "bridge": true,
+   "image": "scenes/antifragile/a4-press-winter.png",
+   "kicker": "PART 8",
+   "title": "The olive presses",
+   "subtitle": "Winter, ancient Greece"
+  },
+  "assetRequests": [
+   {
+    "id": "a4-press-winter",
+    "mode": "scene",
+    "prompt": "A heavy wooden olive press with a long screw beam standing idle in an empty dusty stone courtyard, clay jars along the wall, low winter sun from camera-right casting long shadows, no people"
+   }
+  ],
+  "explainedBy": "A bridge into the next part: the painted courtyard where the idle press waits, the part named on it briefly.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Part eight opens on an idle olive press in a winter courtyard",
+   "concreteVisual": "Painted courtyard with a wooden press and long winter shadows",
+   "onScreenText": "PART 8 / The olive presses",
+   "relationToPrevious": "Closes the Soviet Harvard idea and opens a new part",
+   "addedInformation": "Sets the place and season the story turns on"
+  }
+ },
+ {
+  "i": 132,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Thales and the mocking merchants",
+   "action": "merchants jeer at the poor philosopher",
+   "payoff": "smart but poor"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a4-press-winter.png",
+    "dim": 0.25,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Thales of Miletus",
+    "at": 10
+   },
+   "shotScale": "twoShot",
+   "actors": [
+    {
+     "id": "thales",
+     "image": "scenes/antifragile/a4-thales.png",
+     "x": 520,
+     "y": 640,
+     "height": 640,
+     "enter": "left",
+     "at": 0
+    },
+    {
+     "id": "merchant",
+     "image": "scenes/antifragile/a4-merchant.png",
+     "x": 1180,
+     "y": 640,
+     "height": 620,
+     "flip": true,
+     "enter": "right",
+     "at": 25
+    },
+    {
+     "id": "merchant2",
+     "image": "scenes/antifragile/a4-merchant2.png",
+     "x": 1620,
+     "y": 640,
+     "height": 600,
+     "flip": true,
+     "enter": "right",
+     "at": 40
+    }
+   ],
+   "props": []
+  },
+  "assetRequests": [
+   {
+    "id": "a4-thales",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a thin ancient Greek man in his 50s, grey curly hair and beard, plain cream himation robe, sandals, a small cloth bag of coins at his belt, standing calm and thoughtful"
+   },
+   {
+    "id": "a4-merchant",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a stout ancient Greek merchant in his 40s, ochre tunic, gold ring, laughing and pointing a finger, arms mid-gesture"
+   },
+   {
+    "id": "a4-merchant2",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a lean ancient Greek merchant with a shaved head, red cloak, smirking with folded arms"
+   }
+  ],
+  "explainedBy": "Two merchants laugh and point at the thin philosopher standing alone in the courtyard: they mock him.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Thales is a philosopher the local merchants mock",
+   "concreteVisual": "Thales alone at left, two merchants at right laughing and pointing",
+   "onScreenText": "Thales of Miletus",
+   "relationToPrevious": "Introduces the people in the courtyard set before",
+   "addedInformation": "The one who is mocked meets the ones who mock"
+  }
+ },
+ {
+  "i": 133,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the winter grove and the unknown harvest",
+   "action": "Thales reads the grove while no one knows the summer outcome",
+   "payoff": "the harvest is a gamble"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/a4-grove-winter.png",
+   "kenBurns": "pullOut",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 700,
+     "cy": 560,
+     "rx": 300,
+     "label": "Harvest unknown",
+     "at": 20
+    },
+    {
+     "cx": 1400,
+     "cy": 420,
+     "rx": 300,
+     "label": "Summer decides",
+     "at": 100
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-grove-winter",
+    "mode": "scene",
+    "prompt": "A sloping olive grove in winter, grey-green trees with bare earth between the rows, distant hills under a pale low sky, soft overcast light from above, no people"
+   }
+  ],
+  "explainedBy": "The winter grove with its bare rows: the harvest to come cannot be told from what stands here, bounty or failure.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "It is winter and no one knows whether summer brings a bounty or a failure",
+   "concreteVisual": "Wide winter olive grove with two circled areas",
+   "onScreenText": "Harvest unknown / Summer decides",
+   "relationToPrevious": "Moves from the insult to what Thales is looking at",
+   "addedInformation": "Shows the uncertainty the option will exploit"
+  }
+ },
+ {
+  "i": 134,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the deposit",
+   "action": "Thales offers a small sum to a press owner for the right to use his press",
+   "payoff": "a small price now for a right later"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a4-press-winter.png",
+    "dim": 0.25,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "medium",
+   "actors": [
+    {
+     "id": "thales",
+     "image": "scenes/antifragile/a4-thales.png",
+     "x": 540,
+     "y": 640,
+     "height": 640,
+     "enter": "left",
+     "at": 0
+    },
+    {
+     "id": "owner",
+     "image": "scenes/antifragile/a4-owner.png",
+     "x": 1360,
+     "y": 640,
+     "height": 620,
+     "flip": true,
+     "enter": "right",
+     "at": 20
+    }
+   ],
+   "props": [],
+   "connectors": [
+    {
+     "from": {
+      "x": 760,
+      "y": 520
+     },
+     "to": {
+      "x": 1140,
+      "y": 520
+     },
+     "label": "small deposit",
+     "at": 70
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-owner",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a heavyset ancient Greek olive-press owner in his 50s, leather apron over a brown tunic, open palm held out, relaxed shrug"
+   }
+  ],
+  "explainedBy": "Thales holds out a small sum toward the press owner, an arc labeled as the deposit running from one to the other.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Thales offers the owners a tiny deposit for the right to use their presses",
+   "concreteVisual": "Thales and a press owner facing each other with an arc between them",
+   "onScreenText": "small deposit",
+   "relationToPrevious": "Same courtyard, now Thales acts",
+   "addedInformation": "Shows who gives what to whom"
+  }
+ },
+ {
+  "i": 135,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "winter to summer at the press",
+   "action": "the idle courtyard wipes into a courtyard overflowing with olives",
+   "payoff": "the harvest is unprecedented"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 100,
+   "before": {
+    "image": "scenes/antifragile/a4-press-winter.png",
+    "label": "Winter",
+    "headline": "Presses idle"
+   },
+   "after": {
+    "image": "scenes/antifragile/a4-press-summer.png",
+    "label": "Summer",
+    "headline": "Harvest overflowing"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-press-summer",
+    "mode": "scene",
+    "prompt": "The same stone courtyard in summer, heaped wicker baskets of dark ripe olives stacked against the wall and spilling onto the flagstones, hard overhead midday sun, no people"
+   }
+  ],
+  "explainedBy": "The empty winter courtyard wipes into the same courtyard buried in baskets of olives.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The owners take the cash; in summer the harvest is unprecedented",
+   "concreteVisual": "Wipe from the empty winter courtyard to the same place overflowing with olive baskets",
+   "onScreenText": "Winter / Summer",
+   "relationToPrevious": "Time passes from the deposit to the harvest",
+   "addedInformation": "Shows the outcome nobody predicted"
+  }
+ },
+ {
+  "i": 136,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "demand for presses",
+   "action": "olives pile up, carts queue, everyone needs a press",
+   "payoff": "demand skyrockets"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "Olives piling up",
+     "image": "scenes/antifragile/a4-olive-heaps.png",
+     "at": 10
+    },
+    {
+     "title": "Carts waiting",
+     "image": "scenes/antifragile/a4-cart-queue.png",
+     "at": 80
+    },
+    {
+     "title": "Everyone needs a press",
+     "image": "scenes/antifragile/a4-press-busy.png",
+     "at": 150
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-olive-heaps",
+    "mode": "scene",
+    "prompt": "Mountains of ripe olives piled in heaps in a farmyard, the lowest ones starting to darken and wrinkle, hard midday sun, no people"
+   },
+   {
+    "id": "a4-cart-queue",
+    "mode": "scene",
+    "prompt": "A long line of farmers with donkey carts piled with olive sacks waiting at a stone gate, dust in the air, low afternoon sun from camera-left"
+   },
+   {
+    "id": "a4-press-busy",
+    "mode": "scene",
+    "prompt": "A wooden olive press with its beam turning and green oil running, a growing heap of unpressed sacks beside it, warm sun from camera-right, no people"
+   }
+  ],
+  "explainedBy": "Three panels in order: heaps of olives that will rot, a line of carts, and one press with sacks still waiting.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The harvest is massive and every farmer is desperate to press before the olives rot",
+   "concreteVisual": "Three panels: olive heaps, a queue of carts, a busy press with sacks waiting",
+   "onScreenText": "Olives piling up / Carts waiting / Everyone needs a press",
+   "relationToPrevious": "Follows the overflowing courtyard with the consequence",
+   "addedInformation": "Turns \"demand skyrockets\" into a picture"
+  }
+ },
+ {
+  "i": 137,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Thales rents out the presses",
+   "action": "a farmer hands over a heavy purse to the man holding the contracts",
+   "payoff": "a fortune from the right, not the duty"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a4-press-summer.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Contracts in hand",
+    "at": 20
+   },
+   "shotScale": "twoShot",
+   "actors": [
+    {
+     "id": "thales-contracts",
+     "image": "scenes/antifragile/a4-thales-contracts.png",
+     "x": 560,
+     "y": 640,
+     "height": 640,
+     "enter": "left",
+     "at": 0
+    },
+    {
+     "id": "farmer",
+     "image": "scenes/antifragile/a4-farmer.png",
+     "x": 1340,
+     "y": 640,
+     "height": 620,
+     "flip": true,
+     "enter": "right",
+     "at": 20
+    }
+   ],
+   "props": [],
+   "connectors": [
+    {
+     "from": {
+      "x": 1150,
+      "y": 520
+     },
+     "to": {
+      "x": 780,
+      "y": 520
+     },
+     "label": "colossal rent",
+     "at": 80
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-thales-contracts",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a thin ancient Greek man in his 50s, grey curly hair and beard, cream himation robe, holding up three rolled scrolls with red wax seals, composed and quietly pleased"
+   },
+   {
+    "id": "a4-farmer",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a sweating farmer in his 40s in a dusty tunic, holding out a heavy leather purse of coins with both hands, anxious"
+   }
+  ],
+  "explainedBy": "The anxious farmer holds out a heavy purse to Thales, who holds the sealed contracts: he rents the press for a fortune.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Thales holds the contracts and rents the presses at a colossal premium",
+   "concreteVisual": "Thales with sealed scrolls receiving a heavy purse from a farmer in the summer courtyard",
+   "onScreenText": "Contracts in hand / colossal rent",
+   "relationToPrevious": "Pays off the deposit of two beats ago",
+   "addedInformation": "Shows who pays whom and for what"
+  }
+ },
+ {
+  "i": 138,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the worst case",
+   "action": "the camera zooms onto a small pouch with a few coins",
+   "payoff": "the downside is tiny"
+  },
+  "upClose": {
+   "image": "scenes/antifragile/a4-deposit-pouch.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.6,
+    "scale": 2
+   },
+   "zoomAt": 50,
+   "lensLabel": "Tiny deposit",
+   "annotation": {
+    "headline": "The worst case.",
+    "detail": "A small loss.",
+    "side": "right"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-deposit-pouch",
+    "mode": "scene",
+    "prompt": "A small cloth pouch holding a few bronze coins on a rough wooden table, one coin spilled beside it, soft window light from camera-left, shallow depth, no people"
+   }
+  ],
+  "explainedBy": "One small pouch with a few coins, the whole of what Thales could lose if the harvest was bad.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "An option is the right but not the obligation; a bad harvest costs only the tiny deposits",
+   "concreteVisual": "Zoom on a small coin pouch",
+   "onScreenText": "Tiny deposit / The worst case",
+   "relationToPrevious": "Names the instrument and its limited downside",
+   "addedInformation": "Makes the capped loss a single object"
+  }
+ },
+ {
+  "i": 139,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "weather he did not predict",
+   "action": "one grove under a split sky, storm on one half and sun on the other",
+   "payoff": "positioned to gain whichever way the weather goes"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/a4-split-sky.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 520,
+     "cy": 400,
+     "rx": 330,
+     "label": "Crazy weather",
+     "at": 20
+    },
+    {
+     "cx": 1400,
+     "cy": 400,
+     "rx": 330,
+     "label": "Positioned to benefit",
+     "at": 100
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-split-sky",
+    "mode": "scene",
+    "prompt": "An olive grove under a sky divided down the middle, heavy storm clouds with slanting rain over the left half and clear bright sun over the right half, the same grove on both sides, flat daylight, no people"
+   }
+  ],
+  "explainedBy": "One grove under a sky split between storm and sun: he did not forecast it, he stood where either side pays.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The upside was enormous; he did not predict the weather, he positioned to benefit if it went crazy",
+   "concreteVisual": "One grove under a storm on the left and sun on the right",
+   "onScreenText": "Crazy weather / Positioned to benefit",
+   "relationToPrevious": "Closes the Thales story with its lesson",
+   "addedInformation": "Replaces prediction with position"
+  }
+ },
+ {
+  "i": 140,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the Moon and the suitcase",
+   "action": "a lunar landing wipes into a traveler hauling a leather suitcase",
+   "payoff": "brilliant engineering, yet nobody rolled the bag"
+  },
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 90,
+   "before": {
+    "image": "scenes/antifragile/a4-moon.png",
+    "label": "1969",
+    "headline": "A man on the Moon"
+   },
+   "after": {
+    "image": "scenes/antifragile/a4-airport-bag.png",
+    "label": "Decades later",
+    "headline": "Bags carried by hand"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-moon",
+    "mode": "scene",
+    "prompt": "A lunar lander standing on grey dusty regolith under a black sky with Earth small in the distance, hard single sun from camera-left, no people"
+   },
+   {
+    "id": "a4-airport-bag",
+    "mode": "scene",
+    "prompt": "A weary traveler in a 1980s airport concourse hauling a large heavy rectangular leather suitcase by its handle, one shoulder dropped, polished floor, flat fluorescent light from above"
+   }
+  ],
+  "explainedBy": "The Moon lander wipes into an airport where a traveler drags a heavy square suitcase by hand.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "After advanced mathematics put a man on the Moon, travelers still lugged heavy leather suitcases",
+   "concreteVisual": "Wipe from a lunar lander to a traveler hauling a rectangular suitcase",
+   "onScreenText": "1969 / Decades later",
+   "relationToPrevious": "Starts a new example of theory versus practice",
+   "addedInformation": "Contrasts a huge achievement with a daily burden"
+  }
+ },
+ {
+  "i": 141,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the committee and the suitcase",
+   "action": "physicists study a chalkboard while an ordinary suitcase sits unattended",
+   "payoff": "theory does not design luggage"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/a4-physicists.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "pin",
+   "spotlights": [
+    {
+     "cx": 600,
+     "cy": 380,
+     "rx": 290,
+     "label": "Brilliant minds",
+     "at": 20
+    },
+    {
+     "cx": 1350,
+     "cy": 760,
+     "rx": 220,
+     "label": "Just a suitcase",
+     "at": 90
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-physicists",
+    "mode": "scene",
+    "prompt": "A bare meeting room with a chalkboard crowded with equations, three tweed-jacketed physicists seen from behind studying it, a lone ordinary leather suitcase sitting on the long table, cold window light from camera-left"
+   }
+  ],
+  "explainedBy": "Physicists faced to the board of equations while a plain suitcase sits on the table beside them, ignored.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "You cannot put a committee of theoretical physicists in a room and ask them to theorize luggage",
+   "concreteVisual": "Three physicists at a board of equations, a suitcase on the table",
+   "onScreenText": "Brilliant minds / Just a suitcase",
+   "relationToPrevious": "Answers the airport picture with why",
+   "addedInformation": "Puts theory and the object in one room"
+  }
+ },
+ {
+  "i": 142,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the tinkerer's fix",
+   "action": "wheels are bolted to a bag and it is dragged across the floor",
+   "payoff": "it rolls"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "Two small wheels",
+     "image": "scenes/antifragile/a4-casters.png",
+     "at": 10
+    },
+    {
+     "title": "Bolted underneath",
+     "image": "scenes/antifragile/a4-bolting.png",
+     "at": 80
+    },
+    {
+     "title": "Does it roll?",
+     "image": "scenes/antifragile/a4-roll-test.png",
+     "at": 150
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-casters",
+    "mode": "scene",
+    "prompt": "A pair of small rubber wheels with bolts and a screwdriver laid beside an upturned leather suitcase on a workshop floor, hard lamp from camera-right, no people"
+   },
+   {
+    "id": "a4-bolting",
+    "mode": "scene",
+    "prompt": "A man in shirtsleeves kneeling on a workshop floor bolting a small wheel to the underside of a leather suitcase, concentrating, hard lamp from camera-right"
+   },
+   {
+    "id": "a4-roll-test",
+    "mode": "scene",
+    "prompt": "A man pulling a leather suitcase on two small wheels across a polished floor, the suitcase rolling behind him, wide framing, flat light"
+   }
+  ],
+  "explainedBy": "Three deeds in order: the two wheels, bolting them under the bag, and dragging it to test whether it rolls.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The solution was tinkering: a man attaches two tiny casters and drags the bag to see if it rolls",
+   "concreteVisual": "Three panels: wheels on the floor, bolting them on, the bag rolling behind him",
+   "onScreenText": "Two small wheels / Bolted underneath / Does it roll?",
+   "relationToPrevious": "Gives the answer the committee could not",
+   "addedInformation": "Shows the tinkering as three deeds"
+  }
+ },
+ {
+  "i": 143,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "top-down design against tinkering",
+   "action": "a planned future city beside a bench of working parts",
+   "payoff": "keep the option open"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "Top-down design",
+     "tag": "Planned from above",
+     "image": "scenes/antifragile/a4-blueprint-table.png",
+     "bullets": []
+    },
+    {
+     "heading": "Tinkering",
+     "tag": "Option kept open",
+     "image": "scenes/antifragile/a4-workbench.png",
+     "bullets": []
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-blueprint-table",
+    "mode": "scene",
+    "prompt": "A large drafting table with rolled blueprints and a gleaming scale model of a future city, a row of empty chairs, cold light from overhead, no people"
+   }
+  ],
+  "explainedBy": "A drafting table with a model of a planned future beside the tinkerer's workbench: designing the future top down against tinkering.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "We try to design the future top down instead of tinkering and keeping the option open",
+   "concreteVisual": "Split frame: blueprint table left, workbench right",
+   "onScreenText": "Top-down design / Tinkering",
+   "relationToPrevious": "Generalises the suitcase story",
+   "addedInformation": "Closes the part on the two ways of making the future"
+  }
+ },
+ {
+  "i": 144,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "the two-ended bar",
+   "action": "a steel bar with weight only at both ends",
+   "payoff": "Part 9 begins"
+  },
+  "transitionOverride": "pushThrough",
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "bridge": true,
+   "image": "scenes/antifragile/a4-barbell-gym.png",
+   "kicker": "PART 9",
+   "title": "The two-ended bar"
+  },
+  "assetRequests": [
+   {
+    "id": "a4-barbell-gym",
+    "mode": "scene",
+    "prompt": "A steel barbell on a rubber gym floor with heavy iron plates only at the two far ends and a bare bar in the middle, plain concrete wall, one harsh side light from camera-left, no people"
+   }
+  ],
+  "explainedBy": "A bridge into the next part: the bar with weight only at both ends, the part named on it briefly.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Part nine, the two-ended bar",
+   "concreteVisual": "A steel barbell, plates at both ends and a bare middle",
+   "onScreenText": "PART 9 / The two-ended bar",
+   "relationToPrevious": "Closes the option idea and opens a new part",
+   "addedInformation": "Previews the object the part turns on"
+  }
+ },
+ {
+  "i": 145,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the loaded bar",
+   "action": "the camera tours the two heavy ends and the empty middle",
+   "payoff": "nothing in the middle"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/a4-barbell-gym.png",
+   "kenBurns": "pushIn",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 330,
+     "cy": 540,
+     "rx": 220,
+     "label": "Heavy end",
+     "at": 20
+    },
+    {
+     "cx": 1590,
+     "cy": 540,
+     "rx": 220,
+     "label": "Heavy end",
+     "at": 70
+    },
+    {
+     "cx": 960,
+     "cy": 545,
+     "rx": 260,
+     "ry": 90,
+     "label": "Bare middle",
+     "at": 120
+    }
+   ]
+  },
+  "explainedBy": "The camera stops on the left plates, the right plates and then the bare bar between them.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A steel bar loaded heavily at both far ends with nothing in the middle",
+   "concreteVisual": "The barbell with three marked stops: left plates, right plates, bare middle",
+   "onScreenText": "Heavy end / Heavy end / Bare middle",
+   "relationToPrevious": "Same bar as the part title, now read piece by piece",
+   "addedInformation": "Shows the structure before Seneca is introduced"
+  }
+ },
+ {
+  "i": 146,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Seneca's wealth",
+   "action": "the richest man in Rome stands before his estates",
+   "payoff": "the heavy end of the bar"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a4-villa.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Seneca the Younger",
+    "at": 10
+   },
+   "shotScale": "medium",
+   "actors": [
+    {
+     "id": "seneca",
+     "image": "scenes/antifragile/a4-seneca.png",
+     "x": 640,
+     "y": 640,
+     "height": 660,
+     "enter": "fade",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "label": "Estates",
+     "x": 1400,
+     "y": 300,
+     "at": 60
+    },
+    {
+     "label": "Political influence",
+     "x": 1400,
+     "y": 430,
+     "at": 110
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-villa",
+    "mode": "scene",
+    "prompt": "A vast Roman villa terrace with white marble columns overlooking rows of estates, vineyards and a distant city under warm afternoon sun from camera-right, no people"
+   },
+   {
+    "id": "a4-seneca",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: an elderly Roman senator, white cropped hair, white toga with a purple band, stern lined face, hands clasped, standing upright"
+   }
+  ],
+  "explainedBy": "Seneca stands on his marble terrace above his estates, the wealth that is one heavy end of the bar.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Seneca possesses vast wealth, massive estates and high political influence",
+   "concreteVisual": "A white-togaed senator on a marble terrace above estates, two labels at right",
+   "onScreenText": "Seneca the Younger / Estates / Political influence",
+   "relationToPrevious": "Gives the bar a person",
+   "addedInformation": "Shows the rich end of Seneca"
+  }
+ },
+ {
+  "i": 147,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "what he owns and what he rehearses",
+   "action": "a lavish dining hall wipes into a bare stone room",
+   "payoff": "he practices losing everything"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 100,
+   "before": {
+    "image": "scenes/antifragile/a4-rich-hall.png",
+    "label": "What he owns",
+    "headline": "Everything"
+   },
+   "after": {
+    "image": "scenes/antifragile/a4-bare-room.png",
+    "label": "What he rehearses",
+    "headline": "Nothing"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-rich-hall",
+    "mode": "scene",
+    "prompt": "A lavish Roman dining hall with a long table of silver dishes and fruit, gilded couches and a mosaic floor, warm lamp light from camera-left, no people"
+   },
+   {
+    "id": "a4-bare-room",
+    "mode": "scene",
+    "prompt": "A bare stone room with nothing in it but a thin straw mat on the floor and a single small window, cold grey light from camera-right, no people"
+   }
+  ],
+  "explainedBy": "The full dining hall wipes into an empty stone room: all he owns against what he pictures himself with.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Every single day he mentally practices poverty and visualizes losing everything",
+   "concreteVisual": "Wipe from a rich dining hall to an empty stone room",
+   "onScreenText": "What he owns / What he rehearses",
+   "relationToPrevious": "Turns the rich end into its opposite in his mind",
+   "addedInformation": "Shows the imagined loss"
+  }
+ },
+ {
+  "i": 148,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the daily rehearsal",
+   "action": "a mat on the floor, a heel of stale bread, calm hands",
+   "payoff": "ruin prepared for"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "The floor",
+     "image": "scenes/antifragile/a4-straw-mat.png",
+     "at": 10
+    },
+    {
+     "title": "Stale bread",
+     "image": "scenes/antifragile/a4-stale-bread.png",
+     "at": 80
+    },
+    {
+     "title": "Ready for ruin",
+     "image": "scenes/antifragile/a4-calm-hands.png",
+     "at": 150
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-straw-mat",
+    "mode": "scene",
+    "prompt": "A thin straw mat on a bare stone floor with a folded rough blanket, cold window light from camera-right, no people"
+   },
+   {
+    "id": "a4-stale-bread",
+    "mode": "scene",
+    "prompt": "A dry heel of stale bread on a plain stone slab with crumbs, soft window light from camera-left, no people"
+   },
+   {
+    "id": "a4-calm-hands",
+    "mode": "scene",
+    "prompt": "An old man's weathered hands resting open and calm on his knees, the edge of a white toga visible, bare stone room, soft light from camera-left, close framing"
+   }
+  ],
+  "explainedBy": "Three pictures of the rehearsal: the mat on the floor, the stale bread, and the calm hands of a man ready for ruin.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He sleeps on the floor, eats stale bread and prepares his mind for ruin",
+   "concreteVisual": "Three panels: straw mat, stale bread, calm open hands",
+   "onScreenText": "The floor / Stale bread / Ready for ruin",
+   "relationToPrevious": "Details how he rehearses the empty end",
+   "addedInformation": "Shows the practice as three concrete things"
+  }
+ },
+ {
+  "i": 149,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "both ends of Seneca",
+   "action": "a calm man on a mat beside the marble senate",
+   "payoff": "extreme safety and extreme risk, nothing in the middle"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "Fortitude",
+     "tag": "Extreme safety",
+     "image": "scenes/antifragile/a4-seneca-calm.png",
+     "bullets": []
+    },
+    {
+     "heading": "Imperial politics",
+     "tag": "Extreme risk and reward",
+     "image": "scenes/antifragile/a4-senate.png",
+     "bullets": []
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-seneca-calm",
+    "mode": "scene",
+    "prompt": "An elderly Roman senator in a white toga sitting upright and calm on a straw mat in a bare stone room, eyes closed, cold light from camera-right"
+   },
+   {
+    "id": "a4-senate",
+    "mode": "scene",
+    "prompt": "The vast marble hall of the Roman senate with tiered benches of robed men seen from the floor, bright shafts of light from high windows, hard key from camera-left"
+   }
+  ],
+  "explainedBy": "The calm man on his mat against the roaring senate hall: his two ends in one frame, nothing between them.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He pairs the safety of mental fortitude with the risk and reward of imperial politics and leaves nothing in the middle",
+   "concreteVisual": "Split frame: calm man on a mat left, the senate hall right",
+   "onScreenText": "Fortitude / Imperial politics",
+   "relationToPrevious": "Puts the two ends from the last two beats together",
+   "addedInformation": "Names the barbell in one man"
+  }
+ },
+ {
+  "i": 150,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the middle path's hidden loss",
+   "action": "a full jar of coins wipes into a half-empty one",
+   "payoff": "the middle is where the suckers live"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 100,
+   "before": {
+    "image": "scenes/antifragile/a4-jar-full.png",
+    "label": "Medium-risk fund",
+    "headline": "Looks safe"
+   },
+   "after": {
+    "image": "scenes/antifragile/a4-jar-half.png",
+    "label": "Market down 40%",
+    "headline": "Half the retirement gone"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-jar-full",
+    "mode": "scene",
+    "prompt": "A tall glass jar full of gold coins on a wooden shelf, steady lamp light from camera-left, no people"
+   },
+   {
+    "id": "a4-jar-half",
+    "mode": "scene",
+    "prompt": "A tall glass jar only half full of gold coins on a wooden shelf, a gap of empty glass above the coins, steady lamp light from camera-left, no people"
+   }
+  ],
+  "explainedBy": "The full jar of coins wipes into the same jar half empty: a safe-looking fund after the market falls.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A medium-risk fund feels safe until the market drops 40% and half the retirement is gone",
+   "concreteVisual": "Wipe from a full coin jar to a half-empty one",
+   "onScreenText": "Medium-risk fund / Market down 40%",
+   "relationToPrevious": "Shows why the middle fails before the author's own split",
+   "addedInformation": "Turns the loss into a picture"
+  }
+ },
+ {
+  "i": 151,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "data-proof",
+   "subject": "the author's 90/10 split",
+   "action": "one bar for the safe treasuries, a short one for the wild bets",
+   "payoff": "a capped maximum loss"
+  },
+  "statSlam": {
+   "kicker": "THE AUTHOR'S OWN SPLIT",
+   "value": "90 / 10",
+   "label": "safe and wild",
+   "note": "Maximum loss: 10%",
+   "framing": "minimal",
+   "tone": "positive",
+   "bars": [
+    {
+     "label": "Inflation-protected treasuries",
+     "value": 0.9,
+     "text": "90%",
+     "at": 20
+    },
+    {
+     "label": "Venture capital and options",
+     "value": 0.1,
+     "text": "10%",
+     "tone": "accent",
+     "at": 70
+    }
+   ]
+  },
+  "explainedBy": "Two bars of 90% and 10% show the split between protected treasuries and wild bets, with the loss capped at the small bar.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He puts 90% in inflation-protected treasuries and 10% in speculative bets, so the maximum loss is 10%",
+   "concreteVisual": "Two bars of unequal length, 90% and 10%",
+   "onScreenText": "90 / 10 / Maximum loss: 10%",
+   "relationToPrevious": "Gives the barbell its numbers after the middle path failed",
+   "addedInformation": "Shows the downside capped at the short bar"
+  }
+ },
+ {
+  "i": 152,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the mid-level editor",
+   "action": "a woman stands at the middle of a publishing house floor with her stack of papers",
+   "payoff": "the middle path, a job that looks safe"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a4-publisher.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Mid-level editor",
+    "at": 10
+   },
+   "shotScale": "medium",
+   "actors": [
+    {
+     "id": "editor",
+     "image": "scenes/antifragile/a4-editor.png",
+     "x": 960,
+     "y": 640,
+     "height": 640,
+     "enter": "fade",
+     "at": 0
+    }
+   ],
+   "props": []
+  },
+  "assetRequests": [
+   {
+    "id": "a4-publisher",
+    "mode": "scene",
+    "prompt": "An open-plan publishing house floor with tall stacks of manuscripts on every desk, glass meeting rooms and a window onto a city, flat overcast daylight from camera-left, no people"
+   },
+   {
+    "id": "a4-editor",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a woman in her late 30s, shoulder-length dark brown hair, grey cardigan over a white blouse, a lanyard badge, holding a stack of papers against her chest, calm"
+   }
+  ],
+  "explainedBy": "The editor stands in the middle of the publishing house floor with her manuscripts: the person taking the middle path.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A writer works at a massive publishing house as a mid-level editor and takes the middle path",
+   "concreteVisual": "A woman with a lanyard and a stack of papers on a busy publishing floor",
+   "onScreenText": "Mid-level editor",
+   "relationToPrevious": "Moves from the portfolio to a life example",
+   "addedInformation": "Introduces the person whose path the next beat tests"
+  }
+ },
+ {
+  "i": 153,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "the safe job that was not",
+   "action": "a merger overnight leaves an empty desk",
+   "payoff": "wiped out with nothing extreme to save her",
+   "mechanismSpec": {
+    "cause": "a corporate merger happens overnight",
+    "mechanism": [
+     "her job had no extreme skill behind it"
+    ],
+    "effect": "she is laid off with nothing to fall back on"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "A safe job",
+     "image": "scenes/antifragile/a4-editor-desk.png",
+     "at": 10
+    },
+    {
+     "label": "A merger overnight",
+     "image": "scenes/antifragile/a4-merger-night.png",
+     "at": 80
+    },
+    {
+     "label": "Laid off",
+     "image": "scenes/antifragile/a4-laid-off-box.png",
+     "at": 150
+    }
+   ],
+   "callout": "No extreme skill to save her.",
+   "calloutAt": 200
+  },
+  "assetRequests": [
+   {
+    "id": "a4-editor-desk",
+    "mode": "scene",
+    "prompt": "An editor's tidy desk with a manuscript, a mug and a lamp, warm lamp light from camera-right, no people"
+   },
+   {
+    "id": "a4-merger-night",
+    "mode": "scene",
+    "prompt": "A glass office tower at night with every window lit, rain on the street below, cold blue key from above, no people"
+   },
+   {
+    "id": "a4-laid-off-box",
+    "mode": "scene",
+    "prompt": "An emptied office desk with a cardboard box holding a plant, a mug and a lanyard badge, grey morning light from camera-left, no people"
+   }
+  ],
+  "explainedBy": "The safe desk, the tower lit overnight, the empty desk with a box: the merger takes the job and nothing else holds her up.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The job seems safe but a merger overnight lays her off with no extreme skills to save her",
+   "concreteVisual": "Three pictures in order: her desk, the lit tower at night, the empty desk with a box",
+   "onScreenText": "A safe job / A merger overnight / Laid off",
+   "relationToPrevious": "Tests the middle path on the editor",
+   "addedInformation": "Shows the hidden risk arriving"
+  }
+ },
+ {
+  "i": 154,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the barbell's safe end",
+   "action": "an accountant at a steady desk",
+   "payoff": "robust, boring, pays the rent"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/a4-accounting.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "The day job",
+    "at": 10
+   },
+   "shotScale": "medium",
+   "actors": [
+    {
+     "id": "accountant",
+     "image": "scenes/antifragile/a4-accountant.png",
+     "x": 700,
+     "y": 640,
+     "height": 640,
+     "enter": "left",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "label": "Rent, always paid",
+     "x": 1400,
+     "y": 340,
+     "at": 100
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-accounting",
+    "mode": "scene",
+    "prompt": "A plain accounting office with ledgers, a calculator and a green-shaded lamp on a steel desk, flat fluorescent light from above, no people"
+   },
+   {
+    "id": "a4-accountant",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a man in his 30s in a white shirt with rolled sleeves and a loosened tie, glasses, holding a ledger and a pen, calm and steady"
+   }
+  ],
+  "explainedBy": "A steady accountant at his ledger desk, with the rent label beside him: the dull, safe end of the barbell.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The barbell path: an accountant from 9 to 5, boring, robust, pays the rent flawlessly",
+   "concreteVisual": "An accountant with a ledger in a plain office, a label reading Rent, always paid",
+   "onScreenText": "The day job / Rent, always paid",
+   "relationToPrevious": "Answers the editor with the other path",
+   "addedInformation": "Shows the safe end as a person"
+  }
+ },
+ {
+  "i": 155,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "day job and night writing",
+   "action": "a ledger office wipes into an attic desk with a typewriter",
+   "payoff": "wild upside, no downside"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 100,
+   "before": {
+    "image": "scenes/antifragile/a4-accounting.png",
+    "label": "9 to 5",
+    "headline": "The steady floor"
+   },
+   "after": {
+    "image": "scenes/antifragile/a4-night-desk.png",
+    "label": "8 to midnight",
+    "headline": "The wild bet"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-night-desk",
+    "mode": "scene",
+    "prompt": "A small attic desk at night, a single warm lamp, a typewriter with a growing stack of typed pages, window black behind, no people"
+   }
+  ],
+  "explainedBy": "The accounting desk wipes into the attic desk at night: the day pays the rent, the night is the wild bet.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "From 8 at night to midnight he writes novels: wild upside, zero downside because the day job pays the bills",
+   "concreteVisual": "Wipe from the accounting office to a lamplit attic desk with a typewriter",
+   "onScreenText": "9 to 5 / 8 to midnight",
+   "relationToPrevious": "Adds the second end to the accountant",
+   "addedInformation": "Shows both halves of the barbell life"
+  }
+ },
+ {
+  "i": 156,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "measurement error",
+   "action": "a gauge needle sits in the green zone behind a cracked glass",
+   "payoff": "the middle only looks safe"
+  },
+  "upClose": {
+   "image": "scenes/antifragile/a4-gauge.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 2
+   },
+   "zoomAt": 50,
+   "lensLabel": "Reads safe",
+   "annotation": {
+    "headline": "Needle in the green.",
+    "detail": "The gauge may be wrong.",
+    "side": "right"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-gauge",
+    "mode": "scene",
+    "prompt": "A brass analog gauge with a blank dial and tick marks only, the needle resting inside a green zone, the glass face with a hairline crack, hard light from camera-left, no people"
+   }
+  ],
+  "explainedBy": "A gauge whose needle sits in the green zone behind cracked glass: the reading says safe, the measure is unreliable.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "We assume the middle is safe, but moderation is highly susceptible to measurement error",
+   "concreteVisual": "Close on a gauge with the needle in green and a cracked glass",
+   "onScreenText": "Reads safe / Needle in the green",
+   "relationToPrevious": "Generalises from the editor and the accountant",
+   "addedInformation": "Shows why a safe-looking middle misleads"
+  }
+ },
+ {
+  "i": 157,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the hidden risk of the moderate path",
+   "action": "a gentle meadow path runs toward a drop out of sight",
+   "payoff": "which wild ideas will survive"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/a4-meadow-chasm.png",
+   "kenBurns": "pullOut",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 700,
+     "cy": 650,
+     "rx": 300,
+     "label": "Looks safe",
+     "at": 20
+    },
+    {
+     "cx": 1450,
+     "cy": 500,
+     "rx": 280,
+     "label": "Hidden drop",
+     "at": 90
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-meadow-chasm",
+    "mode": "scene",
+    "prompt": "A gentle green meadow path winding over a ridge, the far side of the ridge dropping away to a deep dark chasm hidden from the path, soft low light from camera-left, no people"
+   }
+  ],
+  "explainedBy": "A calm meadow path with a drop beyond the ridge that the walker cannot see: the moderate path hides catastrophic risk.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The moderate path hides catastrophic risk; which wild-side ideas survive?",
+   "concreteVisual": "A green meadow path and a hidden chasm beyond a ridge",
+   "onScreenText": "Looks safe / Hidden drop",
+   "relationToPrevious": "Finishes the barbell and sets up the next part's question",
+   "addedInformation": "Makes the hidden risk visible"
+  }
+ },
+ {
+  "i": 158,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "the old book and the e-reader",
+   "action": "a worn book sits beside a new plastic e-reader",
+   "payoff": "Part 10 begins"
+  },
+  "transitionOverride": "matchCut",
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "bridge": true,
+   "image": "scenes/antifragile/a4-book-ereader.png",
+   "kicker": "PART 10",
+   "title": "The old book"
+  },
+  "assetRequests": [
+   {
+    "id": "a4-book-ereader",
+    "mode": "scene",
+    "prompt": "A dusty leatherbound book with a worn spine on a wooden desk beside a brand-new plastic e-reader, low afternoon light from camera-left, a bookshelf behind, no people"
+   }
+  ],
+  "explainedBy": "A bridge into the next part: the worn book beside the new e-reader on a desk, the part named on it briefly.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Part 10: a dusty 19th-century book beside a brand new plastic e-reader",
+   "concreteVisual": "A leatherbound book next to an e-reader on a wooden desk",
+   "onScreenText": "PART 10 / The old book",
+   "relationToPrevious": "Closes the barbell part and opens a new one",
+   "addedInformation": "Sets the two objects the part compares"
+  }
+ },
+ {
+  "i": 159,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "twoShot",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "the old book and the e-reader",
+   "action": "a century-old book beside a factory-fresh e-reader",
+   "payoff": "time as a stressor"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "columns": [
+    {
+     "heading": "The book",
+     "tag": "100+ years in print",
+     "image": "scenes/antifragile/a4-old-book-close.png",
+     "bullets": []
+    },
+    {
+     "heading": "The e-reader",
+     "tag": "Made last month",
+     "image": "scenes/antifragile/a4-ereader-factory.png",
+     "bullets": []
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-old-book-close",
+    "mode": "scene",
+    "prompt": "A dusty leatherbound book close up, cracked spine and worn gilt edges, on a dark wooden desk, soft lamp light from camera-left"
+   },
+   {
+    "id": "a4-ereader-factory",
+    "mode": "scene",
+    "prompt": "A brand-new plastic e-reader fresh from a factory line on a white assembly tray, hard overhead light, clean"
+   }
+  ],
+  "explainedBy": "The worn book against the factory-fresh e-reader: one has been in print for a century, the other was made last month.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The book has been in print for over a hundred years; the e-reader was made last month",
+   "concreteVisual": "Split frame: worn leatherbound book left, e-reader on a factory tray right",
+   "onScreenText": "The book / The e-reader",
+   "relationToPrevious": "Puts the two objects of the part title side by side",
+   "addedInformation": "Contrasts age at a glance"
+  }
+ },
+ {
+  "i": 160,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "what the book survived",
+   "action": "the same kind of book in three eras",
+   "payoff": "the longer it has lived, the longer it will"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "panels": [
+    {
+     "title": "A century ago",
+     "image": "scenes/antifragile/a4-book-1900.png",
+     "at": 10
+    },
+    {
+     "title": "Through wars",
+     "image": "scenes/antifragile/a4-book-wartime.png",
+     "at": 80
+    },
+    {
+     "title": "Beside new gadgets",
+     "image": "scenes/antifragile/a4-book-gadgets.png",
+     "at": 150
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-book-1900",
+    "mode": "scene",
+    "prompt": "An old leatherbound book on a wooden desk by a gas lamp, a high-collared coat on a hook, warm gaslight from camera-right, no people"
+   },
+   {
+    "id": "a4-book-wartime",
+    "mode": "scene",
+    "prompt": "A leatherbound book on a shelf in a dim room with a taped window and a blackout curtain, a single candle from camera-left, no people"
+   },
+   {
+    "id": "a4-book-gadgets",
+    "mode": "scene",
+    "prompt": "A leatherbound book on a modern desk beside a laptop and a smartphone, cool screen light from camera-right, no people"
+   }
+  ],
+  "explainedBy": "Three panels of one kind of book across a century: a gas-lit desk, a blacked-out room, a desk with gadgets.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The longer a non-perishable survives, the longer its remaining life; the book survived a century of tastes, wars and technology",
+   "concreteVisual": "Three panels: gas-lit desk, blackout room with a candle, modern desk with a laptop",
+   "onScreenText": "A century ago / Through wars / Beside new gadgets",
+   "relationToPrevious": "Explains the survival the last beat stated",
+   "addedInformation": "Shows survival as an accumulation through time"
+  }
+ },
+ {
+  "i": 161,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "time breaks the fragile",
+   "action": "the book on the shelf, then the e-reader dying and ending in a landfill",
+   "payoff": "time aggressively breaks the fragile",
+   "mechanismSpec": {
+    "cause": "time passes",
+    "mechanism": [
+     "the e-reader's battery dies and its port goes obsolete"
+    ],
+    "effect": "it ends buried in a landfill while the book is expected to survive"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "Another century",
+     "image": "scenes/antifragile/a4-book-shelf.png",
+     "at": 10
+    },
+    {
+     "label": "Dead battery",
+     "image": "scenes/antifragile/a4-dead-battery.png",
+     "at": 70
+    },
+    {
+     "label": "Wrong port",
+     "image": "scenes/antifragile/a4-old-port.png",
+     "at": 130
+    },
+    {
+     "label": "Landfill",
+     "image": "scenes/antifragile/a4-landfill.png",
+     "at": 190
+    }
+   ],
+   "callout": "Time breaks the fragile.",
+   "calloutAt": 240
+  },
+  "assetRequests": [
+   {
+    "id": "a4-book-shelf",
+    "mode": "scene",
+    "prompt": "A leatherbound book standing on a wooden shelf among other old books in warm afternoon light from camera-left, dust motes, no people"
+   },
+   {
+    "id": "a4-dead-battery",
+    "mode": "scene",
+    "prompt": "A plastic e-reader with a black blank screen lying on a desk, a frayed cable beside it, cold light from camera-right, no people"
+   },
+   {
+    "id": "a4-old-port",
+    "mode": "scene",
+    "prompt": "A close view of a worn charging port on a device and a mismatched cable plug lying beside it, hard light from camera-left, no people"
+   },
+   {
+    "id": "a4-landfill",
+    "mode": "scene",
+    "prompt": "A plastic e-reader half buried in a landfill slope of crumpled rubbish under a grey sky, gulls overhead, flat overcast light, no people"
+   }
+  ],
+  "explainedBy": "The book on its shelf for another century, then the e-reader: dead battery, wrong port, landfill.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The book is expected to survive another century; the e-reader dies, goes obsolete and ends in a landfill in 36 months",
+   "concreteVisual": "Four pictures in order: book on a shelf, dead e-reader, wrong cable plug, landfill",
+   "onScreenText": "Another century / Dead battery / Wrong port / Landfill",
+   "relationToPrevious": "Turns the survival rule into both outcomes",
+   "addedInformation": "Shows time breaking the fragile step by step"
+  }
+ },
+ {
+  "i": 162,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "neomania",
+   "action": "a sterile white city of flying cars and capsule food",
+   "payoff": "the future we assume"
+  },
+  "editorialSpread": {
+   "image": "scenes/antifragile/a4-future-city.png",
+   "mediaSide": "right",
+   "kicker": "NEOMANIA",
+   "headline": "Obsessed with the new.",
+   "points": [
+    {
+     "label": "Flying cars",
+     "detail": "what we expect",
+     "at": 60
+    },
+    {
+     "label": "Synthetic food",
+     "detail": "what we expect",
+     "at": 110,
+     "tone": "accent"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "a4-future-city",
+    "mode": "scene",
+    "prompt": "A sterile glossy white futuristic city with small flying cars gliding between smooth towers and a white meal capsule on a clean tray in the foreground, cold even light from above, no people"
+   }
+  ],
+  "explainedBy": "A sterile white city with flying cars and a capsule meal, the future that an obsession with the new assumes.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "People suffer from neomania and assume the future will be flying cars and synthetic food",
+   "concreteVisual": "Editorial spread with a white futuristic city and two points",
+   "onScreenText": "NEOMANIA / Flying cars / Synthetic food",
+   "relationToPrevious": "Turns from the old book to the idea of the future",
+   "addedInformation": "Pictures the future we wrongly assume"
+  }
+ },
+ {
+  "i": 163,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the assumed future and the real one",
+   "action": "the sterile city wipes into a warm Greek taverna",
+   "payoff": "the future looks like a taverna"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 90,
+   "before": {
+    "image": "scenes/antifragile/a4-future-city.png",
+    "label": "The forecast",
+    "headline": "Sterile future"
+   },
+   "after": {
+    "image": "scenes/antifragile/a4-taverna.png",
+    "label": "The taverna",
+    "headline": "What it looks like"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "a4-taverna",
+    "mode": "scene",
+    "prompt": "A warm Greek taverna at night with wooden chairs and a rough wooden table set with lamb, wine and silverware, leather shoes under the table, lantern light from camera-right, no people"
+   }
+  ],
+  "explainedBy": "The sterile white city wipes into a warm taverna with wooden chairs and food on the table.",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The future will not be sterile; it will look like a Greek taverna with a wooden chair",
+   "concreteVisual": "Wipe from the white city to a lamplit taverna",
+   "onScreenText": "The forecast / The taverna",
+   "relationToPrevious": "Overturns the picture the last beat drew",
+   "addedInformation": "Opens the taverna scene the next beats walk through"
+  }
+ }
+]

@@ -1,0 +1,2251 @@
+[
+ {
+  "i": 84,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "heroMoment": true,
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "annotatedScene": {
+   "image": "scenes/antifragile/lookdev-barbell.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 480,
+     "cy": 740,
+     "rx": 230,
+     "label": "330 lb of plates",
+     "labelPos": "top",
+     "tone": "accent",
+     "cue": "330"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the loaded steel barbell on the rubber gym floor",
+   "action": "a spotlight lands on the plates on the word 330",
+   "payoff": "the weight the whole part is built on"
+  },
+  "explainedBy": "The bar sits loaded with 330 lb of iron plates: the object the next minute turns on",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Part five opens on a heavy steel bar loaded with 330 lb.",
+   "concreteVisual": "The empty gym, the steel bar low on the rubber floor, a spotlight ringing the left plates on '330'.",
+   "onScreenText": "330 lb of plates",
+   "relationToPrevious": "First beat of the barbell part.",
+   "addedInformation": "Puts the 330 lb number on the actual plates before anyone lifts."
+  }
+ },
+ {
+  "i": 85,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "starkContrast",
+  "upClose": {
+   "title": "The grip",
+   "image": "scenes/antifragile/af3-gym-grip.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.52,
+    "scale": 2.2
+   },
+   "zoomCue": "grips",
+   "lensLabel": "Knurled steel",
+   "annotation": {
+    "headline": "Chalked hands, cold steel",
+    "side": "right"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af3-gym-grip",
+    "mode": "scene",
+    "prompt": "Close view at chest height of two chalk-dusted hands gripping a knurled steel barbell bar, the bar running left to right across the middle of the frame, hard white side light from camera-left, black rubber floor and dark concrete wall behind, chalk dust hanging in the light, sharp metal edges against a dark ground, no face in the frame"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "chalked hands on the knurled steel bar",
+   "action": "the camera zooms onto the hands on the word grips",
+   "payoff": "the first contact between man and bar"
+  },
+  "explainedBy": "A man steps up and takes hold of the bar: the deed is the grip itself",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A man steps up to the loaded bar and grips the knurled steel.",
+   "concreteVisual": "Close, chest height: two chalk-dusted hands wrapped round a knurled bar; the camera pushes in on 'grips'.",
+   "onScreenText": "Knurled steel / Chalked hands, cold steel",
+   "relationToPrevious": "From the plates to the hands on the bar.",
+   "addedInformation": "Shows the grip, the knurling and the chalk, not only a standing man."
+  }
+ },
+ {
+  "i": 86,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "comicStrip": {
+   "layout": "triptych",
+   "title": "Pull, and the fibres tear",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Braces and drives",
+     "image": "scenes/antifragile/af3-gym-grip.png",
+     "tone": "neutral",
+     "cue": "braces"
+    },
+    {
+     "step": "2",
+     "title": "Pulls",
+     "image": "scenes/antifragile/af3-gym-pull.png",
+     "tone": "accent",
+     "cue": "pulls"
+    },
+    {
+     "step": "3",
+     "title": "Microfibers tear",
+     "image": "scenes/antifragile/af3-fibres-torn.png",
+     "tone": "danger",
+     "cue": "tears"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-gym-pull",
+    "mode": "scene",
+    "prompt": "Wide side-on view of a lifter in a black sleeveless shirt bent at the hips pulling a loaded barbell off a rubber gym floor, plates on both ends, hard window light from camera-right, the dark figure against a pale concrete wall, face turned away from the camera, chalk dust on the floor"
+   },
+   {
+    "id": "af3-fibres-torn",
+    "mode": "scene",
+    "prompt": "Macro close view of a thick brown hemp rope pulled taut across the frame with several outer strands frayed and snapped apart, hard key light from camera-left, dark green ground behind, clean sharp edges on the rope"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the lift: brace, pull, tear",
+   "action": "three panels land on braces, pulls and tears",
+   "payoff": "the force that damages the muscle"
+  },
+  "explainedBy": "Brace, pull, then the force tears the microfibers: three deeds in order, cause to damage",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He braces, drives his heels down and pulls; the force tears the microfibers in his back and legs.",
+   "concreteVisual": "Three panels: chalked hands on the bar, a dark lifter bent over the loaded bar, frayed rope strands standing for the torn fibres.",
+   "onScreenText": "Pull, and the fibres tear / Braces and drives / Pulls / Microfibers tear",
+   "relationToPrevious": "From the grip to the pull that does the harm.",
+   "addedInformation": "Orders the three deeds and ends on the damage, drawn as snapped rope strands (no body)."
+  }
+ },
+ {
+  "i": 87,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-fibres-torn.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 540,
+     "rx": 260,
+     "label": "Harm done",
+     "labelPos": "top",
+     "tone": "danger",
+     "cue": "harmed"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "A biological telegram",
+     "icon": "envelope",
+     "x": 1380,
+     "y": 780,
+     "rot": -3,
+     "tone": "accent",
+     "cue": "telegram"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the frayed fibres and the telegram sticker",
+   "action": "a ring marks the harm on 'harmed', a telegram note lands on 'telegram'",
+   "payoff": "damage that is also a message"
+  },
+  "explainedBy": "He drops the bar and has really harmed his body, but the damage is a message: a telegram",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He drops the weight and has literally harmed his body, but the damage is a biological telegram.",
+   "concreteVisual": "The same frayed rope fibres, ringed on 'harmed', with a telegram-envelope note landing on 'telegram'.",
+   "onScreenText": "Harm done / A biological telegram",
+   "relationToPrevious": "Same torn fibres, now read as a message.",
+   "addedInformation": "Names the damage as a message with the envelope note."
+  }
+ },
+ {
+  "i": 88,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "warmDaylight",
+  "upClose": {
+   "title": "The message",
+   "image": "scenes/antifragile/af3-telegram.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 2
+   },
+   "zoomCue": "message",
+   "lensLabel": "To the system",
+   "annotation": {
+    "headline": "Be ready for more",
+    "detail": "The body reads the damage as an order",
+    "side": "left"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af3-telegram",
+    "mode": "scene",
+    "prompt": "A creased yellowed paper telegram strip lying flat on a wooden gym bench beside a block of chalk, the paper blank with no writing, warm lamp light from camera-right, dark gym wall behind, close view with shallow depth, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a blank telegram strip on the gym bench",
+   "action": "the camera closes on the telegram on 'message'",
+   "payoff": "what the damage tells the body"
+  },
+  "explainedBy": "The damage sends a message to the body's system: be able to handle 330 lb",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The damage sends the system a message: be able to handle 330 lb.",
+   "concreteVisual": "A blank, creased telegram strip on a gym bench beside a chalk block; the camera closes on it on 'message'.",
+   "onScreenText": "To the system / Be ready for more",
+   "relationToPrevious": "The telegram of the last beat, now delivered.",
+   "addedInformation": "Shows the message as an object the body receives."
+  }
+ },
+ {
+  "i": 89,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "mechanismChain": {
+   "title": "After the lift",
+   "variant": "linearChain",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "Rests",
+     "image": "scenes/antifragile/af3-rest-towel.png",
+     "cue": "rests",
+     "tone": "neutral"
+    },
+    {
+     "label": "Eats",
+     "image": "scenes/antifragile/af3-meal.png",
+     "cue": "eats",
+     "tone": "neutral"
+    },
+    {
+     "label": "Recovers",
+     "image": "scenes/antifragile/af3-fibres-mended.png",
+     "detail": "Back to 330 lb, and not only that",
+     "cue": "recovers",
+     "tone": "positive"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-rest-towel",
+    "mode": "scene",
+    "prompt": "A folded white towel and a steel water bottle on a gym bench, still and quiet, soft warm lamp from camera-right, dark wall behind, nobody present"
+   },
+   {
+    "id": "af3-meal",
+    "mode": "scene",
+    "prompt": "A large plate of grilled meat, rice and green vegetables on a wooden table, steam rising, warm lamp light from camera-left, dark green background, nobody present"
+   },
+   {
+    "id": "af3-fibres-mended",
+    "mode": "scene",
+    "prompt": "Macro close view of a thick brown hemp rope with all the strands re-wound tight and whole, a slightly thicker braid than before, hard key light from camera-left, dark green ground behind, clean sharp edges"
+   }
+  ],
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "what the body does after the damage",
+   "action": "three steps light up on rests, eats and recovers",
+   "payoff": "recovery is the second half of the cycle",
+   "mechanismSpec": {
+    "cause": "the lift damages the muscle",
+    "mechanism": [
+     "rests",
+     "eats",
+     "recovers"
+    ],
+    "effect": "the muscle comes back stronger"
+   }
+  },
+  "explainedBy": "After the harm the body rests, eats and recovers: three steps in order, each with its own picture",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The body rests, eats and recovers, and does not just rebuild to 330 lb.",
+   "concreteVisual": "Three pictured steps in order: a folded towel on a bench, a heaped dinner plate, mended tight rope strands.",
+   "onScreenText": "After the lift / Rests / Eats / Recovers",
+   "relationToPrevious": "From the torn fibres to what the body does next.",
+   "addedInformation": "Adds recovery as a visible stage, not only the damage."
+  }
+ },
+ {
+  "i": 90,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeCue": "overcompensates",
+   "before": {
+    "image": "scenes/antifragile/lookdev-barbell.png",
+    "label": "Rebuilt to",
+    "headline": "330 lb",
+    "tone": "neutral",
+    "focalY": 0.62
+   },
+   "after": {
+    "image": "scenes/antifragile/af3-bar-335.png",
+    "label": "Overcompensates",
+    "headline": "335 lb",
+    "tone": "positive",
+    "focalY": 0.62
+   },
+   "matchLine": {
+    "y": 0.62,
+    "style": "horizon",
+    "label": "overshoots"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af3-bar-335",
+    "mode": "scene",
+    "prompt": "A loaded steel barbell resting on a rubber gym floor with heavy iron plates at both ends and one extra thin plate clipped on at each end, bare concrete wall behind, one harsh side light from camera-left, wide view, empty of people"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the bar before and after the body's rebuild",
+   "action": "the wipe lands on overcompensates",
+   "payoff": "the five-pound overshoot",
+   "mechanismSpec": {
+    "cause": "acute damage to the muscle",
+    "mechanism": [
+     "rebuilds past 330",
+     "builds to handle 335"
+    ],
+    "effect": "stronger against a worse future shock"
+   }
+  },
+  "explainedBy": "The body does not rebuild to 330, it overshoots to 335: before and after on one horizon",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "It overcompensates and builds the muscle to handle 335 lb; that overshoot is the mechanism of antifragility.",
+   "concreteVisual": "A match-split on the gym floor horizon: the 330 lb bar left, the same bar with an extra plate at each end right, wiped on 'overcompensates'.",
+   "onScreenText": "Rebuilt to 330 lb / Overcompensates 335 lb",
+   "relationToPrevious": "The payoff of the recovery steps.",
+   "addedInformation": "Shows the five-pound overshoot as two states of one object."
+  }
+ },
+ {
+  "i": 91,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-bar-1000.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "pin",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 560,
+     "rx": 480,
+     "ry": 170,
+     "label": "1,000 lb: too much",
+     "labelPos": "top",
+     "tone": "danger",
+     "cue": "1,000"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-bar-1000",
+    "mode": "scene",
+    "prompt": "A barbell with iron plates stacked so high on both ends that the steel bar bows in the middle, rubber floor, bare concrete wall, hard side light from camera-left, empty gym, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a bar loaded far past what the man can lift",
+   "action": "a ring marks the bowed bar on 1,000",
+   "payoff": "the system's limit"
+  },
+  "explainedBy": "Preparing for a worse shock only works at a dose: a 1,000 lb bar is far past what he can recover from",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The system prepares for a worse shock, but a bar loaded with 1,000 lb is another matter.",
+   "concreteVisual": "A wide gym: plates stacked so high the steel bar bows in the middle; a ring and the load note on '1,000'.",
+   "onScreenText": "1,000 lb: too much",
+   "relationToPrevious": "From the 335 lb overshoot to a bar far beyond it.",
+   "addedInformation": "Shows the load that is too big, as a bowed bar."
+  }
+ },
+ {
+  "i": 92,
+  "continue": true,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "starkContrast",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-bar-1000.png",
+   "kenBurns": "panRight",
+   "framing": "fullBleed",
+   "markerStyle": "underline",
+   "banner": {
+    "text": "Past recovery",
+    "at": 6
+   },
+   "stickers": [
+    {
+     "title": "Acute",
+     "icon": "spark",
+     "x": 480,
+     "y": 300,
+     "tone": "accent",
+     "cue": "acute"
+    },
+    {
+     "title": "Recoverable",
+     "icon": "check",
+     "x": 1380,
+     "y": 300,
+     "tone": "positive",
+     "cue": "recoverable"
+    },
+    {
+     "title": "Never ruined",
+     "icon": "clock",
+     "x": 960,
+     "y": 860,
+     "tone": "danger",
+     "cue": "ruined"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the overloaded bar with three conditions",
+   "action": "notes land on acute, recoverable and ruined",
+   "payoff": "the rule for useful stress"
+  },
+  "explainedBy": "The stress must be acute and recoverable, never ruinous: three conditions on the same too-heavy bar",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "His spine snaps; the stress must be acute and recoverable and cannot be ruined.",
+   "concreteVisual": "The same bowed bar, no person: banner 'Past recovery' and three notes landing on 'acute', 'recoverable' and 'ruined'.",
+   "onScreenText": "Past recovery / Acute / Recoverable / Never ruined",
+   "relationToPrevious": "Same bar, panned; the rule drawn onto it.",
+   "addedInformation": "Names the injury without drawing the body and states the rule."
+  }
+ },
+ {
+  "i": 93,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "assetRequests": [
+   {
+    "id": "af3-souk",
+    "mode": "scene",
+    "prompt": "A narrow covered Syrian souk lane at midday, stalls of fabric and copper pots on both sides, merchants as small dark figures arguing across a counter at left and centre, hard shafts of sunlight from camera-right through gaps in the roof, dust hanging in the beams, dirty worn stone edges"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a Syrian souk lane with merchants haggling",
+   "action": "the lens closes in on the haggling at the counter",
+   "payoff": "a chaotic environment as daily life"
+  },
+  "explainedBy": "Syrian traders work in chaos where every transaction is a negotiation",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "In the souks of Syria every transaction is a negotiation in a chaotic environment.",
+   "concreteVisual": "A narrow covered souk lane, the lens closing in on the arguing merchants at the counter: \"Every sale is haggled\".",
+   "onScreenText": "Every sale is haggled",
+   "relationToPrevious": "New part, new place.",
+   "addedInformation": "Gives the chaotic environment a real place."
+  },
+  "upClose": {
+   "image": "scenes/antifragile/af3-souk.png",
+   "zoomTarget": {
+    "x": 0.4,
+    "y": 0.62,
+    "scale": 2
+   },
+   "zoomAt": 40,
+   "lensLabel": "Negotiation",
+   "annotation": {
+    "headline": "Every sale is haggled.",
+    "detail": "Chaos is daily life here.",
+    "side": "right"
+   }
+  }
+ },
+ {
+  "i": 94,
+  "continue": true,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-souk.png",
+   "kenBurns": "panRight",
+   "framing": "fullBleed",
+   "markerStyle": "pin",
+   "stickers": [
+    {
+     "title": "Yell",
+     "icon": "spark",
+     "x": 520,
+     "y": 330,
+     "tone": "danger",
+     "cue": "yell"
+    },
+    {
+     "title": "Argue",
+     "icon": "quote",
+     "x": 960,
+     "y": 280,
+     "tone": "accent",
+     "cue": "argue"
+    },
+    {
+     "title": "Calculate",
+     "icon": "clock",
+     "x": 1400,
+     "y": 330,
+     "tone": "neutral",
+     "cue": "calculate"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the same souk with three daily stressors",
+   "action": "notes land on yell, argue and calculate",
+   "payoff": "acute stress every single day"
+  },
+  "explainedBy": "The traders live through acute stress daily: they yell, argue and calculate",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Prices swing wildly; the traders face acute daily stressors: they yell, they argue, they calculate.",
+   "concreteVisual": "The same souk panned right; three notes land on 'yell', 'argue' and 'calculate'.",
+   "onScreenText": "Yell / Argue / Calculate",
+   "relationToPrevious": "Same place; the daily stress named in three deeds.",
+   "addedInformation": "Lists the three stressors on the spot where they happen."
+  }
+ },
+ {
+  "i": 95,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "comicStrip": {
+   "layout": "triptych",
+   "title": "Then they recover",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Home",
+     "icon": "home",
+     "tone": "neutral",
+     "cue": "home"
+    },
+    {
+     "step": "2",
+     "title": "A large meal",
+     "image": "scenes/antifragile/af3-night-meal.png",
+     "tone": "accent",
+     "cue": "meal"
+    },
+    {
+     "step": "3",
+     "title": "Deep sleep",
+     "image": "scenes/antifragile/af3-bed-night.png",
+     "tone": "positive",
+     "cue": "sleep"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-night-meal",
+    "mode": "scene",
+    "prompt": "A long family dinner table at night with a large dish of lamb and rounds of bread, an oil lamp lit in the middle, warm lamp light from the centre, dark window behind, nobody seated"
+   },
+   {
+    "id": "af3-bed-night",
+    "mode": "scene",
+    "prompt": "A simple bed with white sheets in a dark room, soft cool moonlight from a window at camera-right, still air, nobody in the bed"
+   }
+  ],
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the traders' night: home, meal, sleep",
+   "action": "panels land on home, meal and sleep",
+   "payoff": "stress is followed by recovery"
+  },
+  "explainedBy": "At night the traders go home, eat a big meal and sleep deeply: the recovery half of the cycle in three steps",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "At night they go home, eat a large meal, sleep deeply and recover.",
+   "concreteVisual": "Three panels: home, a laid dinner table at night, an empty bed in moonlight.",
+   "onScreenText": "Then they recover / Home / A large meal / Deep sleep",
+   "relationToPrevious": "From the daytime chaos to the night.",
+   "addedInformation": "Shows recovery as a sequence that follows the stress."
+  }
+ },
+ {
+  "i": 96,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-cubicles.png",
+   "kenBurns": "pullOut",
+   "framing": "fullBleed",
+   "markerStyle": "bracket",
+   "spotlights": [
+    {
+     "cx": 760,
+     "cy": 640,
+     "rx": 280,
+     "label": "Steady paycheck",
+     "labelPos": "top",
+     "tone": "neutral",
+     "cue": "paycheck"
+    },
+    {
+     "cx": 1320,
+     "cy": 560,
+     "rx": 260,
+     "label": "Zero daily volatility",
+     "labelPos": "top",
+     "tone": "neutral",
+     "cue": "volatility"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "A false calm",
+     "icon": "eye",
+     "x": 1500,
+     "y": 880,
+     "tone": "danger",
+     "cue": "artificial"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-cubicles",
+    "mode": "scene",
+    "prompt": "A wide open-plan corporate office of identical grey cubicles in perfect rows under flat white ceiling panels, tidy desks, one desk lamp lit near the centre, empty of people, cold flat light from above, no readable screens or signs"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "an IBM-style office of identical cubicles",
+   "action": "two ringed desks on paycheck and volatility, a note on artificial",
+   "payoff": "security with no stress"
+  },
+  "explainedBy": "The corporate employee has a steady paycheck, no daily volatility and an artificial sense of security",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The mid-level employee has a steady paycheck, zero daily volatility and an artificial sense of security.",
+   "concreteVisual": "A wide open-plan office of identical grey cubicles; two desks ringed on 'paycheck' and 'volatility', a note on 'artificial'.",
+   "onScreenText": "Steady paycheck / Zero daily volatility / A false calm",
+   "relationToPrevious": "From the souk to the opposite world.",
+   "addedInformation": "The contrast place, still and flat, against the loud souk."
+  }
+ },
+ {
+  "i": 97,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "statSlam": {
+   "kicker": "The hum in the background",
+   "value": "20 years",
+   "label": "Low-grade fear of downsizing",
+   "framing": "minimal",
+   "tone": "danger",
+   "bars": [
+    {
+     "label": "Daily volatility",
+     "value": 0.04,
+     "text": "none",
+     "tone": "neutral"
+    },
+    {
+     "label": "Chronic fear",
+     "value": 0.35,
+     "text": "always on",
+     "tone": "danger",
+     "at": 40
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "data-proof",
+   "subject": "twenty years of fear under a calm surface",
+   "action": "the fear bar rises while the volatility bar stays flat",
+   "payoff": "calm days, constant dread"
+  },
+  "explainedBy": "There is no daily volatility, but a low chronic fear runs under it for 20 years",
+  "noVisual": "the hum of a fear is not an object; the two bars carry the contrast",
+  "storyboard": {
+   "claim": "A low-grade chronic fear of downsizing hums in the background for 20 years.",
+   "concreteVisual": "A big '20 years' with two bars: daily volatility near zero, chronic fear constant.",
+   "onScreenText": "20 years / Low-grade fear of downsizing / Daily volatility / Chronic fear",
+   "relationToPrevious": "The calm of the last beat, with the hidden fear beneath it.",
+   "addedInformation": "Puts calm and hidden fear side by side as bars."
+  }
+ },
+ {
+  "i": 98,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "timelineScrub": {
+   "title": "The shock arrives",
+   "events": [
+    {
+     "time": "20 years",
+     "title": "Steady, calm, fearful",
+     "icon": "clock",
+     "tone": "neutral",
+     "cue": "shock"
+    },
+    {
+     "time": "Age 50",
+     "title": "Fired",
+     "icon": "envelope",
+     "tone": "danger",
+     "cue": "fired"
+    },
+    {
+     "time": "After",
+     "title": "A massive heart attack",
+     "icon": "spark",
+     "tone": "danger",
+     "cue": "attack"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "data-proof",
+   "subject": "the employee's slow line and its end",
+   "action": "three events land on shock, fired and attack",
+   "payoff": "no small stresses, so one big one"
+  },
+  "explainedBy": "At 50 the random shock arrives, he is fired, and the chronic stress ends in a heart attack: three events in order",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "At age 50 the shock arrives, he is fired, and the chronic stress culminates in a massive heart attack.",
+   "concreteVisual": "A timeline of three events: twenty calm years, age 50 fired, a heart attack after; no body drawn.",
+   "onScreenText": "The shock arrives / Age 50 / Fired / A massive heart attack",
+   "relationToPrevious": "From the fear that hums to where it ends.",
+   "addedInformation": "Orders the collapse as a timeline instead of drawing the harm."
+  }
+ },
+ {
+  "i": 99,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeCue": "pink",
+   "before": {
+    "image": "scenes/antifragile/lookdev-barbell.png",
+    "label": "Once",
+    "headline": "330 lb, one lift",
+    "tone": "accent",
+    "focalY": 0.62
+   },
+   "after": {
+    "image": "scenes/antifragile/af3-pink-dumbbell.png",
+    "label": "330 times",
+    "headline": "1 lb, again and again",
+    "tone": "neutral",
+    "focalY": 0.62
+   },
+   "matchLine": {
+    "y": 0.62,
+    "style": "horizon",
+    "label": "same energy"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af3-pink-dumbbell",
+    "mode": "scene",
+    "prompt": "A single small pink dumbbell on a black rubber gym floor, wide eye-level view, bare concrete wall behind, hard light from camera-left, the dumbbell small and clear at the left of centre, a loaded steel barbell far to the right, empty gym, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "one heavy lift against 330 tiny ones",
+   "action": "the wipe lands on pink",
+   "payoff": "the same energy spent in a different shape"
+  },
+  "explainedBy": "One 330 lb lift and 330 lifts of a one-pound pink dumbbell cost the same energy: two states of the same work",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Lifting a one-lb pink dumbbell 330 times uses exactly the same total energy.",
+   "concreteVisual": "A match-split on the gym floor: the heavy bar left, a tiny pink dumbbell right, wiped on 'pink'.",
+   "onScreenText": "Once: 330 lb / 330 times: 1 lb / same energy",
+   "relationToPrevious": "Back to the gym with the opposite experiment.",
+   "addedInformation": "Makes the equal-energy comparison visible."
+  }
+ },
+ {
+  "i": 100,
+  "continue": true,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "starkContrast",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-pink-dumbbell.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 640,
+     "cy": 780,
+     "rx": 220,
+     "label": "Zero muscle built",
+     "labelPos": "top",
+     "tone": "danger",
+     "cue": "Zero"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "Only the acute shock counts",
+     "icon": "spark",
+     "x": 1380,
+     "y": 330,
+     "tone": "accent",
+     "cue": "acute"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the pink dumbbell that builds nothing",
+   "action": "a ring on zero, a note on acute",
+   "payoff": "low effort gets no response"
+  },
+  "explainedBy": "The body ignores low-level chronic effort: zero muscle from 330 tiny lifts, a response only to an acute shock",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "His body does not change: zero muscle is built; the system only responds to the severe acute shock.",
+   "concreteVisual": "The pink dumbbell ringed on 'Zero', a note 'Only the acute shock counts' on 'acute'.",
+   "onScreenText": "Zero muscle built / Only the acute shock counts",
+   "relationToPrevious": "Same dumbbell, now the verdict.",
+   "addedInformation": "States what the body ignores and what it answers."
+  }
+ },
+ {
+  "i": 101,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "bridge": true,
+   "title": "The healer's hand",
+   "image": "scenes/antifragile/lookdev-clinic.png"
+  },
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "the 1930s clinic chair, bridge into the next part",
+   "action": "the part's name rides over the clinic picture and leaves",
+   "payoff": "from our own bodies to the one who tries to fix them"
+  },
+  "explainedBy": "If bodies overcompensate on their own, what happens when someone else tries to fix us: the next part opens in the clinic",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "What happens when someone else tries to fix us? Part: the healer's hand.",
+   "concreteVisual": "A bridge over the empty clinic chair under its lamp, the title riding over it.",
+   "onScreenText": "The healer's hand",
+   "relationToPrevious": "Chapter bridge after the barbell part.",
+   "addedInformation": "Moves the viewer into the clinic before the study."
+  }
+ },
+ {
+  "i": 102,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-clinic-lamp.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 760,
+     "cy": 700,
+     "rx": 300,
+     "label": "The examination chair",
+     "labelPos": "top",
+     "tone": "accent",
+     "cue": "chair"
+    },
+    {
+     "cx": 1250,
+     "cy": 180,
+     "rx": 200,
+     "label": "Under a bright light",
+     "labelPos": "bottom",
+     "tone": "neutral",
+     "cue": "light"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "New York, 1930s: 389 children",
+     "icon": "clock",
+     "x": 1470,
+     "y": 760,
+     "tone": "accent",
+     "cue": "389"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-clinic-lamp",
+    "mode": "scene",
+    "prompt": "An empty brown leather examination chair seen from the doctor's side in a 1930s clinic, a bright round exam lamp swung low over it at upper centre, white tile wall behind, a steel stool at the left, white coats hanging on a hook at the right, cold white light from the lamp above, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the 1930s clinic chair under its lamp",
+   "action": "rings land on chair and light, a note on 389",
+   "payoff": "the setting of the tonsil study"
+  },
+  "explainedBy": "A child sits in the clinic chair under the lamp in 1930s New York as a study tracks 389 children",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A child sits nervously in the leather chair under a bright light in a 1930s New York clinic; a study tracks 389.",
+   "concreteVisual": "The empty leather examination chair under its round lamp; rings on 'chair' and 'light', a note on '389'.",
+   "onScreenText": "The examination chair / Under a bright light / New York, 1930s: 389 children",
+   "relationToPrevious": "From the part title into the clinic itself.",
+   "addedInformation": "The place and the number, with the child left off screen."
+  }
+ },
+ {
+  "i": 103,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "cohortGrid": {
+   "title": "389 children, first group of doctors",
+   "total": 20,
+   "splitAt": 40,
+   "leftGroup": {
+    "label": "Tonsils out",
+    "sublabel": "recommended",
+    "badge": "174",
+    "share": 0.45,
+    "tone": "danger"
+   },
+   "rightGroup": {
+    "label": "Left alone",
+    "sublabel": "the remaining",
+    "badge": "215",
+    "share": 0.55,
+    "tone": "neutral"
+   },
+   "insetImage": {
+    "path": "scenes/antifragile/lookdev-clinic.png",
+    "caption": "1930s New York clinic",
+    "at": 20
+   }
+  },
+  "shotIntent": {
+   "job": "cohort-split",
+   "subject": "the 389 children split by the first doctors",
+   "action": "the grid splits on recommended",
+   "payoff": "174 recommended for surgery, 215 left over"
+  },
+  "explainedBy": "The first group of doctors recommends surgery for 174 of the 389 children: the cohort splits",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A group of doctors examines the 389 children and recommends removal for 174.",
+   "concreteVisual": "A people-grid splitting into 174 'Tonsils out' and 215 'Left alone', the clinic as an inset.",
+   "onScreenText": "389 children / Tonsils out 174 / Left alone 215",
+   "relationToPrevious": "From the clinic room to the first count.",
+   "addedInformation": "Draws the split so the 174 is a share, not a number."
+  }
+ },
+ {
+  "i": 104,
+  "continue": true,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "cohortGrid": {
+   "title": "The 215 go to a second group",
+   "total": 20,
+   "splitAt": 40,
+   "leftGroup": {
+    "label": "Tonsils out",
+    "sublabel": "second group",
+    "badge": "99",
+    "share": 0.46,
+    "tone": "danger"
+   },
+   "rightGroup": {
+    "label": "Left alone",
+    "sublabel": "the remaining",
+    "badge": "116",
+    "share": 0.54,
+    "tone": "neutral"
+   }
+  },
+  "shotIntent": {
+   "job": "cohort-split",
+   "subject": "the 215 left-over children split again",
+   "action": "the grid splits again on recommends",
+   "payoff": "99 more recommended, 116 left"
+  },
+  "explainedBy": "A second, different group of doctors looks at the remaining 215 and recommends surgery for 99",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The parents take the remaining 215 to a second, different group of doctors, who recommend removal for 99.",
+   "concreteVisual": "The second grid: 215 children split into 99 'Tonsils out' and 116 'Left alone'.",
+   "onScreenText": "The 215 go to a second group / Tonsils out 99 / Left alone 116",
+   "relationToPrevious": "The leftovers of the first grid become the whole of the second.",
+   "addedInformation": "Repeats the cut on the same children, with a new doctor."
+  }
+ },
+ {
+  "i": 105,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "statSlam": {
+   "kicker": "Third group of doctors",
+   "value": "116",
+   "label": "children still untouched",
+   "note": "Wait, an objection",
+   "framing": "paperBlock",
+   "tone": "accent"
+  },
+  "shotIntent": {
+   "job": "data-proof",
+   "subject": "the 116 children left after two groups",
+   "action": "the number lands as the third group is named",
+   "payoff": "who is left to be examined again"
+  },
+  "explainedBy": "116 children remain for a third group of doctors, and the host interrupts with an objection",
+  "noVisual": "the spoken interruption itself has no drawable object; the count carries the story",
+  "storyboard": {
+   "claim": "The remaining 116 go to a third group of doctors; the host says wait, an objection.",
+   "concreteVisual": "A big '116' with 'children still untouched' and the note 'Wait, an objection'.",
+   "onScreenText": "116 / children still untouched / Wait, an objection",
+   "relationToPrevious": "The leftover count carried on; the speaker breaks in.",
+   "addedInformation": "Holds the count while the objection starts."
+  }
+ },
+ {
+  "i": 106,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "auto",
+  "kineticManifesto": {
+   "kicker": "The objection",
+   "lines": [
+    {
+     "text": "Chosen stories",
+     "emphasis": true,
+     "tone": "accent",
+     "at": 4
+    },
+    {
+     "text": "Anecdote",
+     "tone": "neutral",
+     "at": 26
+    },
+    {
+     "text": "stands in for proof",
+     "tone": "danger",
+     "at": 40,
+     "strikeAt": 70
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "manifesto",
+   "subject": "the objection to the whole framework",
+   "action": "three lines land and the last is struck",
+   "payoff": "anecdote is not proof"
+  },
+  "explainedBy": "The objection: the framework rests on chosen stories, and anecdote stands in for proof",
+  "noVisual": "an argument about evidence has no object to draw; the lines carry it",
+  "storyboard": {
+   "claim": "The framework rests on chosen stories; anecdote stands in for proof throughout.",
+   "concreteVisual": "Typographic lines 'Chosen stories' / 'Anecdote' / 'stands in for proof', the last struck on its word.",
+   "onScreenText": "Chosen stories / Anecdote / stands in for proof",
+   "relationToPrevious": "The objection stated plainly after the count.",
+   "addedInformation": "Names the objection in the speaker's own words."
+  }
+ },
+ {
+  "i": 107,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "evidenceBoard": {
+   "title": "The objection, weighed",
+   "caseBadge": "1930s",
+   "image": "scenes/antifragile/af3-clinic-lamp.png",
+   "subject": "One tonsil study",
+   "setup": "A great story",
+   "finding": "Not a universal law of medicine",
+   "findingHighlight": "universal law",
+   "lessonHeadline": "One case is not a law",
+   "revealLessonCue": "law",
+   "tone": "danger"
+  },
+  "shotIntent": {
+   "job": "data-proof",
+   "subject": "the single study and what it cannot prove",
+   "action": "the finding lands, then the lesson on law",
+   "payoff": "a story is not a universal law"
+  },
+  "explainedBy": "A single 1930s tonsil study is a great story but does not prove a universal law of modern medicine",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A single medical study from the 1930s about tonsils is a great story, but it does not prove a universal law of modern medicine.",
+   "concreteVisual": "An evidence board on the clinic picture: subject 'One tonsil study', finding 'Not a universal law', lesson 'One case is not a law'.",
+   "onScreenText": "One tonsil study / A great story / Not a universal law of medicine / One case is not a law",
+   "relationToPrevious": "The objection narrowed to this one study.",
+   "addedInformation": "Weighs the study honestly: a story, not a law."
+  }
+ },
+ {
+  "i": 108,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "cohortGrid": {
+   "title": "The third group, the final 116",
+   "total": 20,
+   "splitAt": 30,
+   "leftGroup": {
+    "label": "Tonsils out",
+    "sublabel": "third group",
+    "badge": "52",
+    "share": 0.45,
+    "tone": "danger"
+   },
+   "rightGroup": {
+    "label": "Left alone",
+    "sublabel": "the remaining",
+    "badge": "64",
+    "share": 0.55,
+    "tone": "neutral"
+   }
+  },
+  "shotIntent": {
+   "job": "cohort-split",
+   "subject": "the final 116 children split by the third group",
+   "action": "the last grid splits on recommends",
+   "payoff": "yet another 52 recommended"
+  },
+  "explainedBy": "A third group looks at the last 116 and again finds 52 to cut: it is a mechanism, not just a 1930s anecdote",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "It is a handpicked case highlighting a mechanism beyond the 1930s; the third group examines the final 116 and recommends 52.",
+   "concreteVisual": "The third grid: 116 split into 52 'Tonsils out' and 64 'Left alone'.",
+   "onScreenText": "The third group, the final 116 / Tonsils out 52 / Left alone 64",
+   "relationToPrevious": "The last of the three splits.",
+   "addedInformation": "Completes the third cut and links it to a general mechanism."
+  }
+ },
+ {
+  "i": 109,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "editorialSpread": {
+   "image": "scenes/antifragile/af3-coats.png",
+   "mediaSide": "left",
+   "kicker": "THE MECHANISM",
+   "headline": "Iatrogenics",
+   "quote": "Harm done by the healer",
+   "points": [
+    {
+     "label": "Of them need the surgery",
+     "detail": "52 of the final 116",
+     "at": 10,
+     "tone": "danger"
+    },
+    {
+     "label": "The healer is the source",
+     "detail": "not the disease",
+     "at": 60,
+     "tone": "accent"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-coats",
+    "mode": "scene",
+    "prompt": "A row of white doctor coats hanging on steel hooks along a white tile clinic corridor wall, a steel clipboard hanging on a nail at the right, cold white light from a ceiling lamp above, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "the definition of iatrogenics",
+   "action": "the headline and two points land on mechanism and iatrogenics",
+   "payoff": "the word for harm done by the healer"
+  },
+  "explainedBy": "The underlying mechanism is iatrogenics, harm done by the healer: the term is defined on the spot",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Of them need the surgery; the underlying mechanism is iatrogenics, harm done by the healer.",
+   "concreteVisual": "A spread: a row of white coats on hooks beside 'Iatrogenics: Harm done by the healer'.",
+   "onScreenText": "THE MECHANISM / Iatrogenics / Harm done by the healer",
+   "relationToPrevious": "From the last count to the name of what it shows.",
+   "addedInformation": "Gives the named term with its plain meaning."
+  }
+ },
+ {
+  "i": 110,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/lookdev-clinic.png",
+    "dim": 0.3,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "medium",
+   "focus": "doctor",
+   "actors": [
+    {
+     "id": "doctor",
+     "image": "scenes/antifragile/af3-doctor.png",
+     "x": 1100,
+     "y": 800,
+     "height": 780,
+     "enter": "right",
+     "at": 0,
+     "plane": "mid",
+     "action": "calm"
+    }
+   ],
+   "props": [
+    {
+     "label": "His fee",
+     "sublabel": "paid only if he acts",
+     "x": 520,
+     "y": 420,
+     "tone": "accent",
+     "at": 40,
+     "cue": "fee"
+    }
+   ],
+   "callout": "Doing nothing is not billable",
+   "calloutAt": 20
+  },
+  "assetRequests": [
+   {
+    "id": "af3-doctor",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a middle-aged doctor with slicked grey hair, white coat, round glasses and a stethoscope around his neck, holding a clipboard against his chest, stern flat expression, standing straight, lit from camera-left, clean edges"
+   }
+  ],
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the doctor who must justify his fee",
+   "action": "the doctor stands calm, the fee note lands on fee",
+   "payoff": "his income depends on acting"
+  },
+  "explainedBy": "The doctor is paid for intervening: if he does nothing he cannot justify his fee",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The doctor is incentivized to intervene; if he does absolutely nothing he cannot justify his fee.",
+   "concreteVisual": "The painted doctor, white coat and stethoscope, standing in the clinic; a 'His fee' note lands on 'fee'.",
+   "onScreenText": "His fee / Doing nothing is not billable",
+   "relationToPrevious": "From the term to the man it describes.",
+   "addedInformation": "Puts the incentive on a person in the room."
+  }
+ },
+ {
+  "i": 111,
+  "continue": true,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "coldFluorescent",
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/lookdev-clinic.png",
+    "dim": 0.3,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "closeUp",
+   "focus": "doctor",
+   "actors": [
+    {
+     "id": "doctor",
+     "image": "scenes/antifragile/af3-doctor.png",
+     "x": 1100,
+     "y": 800,
+     "height": 780,
+     "at": 0,
+     "plane": "mid",
+     "action": "leanIn"
+    }
+   ],
+   "props": [
+    {
+     "label": "A hidden downside",
+     "sublabel": "for a minor variation",
+     "x": 520,
+     "y": 420,
+     "tone": "danger",
+     "at": 50,
+     "cue": "downside"
+    }
+   ],
+   "callout": "He finds a reason to cut",
+   "calloutAt": 10
+  },
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the doctor who finds something to cut",
+   "action": "the camera closes in, the downside note lands on downside",
+   "payoff": "the intervention adds hidden harm"
+  },
+  "explainedBy": "He looks useless, so he finds a reason to cut, adding a hidden downside to solve a minor variation",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He looks useless, so he finds a reason to cut and introduces a massive hidden downside to solve a minor variation.",
+   "concreteVisual": "The same doctor, camera closer, leaning in; a note 'A hidden downside' lands on 'downside'.",
+   "onScreenText": "He finds a reason to cut / A hidden downside",
+   "relationToPrevious": "Same doctor and room, closer; the downside appears.",
+   "addedInformation": "Shows the doctor acting and the cost he adds."
+  }
+ },
+ {
+  "i": 112,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "candlelight",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-star-bedroom.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 640,
+     "cy": 690,
+     "rx": 320,
+     "label": "Minor trouble sleeping",
+     "labelPos": "top",
+     "tone": "neutral",
+     "cue": "sleeping"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "A live-in doctor",
+     "icon": "eye",
+     "x": 1450,
+     "y": 330,
+     "tone": "accent",
+     "cue": "doctor"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-star-bedroom",
+    "mode": "scene",
+    "prompt": "A wealthy musician's large bedroom at night, an unmade king bed with satin sheets at left, a crystal lamp lit on the bedside table, floor-to-ceiling window with city lights behind, empty of people, warm lamp light from camera-left"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the wealthy star's bedroom with a live-in doctor",
+   "action": "a ring on the bed on sleeping, a note on doctor",
+   "payoff": "a minor problem in a rich home"
+  },
+  "explainedBy": "A wealthy pop star hires a live-in doctor for minor trouble sleeping: a small problem, a big home",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A wealthy pop star hires a personal doctor to live in his home for minor trouble sleeping.",
+   "concreteVisual": "A large bedroom at night: an unmade king bed ringed on 'sleeping', a note 'A live-in doctor' on 'doctor'.",
+   "onScreenText": "Minor trouble sleeping / A live-in doctor",
+   "relationToPrevious": "From the clinic to a rich man's bedroom.",
+   "addedInformation": "Sets the second story's place and its small problem."
+  }
+ },
+ {
+  "i": 113,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-dark-room.png",
+   "kenBurns": "panRight",
+   "framing": "fullBleed",
+   "markerStyle": "underline",
+   "spotlights": [
+    {
+     "cx": 980,
+     "cy": 720,
+     "rx": 300,
+     "label": "The simple fix: a dark room, a better diet",
+     "labelPos": "top",
+     "tone": "positive",
+     "cue": "diet"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "Not recommended",
+     "icon": "quote",
+     "x": 1450,
+     "y": 280,
+     "tone": "danger",
+     "cue": "not"
+    },
+    {
+     "title": "An exorbitant salary",
+     "icon": "clock",
+     "x": 460,
+     "y": 300,
+     "tone": "accent",
+     "cue": "salary"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-dark-room",
+    "mode": "scene",
+    "prompt": "A quiet bedroom with heavy curtains drawn, almost dark, a glass of water and a plate of fruit on a bedside table, a single thin slice of daylight from camera-right across the bed, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the cheap fix the doctor leaves unsaid",
+   "action": "a ring on the simple fix, notes on not and salary",
+   "payoff": "he skips the harmless answer to look worth his pay"
+  },
+  "explainedBy": "To justify his pay the doctor skips the harmless fix, a dark room and a change in diet",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The doctor, desperate to keep his salary, does not recommend a dark room and a change in diet.",
+   "concreteVisual": "A dim bedroom with curtains drawn, a glass of water and fruit; a ring on the simple fix, notes 'Not recommended' and 'An exorbitant salary'.",
+   "onScreenText": "The simple fix / Not recommended / An exorbitant salary",
+   "relationToPrevious": "Same patient; the honest option he leaves out.",
+   "addedInformation": "Shows the harmless fix that goes unsaid and why."
+  }
+ },
+ {
+  "i": 114,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "coldFluorescent",
+  "upClose": {
+   "title": "Every single night",
+   "image": "scenes/antifragile/af3-vials.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.58,
+    "scale": 2.2
+   },
+   "zoomCue": "administers",
+   "lensLabel": "Surgical grade",
+   "annotation": {
+    "headline": "Anesthetic every night",
+    "detail": "Fixes the sleep, stops the star",
+    "side": "right"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af3-vials",
+    "mode": "scene",
+    "prompt": "A row of amber glass medicine vials with rubber stoppers lined up on a bedside table beside a neatly made white pillow, bedside lamp off, cold blue light from a window at camera-left, close view with shallow depth, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "amber anesthetic vials beside a made bed",
+   "action": "the camera closes in on the vials on administers",
+   "payoff": "a nightly dose that ends the star"
+  },
+  "explainedBy": "He gives heavy surgical anesthetics every night: the sleep is fixed, and it ultimately stops the star",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He administers heavy surgical-grade anesthetics every night; it solves the sleep issue but ultimately stops the star's heart.",
+   "concreteVisual": "Amber vials in a row on a bedside table beside a neatly made pillow; 'Anesthetic every night' on the zoom.",
+   "onScreenText": "Anesthetic every night / Surgical grade",
+   "relationToPrevious": "From the cheap fix not given to the strong one given.",
+   "addedInformation": "Names the act through the aftermath object, not a body."
+  }
+ },
+ {
+  "i": 115,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-tray-fee.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "pin",
+   "spotlights": [
+    {
+     "cx": 600,
+     "cy": 650,
+     "rx": 250,
+     "label": "The healer's hand",
+     "labelPos": "top",
+     "tone": "danger",
+     "cue": "scalpel"
+    },
+    {
+     "cx": 1350,
+     "cy": 700,
+     "rx": 260,
+     "label": "Paid for cutting",
+     "labelPos": "top",
+     "tone": "accent",
+     "cue": "paid"
+    }
+   ],
+   "connectors": [
+    {
+     "from": 0,
+     "to": 1,
+     "verb": "cuts to be paid",
+     "tone": "danger",
+     "cue": "cut"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-tray-fee",
+    "mode": "scene",
+    "prompt": "A doctor's desk top: on the left a steel tray holding one surgical scalpel, on the right a small stack of banknotes beside an open leather doctor's bag, hard white light from above, clean metal edges, empty of people"
+   }
+  ],
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "the tool on one side, the fee on the other",
+   "action": "a connector draws on cut between the tool and the fee",
+   "payoff": "his income is tied to the cut",
+   "mechanismSpec": {
+    "cause": "the downside is hidden and massive",
+    "mechanism": [
+     "a complex system is cut into",
+     "the healer is paid for it"
+    ],
+    "effect": "the healer needs to cut to get paid"
+   }
+  },
+  "explainedBy": "The healer needs to cut to get paid: the tool is tied to the fee",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "We intervene where the downside is hidden and massive; the healer's hand carries a scalpel and needs to cut to get paid.",
+   "concreteVisual": "A desk: a steel tray with a scalpel left, banknotes and a doctor's bag right; an arc from tool to money on 'cut'.",
+   "onScreenText": "The healer's hand / Paid for cutting / cuts to be paid",
+   "relationToPrevious": "From the nightly dose to the general rule.",
+   "addedInformation": "Draws the link between the tool and the fee."
+  }
+ },
+ {
+  "i": 116,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "annotatedScene": {
+   "image": "scenes/antifragile/lookdev-trading-room.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 1160,
+     "cy": 480,
+     "rx": 260,
+     "label": "Who makes the bets?",
+     "labelPos": "top",
+     "tone": "accent",
+     "cue": "bets"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the empty trading room that stands for decision-makers",
+   "action": "a spotlight finds the barrel on bets",
+   "payoff": "from dangerous experts to the one who bets"
+  },
+  "explainedBy": "If experts are dangerous, we look at who makes the bets: the trading room is the next place",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "If experts are dangerous, we look at who makes the bets.",
+   "concreteVisual": "The empty trading room at dusk, a spotlight on the oil barrel by the window on 'bets'.",
+   "onScreenText": "Who makes the bets?",
+   "relationToPrevious": "From the clinic to the trading room.",
+   "addedInformation": "Opens the next part's place and its question."
+  }
+ },
+ {
+  "i": 117,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "heroMoment": true,
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "upClose": {
+   "title": "January 1991",
+   "image": "scenes/antifragile/lookdev-oil.png",
+   "zoomTarget": {
+    "x": 0.62,
+    "y": 0.72,
+    "scale": 1.9
+   },
+   "zoomCue": "barrel",
+   "lensLabel": "The Gulf War begins",
+   "annotation": {
+    "headline": "A headline beside a barrel",
+    "detail": "Oil, January 1991",
+    "side": "right"
+   }
+  },
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the headline sheet next to the barrel of crude",
+   "action": "the camera slides from the sheet to the barrel on barrel",
+   "payoff": "the news and the commodity it moves"
+  },
+  "explainedBy": "A January 1991 headline announcing the Gulf War sits beside a steel barrel of crude oil",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A January 1991 headline announces the Gulf War beside a heavy steel barrel of crude oil.",
+   "concreteVisual": "A close view of a paper sheet beside a steel barrel; the camera slides to the barrel on 'barrel'.",
+   "onScreenText": "January 1991 / The Gulf War begins / A headline beside a barrel",
+   "relationToPrevious": "From the question to the bet's scene.",
+   "addedInformation": "Gives the news and the barrel in one frame."
+  }
+ },
+ {
+  "i": 118,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "neonNight",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-board.png",
+   "kenBurns": "pullOut",
+   "framing": "fullBleed",
+   "markerStyle": "pin",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 380,
+     "rx": 480,
+     "ry": 220,
+     "label": "Prices swing wildly",
+     "labelPos": "top",
+     "tone": "danger",
+     "cue": "swinging"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "Cut loose from supply and demand",
+     "icon": "spark",
+     "x": 960,
+     "y": 900,
+     "tone": "accent",
+     "cue": "untethered"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-board",
+    "mode": "scene",
+    "prompt": "A wall-sized dark trading screen showing one jagged glowing green line that spikes up and crashes down, no numbers or letters anywhere, rows of empty desks with green lamps below it, wide view, cold light from the screen"
+   }
+  ],
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the wall board with a spiking and crashing line",
+   "action": "a ring on the line on swinging, a note on untethered",
+   "payoff": "oil prices cut loose from fundamentals"
+  },
+  "explainedBy": "The war starts and oil prices swing wildly, untethered from normal supply and demand",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The war kicks off and oil prices swing wildly, untethered from supply and demand.",
+   "concreteVisual": "A wall-sized board with a jagged green line over empty desks; a ring on 'swinging', a note on 'untethered'.",
+   "onScreenText": "Prices swing wildly / Cut loose from supply and demand",
+   "relationToPrevious": "From the barrel to the price board.",
+   "addedInformation": "Shows the wild swing as a line on a wall."
+  }
+ },
+ {
+  "i": 119,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "twoShot",
+  "lighting": "noirSpotlight",
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/lookdev-trading-room.png",
+    "dim": 0.25,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "twoShot",
+   "focus": "analyst",
+   "actors": [
+    {
+     "id": "analyst",
+     "image": "scenes/antifragile/lookdev-analyst.png",
+     "x": 1300,
+     "y": 760,
+     "height": 720,
+     "flip": true,
+     "enter": "right",
+     "at": 0,
+     "plane": "mid",
+     "action": "overwhelmed"
+    },
+    {
+     "id": "tony",
+     "image": "scenes/antifragile/lookdev-tony.png",
+     "x": 620,
+     "y": 760,
+     "height": 760,
+     "enter": "left",
+     "at": 30,
+     "plane": "mid",
+     "action": "calm"
+    }
+   ],
+   "props": [
+    {
+     "label": "Complex econometric models",
+     "sublabel": "Harvard, Wall Street",
+     "x": 1500,
+     "y": 330,
+     "tone": "neutral",
+     "at": 20,
+     "cue": "models"
+    }
+   ],
+   "connectors": [
+    {
+     "fromActor": "analyst",
+     "toActor": "tony",
+     "verb": "predict, he does not",
+     "at": 80
+    }
+   ],
+   "callout": "They predict. He does not care.",
+   "calloutAt": 60
+  },
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the analyst with his models and Fat Tony beside him",
+   "action": "the analyst strains, Tony stays calm, a models note lands on models",
+   "payoff": "prediction versus not caring"
+  },
+  "explainedBy": "Academics and analysts strain to predict the exact price while Fat Tony does not care about their models",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Academics and Wall Street analysts run complex econometric models to predict the exact price; Fat Tony does not care about them.",
+   "concreteVisual": "The approved trading-room two-shot: a thin analyst clutching charts, Tony calm beside him; a note on 'models'.",
+   "onScreenText": "Complex econometric models / They predict. He does not care.",
+   "relationToPrevious": "From the price board to the people around it.",
+   "addedInformation": "Sets the predictors against the one who does not predict."
+  }
+ },
+ {
+  "i": 120,
+  "continue": true,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/lookdev-trading-room.png",
+    "dim": 0.25,
+    "kenBurns": "pushIn"
+   },
+   "shotScale": "closeUp",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "image": "scenes/antifragile/lookdev-tony.png",
+     "x": 960,
+     "y": 780,
+     "height": 800,
+     "at": 0,
+     "plane": "mid",
+     "action": "calm"
+    }
+   ],
+   "props": [
+    {
+     "label": "$300,000",
+     "sublabel": "all he has to bet",
+     "x": 1500,
+     "y": 420,
+     "tone": "accent",
+     "at": 40,
+     "cue": "$300,000"
+    }
+   ],
+   "callout": "No foreign ministers' names",
+   "calloutAt": 10
+  },
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Fat Tony alone with his stake",
+   "action": "the camera closes on Tony and the stake lands on $300,000",
+   "payoff": "a man with money and no forecast"
+  },
+  "explainedBy": "Fat Tony ignores the geopolitical models and the foreign ministers' names, and has $300,000",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He does not know the names of the foreign ministers; Fat Tony has $300,000.",
+   "concreteVisual": "Fat Tony alone in the trading room, camera closer; a '$300,000' note lands on the amount.",
+   "onScreenText": "$300,000 / No foreign ministers' names",
+   "relationToPrevious": "The analyst is gone; only Tony and his stake remain.",
+   "addedInformation": "Puts the stake next to the man."
+  }
+ },
+ {
+  "i": 121,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "noirSpotlight",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-desk-barrel.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 640,
+     "cy": 600,
+     "rx": 270,
+     "label": "Deep out-of-the-money options",
+     "labelPos": "top",
+     "tone": "accent",
+     "cue": "options"
+    }
+   ],
+   "traces": [
+    {
+     "from": {
+      "x": 220,
+      "y": 930,
+      "label": "Maximum loss: $300,000"
+     },
+     "to": {
+      "x": 1700,
+      "y": 930
+     },
+     "tone": "danger",
+     "cue": "capped"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af3-desk-barrel",
+    "mode": "scene",
+    "prompt": "A steel oil barrel standing on a dark trading desk at the left of the frame beside a folded blank paper sheet, a glowing board behind it, wide clear dark area on the right half of the frame, hard orange glow from camera-right, nobody present"
+   }
+  ],
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "the options on oil and the floor under the loss",
+   "action": "a ring on options, a flat floor line draws on capped",
+   "payoff": "the loss can go no lower",
+   "mechanismSpec": {
+    "cause": "he buys deep out-of-the-money options on oil",
+    "mechanism": [
+     "the options cost at most $300,000"
+    ],
+    "effect": "his maximum loss is capped"
+   }
+  },
+  "explainedBy": "He buys deep out-of-the-money options on oil, so the most he can lose is capped at $300,000: the floor is drawn under the barrel",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He buys deep out-of-the-money options on oil; his maximum loss is strictly capped at $300,000.",
+   "concreteVisual": "A trading desk with an oil barrel, a ring on 'options', a flat red floor line drawn across the bottom on 'capped'.",
+   "onScreenText": "Deep out-of-the-money options / Maximum loss: $300,000",
+   "relationToPrevious": "From the stake to what it buys.",
+   "addedInformation": "Draws the loss as a flat floor, not a number."
+  }
+ },
+ {
+  "i": 122,
+  "continue": true,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "annotatedScene": {
+   "image": "scenes/antifragile/af3-desk-barrel.png",
+   "kenBurns": "pullOut",
+   "framing": "fullBleed",
+   "markerStyle": "pin",
+   "traces": [
+    {
+     "from": {
+      "x": 220,
+      "y": 930,
+      "label": "Loss: still capped"
+     },
+     "to": {
+      "x": 1700,
+      "y": 930
+     },
+     "tone": "danger",
+     "at": 0
+    },
+    {
+     "from": {
+      "x": 1000,
+      "y": 930,
+      "label": "Upside: open"
+     },
+     "to": {
+      "x": 1700,
+      "y": 150
+     },
+     "tone": "positive",
+     "cue": "uncapped"
+    }
+   ],
+   "stickers": [
+    {
+     "title": "Either direction",
+     "icon": "spark",
+     "x": 1450,
+     "y": 500,
+     "tone": "accent",
+     "cue": "either"
+    }
+   ]
+  },
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "the same desk with the upside line added",
+   "action": "a rising line draws on uncapped, a note on either",
+   "payoff": "the gain has no ceiling",
+   "mechanismSpec": {
+    "cause": "the market swings wildly in either direction",
+    "mechanism": [
+     "the loss stays at the floor",
+     "the gain keeps rising"
+    ],
+    "effect": "his upside is theoretically uncapped"
+   }
+  },
+  "explainedBy": "If the market swings wildly either way, the loss stays at the floor while the upside line keeps climbing: capped below, open above",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "If the market swings wildly in either direction, his upside is theoretically uncapped.",
+   "concreteVisual": "The same desk and floor line; a second green line climbs from the floor to the top on 'uncapped'.",
+   "onScreenText": "Loss: still capped / Upside: open / Either direction",
+   "relationToPrevious": "Same stage as the last beat; the upside line is added.",
+   "addedInformation": "Adds the open upside next to the capped floor."
+  }
+ },
+ {
+  "i": 123,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeCue": "explodes",
+   "before": {
+    "image": "scenes/antifragile/af3-cash-small.png",
+    "label": "Before the war",
+    "headline": "$300,000",
+    "tone": "neutral",
+    "focalY": 0.6
+   },
+   "after": {
+    "image": "scenes/antifragile/af3-cash-heap.png",
+    "label": "After the price explodes",
+    "headline": "$18 million",
+    "tone": "positive",
+    "focalY": 0.6
+   },
+   "matchLine": {
+    "y": 0.6,
+    "style": "horizon",
+    "label": "becomes"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af3-cash-small",
+    "mode": "scene",
+    "prompt": "A small neat stack of banknotes bound with a paper band on a dark trading desk, hard lamp light from camera-left, desk edge at mid-frame, empty of people"
+   },
+   {
+    "id": "af3-cash-heap",
+    "mode": "scene",
+    "prompt": "A huge heap of banknotes piled across a whole dark trading desk and spilling over its edge, hard lamp light from camera-left, desk edge at mid-frame, empty of people"
+   }
+  ],
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the stake before and after the price explodes",
+   "action": "the wipe lands on explodes",
+   "payoff": "$300,000 becomes $18 million"
+  },
+  "explainedBy": "The war escalates, the price explodes, and the $300,000 stake becomes $18 million: the same desk, before and after",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The war escalates, the price explodes, and Fat Tony turns $300,000 into $18 million.",
+   "concreteVisual": "A match-split on a desk top: a small banded stack left, a huge heap of notes right, wiped on 'explodes'.",
+   "onScreenText": "$300,000 becomes $18 million",
+   "relationToPrevious": "From the open-upside line to its payoff.",
+   "addedInformation": "Pays off the shape with a visible before and after."
+  }
+ },
+ {
+  "i": 124,
+  "cast": [],
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "shotScale": "medium",
+  "lighting": "noirSpotlight",
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/lookdev-trading-room.png",
+    "dim": 0.25,
+    "kenBurns": "pullOut"
+   },
+   "shotScale": "medium",
+   "focus": "tony",
+   "actors": [
+    {
+     "id": "tony",
+     "image": "scenes/antifragile/lookdev-tony.png",
+     "x": 820,
+     "y": 780,
+     "height": 780,
+     "at": 0,
+     "plane": "mid",
+     "action": "calm",
+     "says": {
+      "text": "I just needed the right shape.",
+      "at": 40,
+      "side": "right",
+      "tone": "accent"
+     }
+    }
+   ],
+   "props": [
+    {
+     "label": "Downside capped, upside open",
+     "x": 1480,
+     "y": 360,
+     "tone": "accent",
+     "at": 90,
+     "cue": "capped"
+    }
+   ],
+   "callout": "Shape beats prediction",
+   "calloutAt": 20
+  },
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Fat Tony naming the lesson of the bet",
+   "action": "Tony says his line, the shape note lands on capped",
+   "payoff": "shape, not forecast"
+  },
+  "explainedBy": "Tony needed no geopolitics, only the right shape: the downside capped and the upside open to chaos",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "I did not need to know geopolitics; I needed the right shape, downside capped, upside open to chaos.",
+   "concreteVisual": "Fat Tony alone in the trading room, saying the line; a note 'Downside capped, upside open' on 'capped'.",
+   "onScreenText": "I just needed the right shape. / Downside capped, upside open / Shape beats prediction",
+   "relationToPrevious": "From the payoff to the man who explains it.",
+   "addedInformation": "Ends the part on the lesson in Tony's own words."
+  }
+ }
+]

@@ -1,0 +1,2360 @@
+{
+  "slug": "antifragile",
+  "totalSequences": 46,
+  "totalScenes": 200,
+  "averageDurationSecs": 36.2,
+  "sequences": [
+    {
+      "id": "seq-01",
+      "source": "engine",
+      "fromFrame": 10,
+      "durationFrames": 1240,
+      "durationSeconds": 41.3,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 0,
+          "sceneId": "intro",
+          "fromFrame": 10,
+          "durationFrames": 256,
+          "role": "setup",
+          "narration": "If the next shock cannot be predicted, what could possibly make you better off when it hits? That is"
+        },
+        {
+          "index": 1,
+          "sceneId": "scene-01",
+          "fromFrame": 266,
+          "durationFrames": 219,
+          "role": "question",
+          "narration": "You construct a life, you build a business, you save your money, and you just wait for the random ev"
+        },
+        {
+          "index": 2,
+          "sceneId": "scene-02",
+          "fromFrame": 485,
+          "durationFrames": 209,
+          "role": "partial_answer",
+          "narration": "Today, we are dismantling a singular text that solves this. We are analyzing the entirety of Antifra"
+        },
+        {
+          "index": 3,
+          "sceneId": "scene-03",
+          "fromFrame": 694,
+          "durationFrames": 259,
+          "role": "complication",
+          "narration": "Things They Gain from Disorder by Nassim Nicholas Taleb. We are taking the whole book apart from its"
+        },
+        {
+          "index": 4,
+          "sceneId": "scene-04",
+          "fromFrame": 953,
+          "durationFrames": 297,
+          "role": "reveal",
+          "narration": "Afterwards, you will be able to look at anything you own, anything you build, or anything you do, an"
+        }
+      ]
+    },
+    {
+      "id": "seq-02",
+      "source": "engine",
+      "fromFrame": 1250,
+      "durationFrames": 1006,
+      "durationSeconds": 33.5,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 5,
+          "sceneId": "scene-05",
+          "fromFrame": 1250,
+          "durationFrames": 260,
+          "role": "setup",
+          "narration": "Part one, the package. A brown cardboard box sits on a cold post office counter. It is uh wrapped in"
+        },
+        {
+          "index": 6,
+          "sceneId": "scene-06",
+          "fromFrame": 1510,
+          "durationFrames": 247,
+          "role": "question",
+          "narration": "clear tape. The clerk takes a heavy rubber stamp, presses into a red ink pad, and slams it onto the "
+        },
+        {
+          "index": 7,
+          "sceneId": "scene-07",
+          "fromFrame": 1757,
+          "durationFrames": 271,
+          "role": "complication",
+          "narration": "The ink reads, That red ink means the glass inside the box contains a physical dislike of volatility"
+        },
+        {
+          "index": 8,
+          "sceneId": "scene-08",
+          "fromFrame": 2028,
+          "durationFrames": 228,
+          "role": "reveal",
+          "narration": "If the mail truck hits a pothole, if a sorter tosses it onto a belt too harshly, the glass shatters."
+        }
+      ]
+    },
+    {
+      "id": "seq-03",
+      "source": "engine",
+      "fromFrame": 2256,
+      "durationFrames": 1042,
+      "durationSeconds": 34.7,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 9,
+          "sceneId": "scene-09",
+          "fromFrame": 2256,
+          "durationFrames": 319,
+          "role": "setup",
+          "narration": "The package wants a smooth, boring ride from origin to destination. That is the first state of the t"
+        },
+        {
+          "index": 10,
+          "sceneId": "scene-10",
+          "fromFrame": 2575,
+          "durationFrames": 161,
+          "role": "question",
+          "narration": "It receives no stamp because the anvil is robust. It withstands the pothole."
+        },
+        {
+          "index": 11,
+          "sceneId": "scene-11",
+          "fromFrame": 2736,
+          "durationFrames": 233,
+          "role": "complication",
+          "narration": "It survives being dropped, but it simply does not care. It arrives at the destination in the exact s"
+        },
+        {
+          "index": 12,
+          "sceneId": "scene-12",
+          "fromFrame": 2969,
+          "durationFrames": 329,
+          "role": "reveal",
+          "narration": "But the author asks you to imagine a third package. Imagine a stamp stamped in green ink that does n"
+        }
+      ]
+    },
+    {
+      "id": "seq-04",
+      "source": "engine",
+      "fromFrame": 3298,
+      "durationFrames": 1017,
+      "durationSeconds": 33.9,
+      "sceneCount": 3,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer"
+      ],
+      "beats": [
+        {
+          "index": 13,
+          "sceneId": "scene-13",
+          "fromFrame": 3298,
+          "durationFrames": 316,
+          "role": "setup",
+          "narration": "mishandle. Please drop.\" I look at that green stamp and I test the limits. If I have a package that "
+        },
+        {
+          "index": 14,
+          "sceneId": "scene-14",
+          "fromFrame": 3614,
+          "durationFrames": 351,
+          "role": "question",
+          "narration": "I back a 20 ton forklift over it. I crush it into dust. The limit of this property is total ruin. Th"
+        },
+        {
+          "index": 15,
+          "sceneId": "scene-15",
+          "fromFrame": 3965,
+          "durationFrames": 350,
+          "role": "reveal",
+          "narration": "There is a ceiling to the abuse. The property exists, but it requires acute stress, not annihilation"
+        }
+      ]
+    },
+    {
+      "id": "seq-05",
+      "source": "engine",
+      "fromFrame": 4315,
+      "durationFrames": 1025,
+      "durationSeconds": 34.2,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 16,
+          "sceneId": "scene-16",
+          "fromFrame": 4315,
+          "durationFrames": 228,
+          "role": "setup",
+          "narration": "Damocles sits at a lavish banquet table. The food is perfect. The wine is flowing, but he is sweatin"
+        },
+        {
+          "index": 17,
+          "sceneId": "scene-17",
+          "fromFrame": 4543,
+          "durationFrames": 375,
+          "role": "question",
+          "narration": "paralyzed by terror. Above his head hangs a heavy sharpened sword suspended by a single hair from a "
+        },
+        {
+          "index": 18,
+          "sceneId": "scene-18",
+          "fromFrame": 4918,
+          "durationFrames": 247,
+          "role": "complication",
+          "narration": "The sword falls. Damocles is fragile. Maximum downside from a minor Then you look at the phoenix."
+        },
+        {
+          "index": 19,
+          "sceneId": "scene-19",
+          "fromFrame": 5165,
+          "durationFrames": 175,
+          "role": "reveal",
+          "narration": "The phoenix burns in a fire, turning completely to ash. A moment later, the ashes swirl,"
+        }
+      ]
+    },
+    {
+      "id": "seq-06",
+      "source": "engine",
+      "fromFrame": 5340,
+      "durationFrames": 1006,
+      "durationSeconds": 33.5,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 20,
+          "sceneId": "scene-20",
+          "fromFrame": 5340,
+          "durationFrames": 151,
+          "role": "setup",
+          "narration": "and the exact same bird rises up, shaking off the dust. It is resilient."
+        },
+        {
+          "index": 21,
+          "sceneId": "scene-21",
+          "fromFrame": 5491,
+          "durationFrames": 269,
+          "role": "question",
+          "narration": "It is robust, but it is identical. It gained nothing from the Then Hercules steps into the swamp to "
+        },
+        {
+          "index": 22,
+          "sceneId": "scene-22",
+          "fromFrame": 5760,
+          "durationFrames": 199,
+          "role": "partial_answer",
+          "narration": "The beast hisses, rearing a scaly head. Hercules swings his heavy blade, severing the neck."
+        },
+        {
+          "index": 23,
+          "sceneId": "scene-23",
+          "fromFrame": 5959,
+          "durationFrames": 168,
+          "role": "complication",
+          "narration": "The head falls into the muck, but instantly the bloody stump splits open."
+        },
+        {
+          "index": 24,
+          "sceneId": "scene-24",
+          "fromFrame": 6127,
+          "durationFrames": 219,
+          "role": "reveal",
+          "narration": "Bone and scale erupt, and two new roaring heads grow back in place of the one. The hydra uses the da"
+        }
+      ]
+    },
+    {
+      "id": "seq-07",
+      "source": "engine",
+      "fromFrame": 6346,
+      "durationFrames": 1022,
+      "durationSeconds": 34.1,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 25,
+          "sceneId": "scene-25",
+          "fromFrame": 6346,
+          "durationFrames": 372,
+          "role": "setup",
+          "narration": "The damage is a transmission of information that the beast needs more strength. People build their e"
+        },
+        {
+          "index": 26,
+          "sceneId": "scene-26",
+          "fromFrame": 6718,
+          "durationFrames": 184,
+          "role": "question",
+          "narration": "They assume their supply chain is robust. But they are operating with, you know, hidden fragilities."
+        },
+        {
+          "index": 27,
+          "sceneId": "scene-27",
+          "fromFrame": 6902,
+          "durationFrames": 281,
+          "role": "complication",
+          "narration": "The triad maps the states, but it leaves a question about the math of the damage. We need to see how"
+        },
+        {
+          "index": 28,
+          "sceneId": "scene-28",
+          "fromFrame": 7183,
+          "durationFrames": 185,
+          "role": "reveal",
+          "narration": "The stone. A massive 10 kg rock is held suspended over a man's chest."
+        }
+      ]
+    },
+    {
+      "id": "seq-08",
+      "source": "engine",
+      "fromFrame": 7368,
+      "durationFrames": 1037,
+      "durationSeconds": 34.6,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 29,
+          "sceneId": "scene-29",
+          "fromFrame": 7368,
+          "durationFrames": 175,
+          "role": "setup",
+          "narration": "A king is forced by a terrible unbreakable vow to crush his own son with that stone."
+        },
+        {
+          "index": 30,
+          "sceneId": "scene-30",
+          "fromFrame": 7543,
+          "durationFrames": 214,
+          "role": "question",
+          "narration": "The son lies on the ground terrified. But the king finds a geometric solution. He takes a heavy ston"
+        },
+        {
+          "index": 31,
+          "sceneId": "scene-31",
+          "fromFrame": 7757,
+          "durationFrames": 281,
+          "role": "partial_answer",
+          "narration": "The mason uses hammers and chisels to break the 10 kg rock down into 1,000 tiny pebbles, each weighi"
+        },
+        {
+          "index": 32,
+          "sceneId": "scene-32",
+          "fromFrame": 8038,
+          "durationFrames": 172,
+          "role": "complication",
+          "narration": "The king returns to his son. He drops the first pebble. It bounces off the son's chest harmlessly."
+        },
+        {
+          "index": 33,
+          "sceneId": "scene-33",
+          "fromFrame": 8210,
+          "durationFrames": 195,
+          "role": "reveal",
+          "narration": "He drops the second. He drops the third. He drops all 1,000 pebbles one by one."
+        }
+      ]
+    },
+    {
+      "id": "seq-09",
+      "source": "engine",
+      "fromFrame": 8405,
+      "durationFrames": 1118,
+      "durationSeconds": 37.3,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 34,
+          "sceneId": "scene-34",
+          "fromFrame": 8405,
+          "durationFrames": 321,
+          "role": "setup",
+          "narration": "The sun survives without a single scratch. If harm were a straight line, dropping 1,000 tiny pebbles"
+        },
+        {
+          "index": 35,
+          "sceneId": "scene-35",
+          "fromFrame": 8726,
+          "durationFrames": 245,
+          "role": "question",
+          "narration": "But harm bends. Harm accelerates. You jump off a 1 ft wall 30 times, your knees absorb the impact pe"
+        },
+        {
+          "index": 36,
+          "sceneId": "scene-36",
+          "fromFrame": 8971,
+          "durationFrames": 211,
+          "role": "complication",
+          "narration": "You jump off a 30ft wall once, you shatter your legs and go to the hospital. The harm is nonlinear."
+        },
+        {
+          "index": 37,
+          "sceneId": "scene-37",
+          "fromFrame": 9182,
+          "durationFrames": 341,
+          "role": "reveal",
+          "narration": "Fragility is simply an accelerating sensitivity to a single concentrated shock. We see this shape in"
+        }
+      ]
+    },
+    {
+      "id": "seq-10",
+      "source": "engine",
+      "fromFrame": 9523,
+      "durationFrames": 1219,
+      "durationSeconds": 40.6,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 38,
+          "sceneId": "scene-38",
+          "fromFrame": 9523,
+          "durationFrames": 209,
+          "role": "setup",
+          "narration": "The traffic is moving smoothly. The central planners look at the road and celebrate their efficiency"
+        },
+        {
+          "index": 39,
+          "sceneId": "scene-39",
+          "fromFrame": 9732,
+          "durationFrames": 216,
+          "role": "question",
+          "narration": "more cars enter the highway from an on-ramp. The planners think a 5% increase in volume equals a 5% "
+        },
+        {
+          "index": 40,
+          "sceneId": "scene-40",
+          "fromFrame": 9948,
+          "durationFrames": 158,
+          "role": "complication",
+          "narration": "It doesn't. One driver taps his brakes. The car behind him breaks harder."
+        },
+        {
+          "index": 41,
+          "sceneId": "scene-41",
+          "fromFrame": 10106,
+          "durationFrames": 257,
+          "role": "complication",
+          "narration": "A shock wave travels backward through the densely packed vehicles. The highway comes to a complete g"
+        },
+        {
+          "index": 42,
+          "sceneId": "scene-42",
+          "fromFrame": 10363,
+          "durationFrames": 379,
+          "role": "reveal",
+          "narration": "They optimize systems for total efficiency, stripping out all redundancy. They pack the airport sche"
+        }
+      ]
+    },
+    {
+      "id": "seq-11",
+      "source": "engine",
+      "fromFrame": 10742,
+      "durationFrames": 1342,
+      "durationSeconds": 44.7,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 43,
+          "sceneId": "scene-43",
+          "fromFrame": 10742,
+          "durationFrames": 192,
+          "role": "setup",
+          "narration": "floors. They build the 10 kg stone out of pure efficiency, and they hang it over our heads."
+        },
+        {
+          "index": 44,
+          "sceneId": "scene-44",
+          "fromFrame": 10934,
+          "durationFrames": 384,
+          "role": "question",
+          "narration": "I wouldn't bet on that system to survive a stiff breeze. If fragility is a shape of accelerating har"
+        },
+        {
+          "index": 45,
+          "sceneId": "scene-45",
+          "fromFrame": 11318,
+          "durationFrames": 168,
+          "role": "partial_answer",
+          "narration": "A delicate porcelain coffee cup sits empty on a wooden saucer. The cup is dead matter."
+        },
+        {
+          "index": 46,
+          "sceneId": "scene-46",
+          "fromFrame": 11486,
+          "durationFrames": 183,
+          "role": "complication",
+          "narration": "It physically contains a dislike of volatility. It wants the table to remain perfectly still."
+        },
+        {
+          "index": 47,
+          "sceneId": "scene-47",
+          "fromFrame": 11669,
+          "durationFrames": 415,
+          "role": "reveal",
+          "narration": "If the table shakes, the cup falls and breaks. But look at the living cat sleeping next to the sauce"
+        }
+      ]
+    },
+    {
+      "id": "seq-12",
+      "source": "engine",
+      "fromFrame": 12084,
+      "durationFrames": 1106,
+      "durationSeconds": 36.9,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 48,
+          "sceneId": "scene-48",
+          "fromFrame": 12084,
+          "durationFrames": 154,
+          "role": "setup",
+          "narration": "If I take the cat and lock it in that same vault for 10 years, it dies."
+        },
+        {
+          "index": 49,
+          "sceneId": "scene-49",
+          "fromFrame": 12238,
+          "durationFrames": 196,
+          "role": "question",
+          "narration": "The cup is engineered. The cat is organic. The machine wears out with every single use."
+        },
+        {
+          "index": 50,
+          "sceneId": "scene-50",
+          "fromFrame": 12434,
+          "durationFrames": 192,
+          "role": "partial_answer",
+          "narration": "The biological organism demands variation, hunger, play, cold, and heat."
+        },
+        {
+          "index": 51,
+          "sceneId": "scene-51",
+          "fromFrame": 12626,
+          "durationFrames": 339,
+          "role": "complication",
+          "narration": "The cat actively consumes volatility to maintain its health. Remove all stress from the cat and you "
+        },
+        {
+          "index": 52,
+          "sceneId": "scene-52",
+          "fromFrame": 12965,
+          "durationFrames": 225,
+          "role": "reveal",
+          "narration": "A modern man decides to take a vacation. Instead of wandering a new city, facing the minor chaos of "
+        }
+      ]
+    },
+    {
+      "id": "seq-13",
+      "source": "engine",
+      "fromFrame": 13190,
+      "durationFrames": 987,
+      "durationSeconds": 32.9,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 53,
+          "sceneId": "scene-53",
+          "fromFrame": 13190,
+          "durationFrames": 368,
+          "role": "setup",
+          "narration": "he buys a heavily scripted package. Every hour is planned. He goes to the gym and sits on a mechanic"
+        },
+        {
+          "index": 54,
+          "sceneId": "scene-54",
+          "fromFrame": 13558,
+          "durationFrames": 144,
+          "role": "question",
+          "narration": "spends 30 days in a soft bed watching 86 continuous episodes of a television show."
+        },
+        {
+          "index": 55,
+          "sceneId": "scene-55",
+          "fromFrame": 13702,
+          "durationFrames": 163,
+          "role": "complication",
+          "narration": "His muscles waste away. His cardiovascular system weakens. His bones lose density."
+        },
+        {
+          "index": 56,
+          "sceneId": "scene-56",
+          "fromFrame": 13865,
+          "durationFrames": 312,
+          "role": "reveal",
+          "narration": "By removing the variation, he actively destroys the During the Lebanese civil war, the streets are a"
+        }
+      ]
+    },
+    {
+      "id": "seq-14",
+      "source": "engine",
+      "fromFrame": 14177,
+      "durationFrames": 969,
+      "durationSeconds": 32.3,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 57,
+          "sceneId": "scene-57",
+          "fromFrame": 14177,
+          "durationFrames": 321,
+          "role": "setup",
+          "narration": "A diminutive, physically frail grandmother dressed entirely in black, stands in her living room. The"
+        },
+        {
+          "index": 58,
+          "sceneId": "scene-58",
+          "fromFrame": 14498,
+          "durationFrames": 243,
+          "role": "question",
+          "narration": "holding automatic weapons are positioned in the street. The grandmother walks to the window and begi"
+        },
+        {
+          "index": 59,
+          "sceneId": "scene-59",
+          "fromFrame": 14741,
+          "durationFrames": 204,
+          "role": "complication",
+          "narration": "The militia men who could enter life with a single trigger pull shrink back. They are visibly terrif"
+        },
+        {
+          "index": 60,
+          "sceneId": "scene-60",
+          "fromFrame": 14945,
+          "durationFrames": 201,
+          "role": "reveal",
+          "narration": "She is physically fragile, yes, but her character, forged through decades of immense stressors, is e"
+        }
+      ]
+    },
+    {
+      "id": "seq-15",
+      "source": "engine",
+      "fromFrame": 15146,
+      "durationFrames": 1229,
+      "durationSeconds": 41,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 61,
+          "sceneId": "scene-61",
+          "fromFrame": 15146,
+          "durationFrames": 296,
+          "role": "setup",
+          "narration": "antifragile. We engineer our lives to be cups instead of cats. We build perfectly smooth roads, perf"
+        },
+        {
+          "index": 62,
+          "sceneId": "scene-62",
+          "fromFrame": 15442,
+          "durationFrames": 256,
+          "role": "question",
+          "narration": "We treat ourselves like washing machines that need to be preserved rather than biological systems th"
+        },
+        {
+          "index": 63,
+          "sceneId": "scene-63",
+          "fromFrame": 15698,
+          "durationFrames": 161,
+          "role": "partial_answer",
+          "narration": "and put them in a farm trying to protect them? Part four, the turkey."
+        },
+        {
+          "index": 64,
+          "sceneId": "scene-64",
+          "fromFrame": 15859,
+          "durationFrames": 183,
+          "role": "complication",
+          "narration": "A large, well-fed turkey eats grain directly out of a farmer's open hand. The turkey is a statistici"
+        },
+        {
+          "index": 65,
+          "sceneId": "scene-65",
+          "fromFrame": 16042,
+          "durationFrames": 333,
+          "role": "reveal",
+          "narration": "It observes the world. On day one, the butcher approaches and the turkey fears for its life. But the"
+        }
+      ]
+    },
+    {
+      "id": "seq-16",
+      "source": "engine",
+      "fromFrame": 16375,
+      "durationFrames": 1210,
+      "durationSeconds": 40.3,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 66,
+          "sceneId": "scene-66",
+          "fromFrame": 16375,
+          "durationFrames": 173,
+          "role": "setup",
+          "narration": "Day two, the butcher returns with more feed. Day 50. Day 500."
+        },
+        {
+          "index": 67,
+          "sceneId": "scene-67",
+          "fromFrame": 16548,
+          "durationFrames": 259,
+          "role": "question",
+          "narration": "The turkey builds a massive, highly robust statistical model, charting its relationship with the but"
+        },
+        {
+          "index": 68,
+          "sceneId": "scene-68",
+          "fromFrame": 16807,
+          "durationFrames": 209,
+          "role": "partial_answer",
+          "narration": "The volatility of the turkeyy's life is practically zero. The risk seems non-existent. The turkey be"
+        },
+        {
+          "index": 69,
+          "sceneId": "scene-69",
+          "fromFrame": 17016,
+          "durationFrames": 269,
+          "role": "complication",
+          "narration": "The confidence peaks on day 1000. Then comes the Wednesday before Thanksgiving. The butcher walks ou"
+        },
+        {
+          "index": 70,
+          "sceneId": "scene-70",
+          "fromFrame": 17285,
+          "durationFrames": 300,
+          "role": "reveal",
+          "narration": "The turkeyy's entire model of reality was a concave shape. A thousand days of small, steady gains, c"
+        }
+      ]
+    },
+    {
+      "id": "seq-17",
+      "source": "engine",
+      "fromFrame": 17585,
+      "durationFrames": 962,
+      "durationSeconds": 32.1,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 71,
+          "sceneId": "scene-71",
+          "fromFrame": 17585,
+          "durationFrames": 199,
+          "role": "setup",
+          "narration": "The turkey mistook the artificial absence of volatility for genuine I bet against the turkey every t"
+        },
+        {
+          "index": 72,
+          "sceneId": "scene-72",
+          "fromFrame": 17784,
+          "durationFrames": 319,
+          "role": "question",
+          "narration": "The butcher is the one holding the hidden option. The turkey was artificially protected from the min"
+        },
+        {
+          "index": 73,
+          "sceneId": "scene-73",
+          "fromFrame": 18103,
+          "durationFrames": 231,
+          "role": "complication",
+          "narration": "A chef borrows money, signs a lease, and opens a new bistro. He works 90 hours a week. He perfects h"
+        },
+        {
+          "index": 74,
+          "sceneId": "scene-74",
+          "fromFrame": 18334,
+          "durationFrames": 213,
+          "role": "reveal",
+          "narration": "That the location is slightly off. The margins are too thin, and the restaurant goes bankrupt. The c"
+        }
+      ]
+    },
+    {
+      "id": "seq-18",
+      "source": "engine",
+      "fromFrame": 18547,
+      "durationFrames": 1186,
+      "durationSeconds": 39.5,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 75,
+          "sceneId": "scene-75",
+          "fromFrame": 18547,
+          "durationFrames": 156,
+          "role": "setup",
+          "narration": "The restaurant dies. But a month later, the restaurant next door expands."
+        },
+        {
+          "index": 76,
+          "sceneId": "scene-76",
+          "fromFrame": 18703,
+          "durationFrames": 161,
+          "role": "question",
+          "narration": "It buys the bankrupt chef's ovens at a heavy discount. It hires his best sous chef."
+        },
+        {
+          "index": 77,
+          "sceneId": "scene-77",
+          "fromFrame": 18864,
+          "durationFrames": 336,
+          "role": "partial_answer",
+          "narration": "The local system learns from the failure. The death of the individual unit feeds the strength of the"
+        },
+        {
+          "index": 78,
+          "sceneId": "scene-78",
+          "fromFrame": 19200,
+          "durationFrames": 199,
+          "role": "complication",
+          "narration": "went bankrupt. The food across the entire city would become terrible. The system would stagnate."
+        },
+        {
+          "index": 79,
+          "sceneId": "scene-79",
+          "fromFrame": 19399,
+          "durationFrames": 334,
+          "role": "reveal",
+          "narration": "The parts must be fragile for the whole to be antifragile. Economic managers refuse to accept this. "
+        }
+      ]
+    },
+    {
+      "id": "seq-19",
+      "source": "engine",
+      "fromFrame": 19733,
+      "durationFrames": 1039,
+      "durationSeconds": 34.6,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 80,
+          "sceneId": "scene-80",
+          "fromFrame": 19733,
+          "durationFrames": 338,
+          "role": "setup",
+          "narration": "They act as the butcher, artificially suppressing the small recessions. They extinguish every small "
+        },
+        {
+          "index": 81,
+          "sceneId": "scene-81",
+          "fromFrame": 20071,
+          "durationFrames": 149,
+          "role": "partial_answer",
+          "narration": "They allow massive amounts of highly flammable dead wood to accumulate on the forest floor."
+        },
+        {
+          "index": 82,
+          "sceneId": "scene-82",
+          "fromFrame": 20220,
+          "durationFrames": 240,
+          "role": "partial_answer",
+          "narration": "The risk is hidden just like the turkeys risk. And when the fire finally sparks, it burns so hot it "
+        },
+        {
+          "index": 83,
+          "sceneId": "scene-83",
+          "fromFrame": 20460,
+          "durationFrames": 146,
+          "role": "question",
+          "narration": "If you want to survive the forest fire, how do you build yourself up to handle the heat?"
+        },
+        {
+          "index": 84,
+          "sceneId": "scene-84",
+          "fromFrame": 20606,
+          "durationFrames": 166,
+          "role": "reveal",
+          "narration": "Part five, the barbell. A heavy steel bar loaded with 330"
+        }
+      ]
+    },
+    {
+      "id": "seq-20",
+      "source": "engine",
+      "fromFrame": 20772,
+      "durationFrames": 1126,
+      "durationSeconds": 37.5,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 85,
+          "sceneId": "scene-85",
+          "fromFrame": 20772,
+          "durationFrames": 228,
+          "role": "setup",
+          "narration": "lb of cast iron plates rests on a rubber floor. A man steps up to the bar. He grips the knurled stee"
+        },
+        {
+          "index": 86,
+          "sceneId": "scene-86",
+          "fromFrame": 21000,
+          "durationFrames": 257,
+          "role": "question",
+          "narration": "He braces his core, drives his heels into the floor, and pulls. The sheer mechanical force tears the"
+        },
+        {
+          "index": 87,
+          "sceneId": "scene-87",
+          "fromFrame": 21257,
+          "durationFrames": 213,
+          "role": "complication",
+          "narration": "He drops the heavy weight. He has literally harmed his own body. But the damage is a biological tele"
+        },
+        {
+          "index": 88,
+          "sceneId": "scene-88",
+          "fromFrame": 21470,
+          "durationFrames": 159,
+          "role": "complication",
+          "narration": "It sends a message to the system. You need to be able to handle 330 lb."
+        },
+        {
+          "index": 89,
+          "sceneId": "scene-89",
+          "fromFrame": 21629,
+          "durationFrames": 269,
+          "role": "reveal",
+          "narration": "The body rests. It eats. It recovers. But it doesn't just build the muscle back to a capacity of 330"
+        }
+      ]
+    },
+    {
+      "id": "seq-21",
+      "source": "engine",
+      "fromFrame": 21898,
+      "durationFrames": 1120,
+      "durationSeconds": 37.3,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 90,
+          "sceneId": "scene-90",
+          "fromFrame": 21898,
+          "durationFrames": 252,
+          "role": "setup",
+          "narration": "It overcompensates. It builds the muscle to handle 335 lbs. That overshoot is the exact mechanism of"
+        },
+        {
+          "index": 91,
+          "sceneId": "scene-91",
+          "fromFrame": 22150,
+          "durationFrames": 261,
+          "role": "question",
+          "narration": "The system uses the acute damage to prepare for a worse future shock. But if the man walks up to a b"
+        },
+        {
+          "index": 92,
+          "sceneId": "scene-92",
+          "fromFrame": 22411,
+          "durationFrames": 180,
+          "role": "partial_answer",
+          "narration": "his spine snaps. The stress must be acute and it must be recoverable. It cannot be ruined."
+        },
+        {
+          "index": 93,
+          "sceneId": "scene-93",
+          "fromFrame": 22591,
+          "durationFrames": 199,
+          "role": "complication",
+          "narration": "In the souks of Syria, the local traders operate in a chaotic environment. Every transaction is a ne"
+        },
+        {
+          "index": 94,
+          "sceneId": "scene-94",
+          "fromFrame": 22790,
+          "durationFrames": 228,
+          "role": "reveal",
+          "narration": "that prices fluctuate wildly. The traders experience acute daily stressors. They yell, they argue, t"
+        }
+      ]
+    },
+    {
+      "id": "seq-22",
+      "source": "engine",
+      "fromFrame": 23018,
+      "durationFrames": 1162,
+      "durationSeconds": 38.7,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 95,
+          "sceneId": "scene-95",
+          "fromFrame": 23018,
+          "durationFrames": 291,
+          "role": "setup",
+          "narration": "But at night, they go home, eat a large meal, and sleep deeply. They recover. Contrast this with a m"
+        },
+        {
+          "index": 96,
+          "sceneId": "scene-96",
+          "fromFrame": 23309,
+          "durationFrames": 187,
+          "role": "question",
+          "narration": "The employee has a steady paycheck, zero daily volatility, and an artificial sense of security."
+        },
+        {
+          "index": 97,
+          "sceneId": "scene-97",
+          "fromFrame": 23496,
+          "durationFrames": 151,
+          "role": "complication",
+          "narration": "But a low-grade chronic fear of downsizing hums in the background for 20 years."
+        },
+        {
+          "index": 98,
+          "sceneId": "scene-98",
+          "fromFrame": 23647,
+          "durationFrames": 298,
+          "role": "complication",
+          "narration": "At age 50, the random shock arrives. He's fired. The chronic stress culminates in a massive heart at"
+        },
+        {
+          "index": 99,
+          "sceneId": "scene-99",
+          "fromFrame": 23945,
+          "durationFrames": 235,
+          "role": "reveal",
+          "narration": "Ask a man to lift a one- lb pink dumbbell 330 times. He expends the exact same amount of total energ"
+        }
+      ]
+    },
+    {
+      "id": "seq-23",
+      "source": "engine",
+      "fromFrame": 24180,
+      "durationFrames": 1186,
+      "durationSeconds": 39.5,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 100,
+          "sceneId": "scene-100",
+          "fromFrame": 24180,
+          "durationFrames": 372,
+          "role": "setup",
+          "narration": "But his body does not change. Zero muscle is built. The biological system ignores low-level chronic "
+        },
+        {
+          "index": 101,
+          "sceneId": "scene-101",
+          "fromFrame": 24552,
+          "durationFrames": 204,
+          "role": "question",
+          "narration": "naturally, what happens when someone else tries to fix us? Part The healer's hand."
+        },
+        {
+          "index": 102,
+          "sceneId": "scene-102",
+          "fromFrame": 24756,
+          "durationFrames": 343,
+          "role": "complication",
+          "narration": "A child sits nervously in a doctor's leather examination chair, opening their mouth wide under a bri"
+        },
+        {
+          "index": 103,
+          "sceneId": "scene-103",
+          "fromFrame": 25099,
+          "durationFrames": 267,
+          "role": "reveal",
+          "narration": "children. A group of doctors examines the kids. The doctors recommended that 174 of those children n"
+        }
+      ]
+    },
+    {
+      "id": "seq-24",
+      "source": "engine",
+      "fromFrame": 25366,
+      "durationFrames": 1029,
+      "durationSeconds": 34.3,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 104,
+          "sceneId": "scene-104",
+          "fromFrame": 25366,
+          "durationFrames": 348,
+          "role": "setup",
+          "narration": "The parents of the remaining 215 children take them to a second entirely different group of doctors."
+        },
+        {
+          "index": 105,
+          "sceneId": "scene-105",
+          "fromFrame": 25714,
+          "durationFrames": 204,
+          "role": "question",
+          "narration": "removed. The remaining 116 children are then taken to a third group of doctors. Wait, I have an obje"
+        },
+        {
+          "index": 106,
+          "sceneId": "scene-106",
+          "fromFrame": 25918,
+          "durationFrames": 240,
+          "role": "complication",
+          "narration": "This entire framework rests heavily on these chosen stories. Anecdote stands in for proof continuous"
+        },
+        {
+          "index": 107,
+          "sceneId": "scene-107",
+          "fromFrame": 26158,
+          "durationFrames": 237,
+          "role": "reveal",
+          "narration": "A single medical study from the 1930s about tonsils is a great story, but it does not prove a univer"
+        }
+      ]
+    },
+    {
+      "id": "seq-25",
+      "source": "engine",
+      "fromFrame": 26395,
+      "durationFrames": 1042,
+      "durationSeconds": 34.7,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 108,
+          "sceneId": "scene-108",
+          "fromFrame": 26395,
+          "durationFrames": 329,
+          "role": "setup",
+          "narration": "It's a handpicked case. The anecdote highlights a mechanism that exists beyond the 1930s. The third "
+        },
+        {
+          "index": 109,
+          "sceneId": "scene-109",
+          "fromFrame": 26724,
+          "durationFrames": 218,
+          "role": "question",
+          "narration": "of them need the surgery. The underlying mechanism is iatrogenics, harm done by the healer."
+        },
+        {
+          "index": 110,
+          "sceneId": "scene-110",
+          "fromFrame": 26942,
+          "durationFrames": 216,
+          "role": "complication",
+          "narration": "The doctor is incentivized to intervene. If a patient comes in and the doctor does absolutely nothin"
+        },
+        {
+          "index": 111,
+          "sceneId": "scene-111",
+          "fromFrame": 27158,
+          "durationFrames": 279,
+          "role": "reveal",
+          "narration": "He looks useless. So, he finds a reason to cut. He introduces a massive hidden downside into a compl"
+        }
+      ]
+    },
+    {
+      "id": "seq-26",
+      "source": "engine",
+      "fromFrame": 27437,
+      "durationFrames": 1068,
+      "durationSeconds": 35.6,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 112,
+          "sceneId": "scene-112",
+          "fromFrame": 27437,
+          "durationFrames": 233,
+          "role": "setup",
+          "narration": "naturally occurring variation. A wealthy pop star hires a personal doctor to live in his home. The s"
+        },
+        {
+          "index": 113,
+          "sceneId": "scene-113",
+          "fromFrame": 27670,
+          "durationFrames": 220,
+          "role": "question",
+          "narration": "The personal doctor, desperate to prove his worth and keep his exorbitant salary, does not recommend"
+        },
+        {
+          "index": 114,
+          "sceneId": "scene-114",
+          "fromFrame": 27890,
+          "durationFrames": 387,
+          "role": "complication",
+          "narration": "He administers heavy surgical grade anesthetics every single night. The intervention solves the mino"
+        },
+        {
+          "index": 115,
+          "sceneId": "scene-115",
+          "fromFrame": 28277,
+          "durationFrames": 228,
+          "role": "reveal",
+          "narration": "when the downside is hidden and massive. The healer's hand carries a scalpel and the healer needs to"
+        }
+      ]
+    },
+    {
+      "id": "seq-27",
+      "source": "engine",
+      "fromFrame": 28505,
+      "durationFrames": 1075,
+      "durationSeconds": 35.8,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 116,
+          "sceneId": "scene-116",
+          "fromFrame": 28505,
+          "durationFrames": 189,
+          "role": "setup",
+          "narration": "If experts are dangerous, how do we make decisions in a complex world? We look at who makes the bets"
+        },
+        {
+          "index": 117,
+          "sceneId": "scene-117",
+          "fromFrame": 28694,
+          "durationFrames": 339,
+          "role": "question",
+          "narration": "Part seven. Fat Tony's Bet. A newspaper headline from January 1991 announces the start of the Gulf W"
+        },
+        {
+          "index": 118,
+          "sceneId": "scene-118",
+          "fromFrame": 29033,
+          "durationFrames": 230,
+          "role": "complication",
+          "narration": "The war kicks off in the Middle East. Global oil prices are swinging wildly, completely untethered f"
+        },
+        {
+          "index": 119,
+          "sceneId": "scene-119",
+          "fromFrame": 29263,
+          "durationFrames": 317,
+          "role": "reveal",
+          "narration": "Academics at Harvard and analysts on Wall Street are running massive complex econometric models tryi"
+        }
+      ]
+    },
+    {
+      "id": "seq-28",
+      "source": "engine",
+      "fromFrame": 29580,
+      "durationFrames": 1198,
+      "durationSeconds": 39.9,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 120,
+          "sceneId": "scene-120",
+          "fromFrame": 29580,
+          "durationFrames": 190,
+          "role": "setup",
+          "narration": "geopolitical models. He does not know the names of the foreign ministers. Fat Tony has $300,000."
+        },
+        {
+          "index": 121,
+          "sceneId": "scene-121",
+          "fromFrame": 29770,
+          "durationFrames": 309,
+          "role": "question",
+          "narration": "He looks at the market and buys deep out of the money options on the oil. He creates a pure His maxi"
+        },
+        {
+          "index": 122,
+          "sceneId": "scene-122",
+          "fromFrame": 30079,
+          "durationFrames": 173,
+          "role": "complication",
+          "narration": "But if the market swings wildly in either direction, his upside is theoretically uncapped."
+        },
+        {
+          "index": 123,
+          "sceneId": "scene-123",
+          "fromFrame": 30252,
+          "durationFrames": 194,
+          "role": "complication",
+          "narration": "The war escalates, the price explodes, and Fat Tony turns $300,000 into $18"
+        },
+        {
+          "index": 124,
+          "sceneId": "scene-124",
+          "fromFrame": 30446,
+          "durationFrames": 332,
+          "role": "reveal",
+          "narration": "million. I didn't need to know geopolitics. I just needed the right shape. I capped my downside and "
+        }
+      ]
+    },
+    {
+      "id": "seq-29",
+      "source": "engine",
+      "fromFrame": 30778,
+      "durationFrames": 1142,
+      "durationSeconds": 38.1,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 125,
+          "sceneId": "scene-125",
+          "fromFrame": 30778,
+          "durationFrames": 199,
+          "role": "setup",
+          "narration": "I'll take the check. A trader in the financial pits makes an absolute fortune trading green lumber c"
+        },
+        {
+          "index": 126,
+          "sceneId": "scene-126",
+          "fromFrame": 30977,
+          "durationFrames": 221,
+          "role": "question",
+          "narration": "He is revered as a master of the commodity. Another trader finally corners him and asks for his insi"
+        },
+        {
+          "index": 127,
+          "sceneId": "scene-127",
+          "fromFrame": 31198,
+          "durationFrames": 328,
+          "role": "complication",
+          "narration": "The master trader looks confused. He thought green lumber was literally wood that had been painted g"
+        },
+        {
+          "index": 128,
+          "sceneId": "scene-128",
+          "fromFrame": 31526,
+          "durationFrames": 394,
+          "role": "reveal",
+          "narration": "If the trader tried to learn the narrative, if he sat down to study the biology of trees and the dry"
+        }
+      ]
+    },
+    {
+      "id": "seq-30",
+      "source": "engine",
+      "fromFrame": 31920,
+      "durationFrames": 967,
+      "durationSeconds": 32.2,
+      "sceneCount": 3,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer"
+      ],
+      "beats": [
+        {
+          "index": 129,
+          "sceneId": "scene-129",
+          "fromFrame": 31920,
+          "durationFrames": 338,
+          "role": "setup",
+          "narration": "way of the practical mechanism. The Soviet Harvard illusion is the belief that lecturing birds on th"
+        },
+        {
+          "index": 130,
+          "sceneId": "scene-130",
+          "fromFrame": 32258,
+          "durationFrames": 401,
+          "role": "question",
+          "narration": "theory creates practical results when in reality the tinkerer finds the result and the academic writ"
+        },
+        {
+          "index": 131,
+          "sceneId": "scene-131",
+          "fromFrame": 32659,
+          "durationFrames": 228,
+          "role": "reveal",
+          "narration": "eight. The olive presses. A heavy wooden olive press sits idle in a dusty courtyard under the winter"
+        }
+      ]
+    },
+    {
+      "id": "seq-31",
+      "source": "engine",
+      "fromFrame": 32887,
+      "durationFrames": 1092,
+      "durationSeconds": 36.4,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 132,
+          "sceneId": "scene-132",
+          "fromFrame": 32887,
+          "durationFrames": 209,
+          "role": "setup",
+          "narration": "Thales of Miletus is a philosopher. The local merchants mock him. They ask him if he is so incredibl"
+        },
+        {
+          "index": 133,
+          "sceneId": "scene-133",
+          "fromFrame": 33096,
+          "durationFrames": 365,
+          "role": "question",
+          "narration": "why is he so poor? These looks at the upcoming olive harvest. It is winter. Absolutely no one knows "
+        },
+        {
+          "index": 134,
+          "sceneId": "scene-134",
+          "fromFrame": 33461,
+          "durationFrames": 288,
+          "role": "complication",
+          "narration": "owners of the local olive presses. He offers them a tiny sum of money, a minor deposit. in exchange "
+        },
+        {
+          "index": 135,
+          "sceneId": "scene-135",
+          "fromFrame": 33749,
+          "durationFrames": 230,
+          "role": "reveal",
+          "narration": "The owners take the easy cash, assuming the presses will be idle anyway. Summer arrives. The olive h"
+        }
+      ]
+    },
+    {
+      "id": "seq-32",
+      "source": "engine",
+      "fromFrame": 33979,
+      "durationFrames": 1320,
+      "durationSeconds": 44,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 136,
+          "sceneId": "scene-136",
+          "fromFrame": 33979,
+          "durationFrames": 216,
+          "role": "setup",
+          "narration": "It is massive. Every farmer is desperate to press their olives before they rot. Demand for the press"
+        },
+        {
+          "index": 137,
+          "sceneId": "scene-137",
+          "fromFrame": 34195,
+          "durationFrames": 185,
+          "role": "question",
+          "narration": "Thales holds the contracts. He rents the presses out at a colossal premium and makes a fortune."
+        },
+        {
+          "index": 138,
+          "sceneId": "scene-138",
+          "fromFrame": 34380,
+          "durationFrames": 218,
+          "role": "complication",
+          "narration": "He bought an option, the right, but not the obligation. If the harvest was bad, he lost his tiny dep"
+        },
+        {
+          "index": 139,
+          "sceneId": "scene-139",
+          "fromFrame": 34598,
+          "durationFrames": 317,
+          "role": "complication",
+          "narration": "But the upside was enormous. He didn't predict the weather. He just positioned himself to benefit if"
+        },
+        {
+          "index": 140,
+          "sceneId": "scene-140",
+          "fromFrame": 34915,
+          "durationFrames": 384,
+          "role": "reveal",
+          "narration": "using highly advanced mathematics and massive government funding. Yet, for decades after the moon la"
+        }
+      ]
+    },
+    {
+      "id": "seq-33",
+      "source": "engine",
+      "fromFrame": 35299,
+      "durationFrames": 1183,
+      "durationSeconds": 39.4,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 141,
+          "sceneId": "scene-141",
+          "fromFrame": 35299,
+          "durationFrames": 175,
+          "role": "setup",
+          "narration": "You cannot put a committee of theoretical physicists in a room and ask them to theorize luggage."
+        },
+        {
+          "index": 142,
+          "sceneId": "scene-142",
+          "fromFrame": 35474,
+          "durationFrames": 238,
+          "role": "question",
+          "narration": "The solution required tinkering. It required a man attaching two tiny casters to the bottom of a bag"
+        },
+        {
+          "index": 143,
+          "sceneId": "scene-143",
+          "fromFrame": 35712,
+          "durationFrames": 154,
+          "role": "complication",
+          "narration": "We try to design the future top down instead of aggressive tinkering and keeping the option open."
+        },
+        {
+          "index": 144,
+          "sceneId": "scene-144",
+          "fromFrame": 35866,
+          "durationFrames": 249,
+          "role": "complication",
+          "narration": "That showed us how to secure the upside. But how do you structure your whole life this way? Part nin"
+        },
+        {
+          "index": 145,
+          "sceneId": "scene-145",
+          "fromFrame": 36115,
+          "durationFrames": 367,
+          "role": "reveal",
+          "narration": "A physical steel bar is loaded with immense weight on the far left side and immense weight on the fa"
+        }
+      ]
+    },
+    {
+      "id": "seq-34",
+      "source": "engine",
+      "fromFrame": 36482,
+      "durationFrames": 1188,
+      "durationSeconds": 39.6,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 146,
+          "sceneId": "scene-146",
+          "fromFrame": 36482,
+          "durationFrames": 180,
+          "role": "setup",
+          "narration": "Empire. Seneca possesses vast wealth, massive estates, and high political influence."
+        },
+        {
+          "index": 147,
+          "sceneId": "scene-147",
+          "fromFrame": 36662,
+          "durationFrames": 185,
+          "role": "question",
+          "narration": "But every single day he mentally practices poverty. He visualizes losing everything he owns."
+        },
+        {
+          "index": 148,
+          "sceneId": "scene-148",
+          "fromFrame": 36847,
+          "durationFrames": 231,
+          "role": "partial_answer",
+          "narration": "He sleeps on the floor. He eats stale bread. He writes off the downside emotionally. He prepares his"
+        },
+        {
+          "index": 149,
+          "sceneId": "scene-149",
+          "fromFrame": 37078,
+          "durationFrames": 225,
+          "role": "complication",
+          "narration": "He pairs the extreme safety of mental fortitude with the extreme risk and reward of imperial politic"
+        },
+        {
+          "index": 150,
+          "sceneId": "scene-150",
+          "fromFrame": 37303,
+          "durationFrames": 367,
+          "role": "reveal",
+          "narration": "The middle is where the suckers live. You think a medium risk mutual fund is safe until the market d"
+        }
+      ]
+    },
+    {
+      "id": "seq-35",
+      "source": "engine",
+      "fromFrame": 37670,
+      "durationFrames": 1188,
+      "durationSeconds": 39.6,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 151,
+          "sceneId": "scene-151",
+          "fromFrame": 37670,
+          "durationFrames": 370,
+          "role": "setup",
+          "narration": "Absolute safety. Total robust protection against ruin. I take the remaining 10% and put it in wild s"
+        },
+        {
+          "index": 152,
+          "sceneId": "scene-152",
+          "fromFrame": 38040,
+          "durationFrames": 240,
+          "role": "question",
+          "narration": "10%. My upside is the A writer works at a massive publishing house as a mid-level editor. She takes "
+        },
+        {
+          "index": 153,
+          "sceneId": "scene-153",
+          "fromFrame": 38280,
+          "durationFrames": 235,
+          "role": "complication",
+          "narration": "The job is supposedly safe, but a corporate merger happens overnight. She is laid off, and she posse"
+        },
+        {
+          "index": 154,
+          "sceneId": "scene-154",
+          "fromFrame": 38515,
+          "durationFrames": 343,
+          "role": "reveal",
+          "narration": "She is wiped out. The barbell path is different. You become an accountant from 9:00 to 5:00. The job"
+        }
+      ]
+    },
+    {
+      "id": "seq-36",
+      "source": "engine",
+      "fromFrame": 38858,
+      "durationFrames": 1148,
+      "durationSeconds": 38.3,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 155,
+          "sceneId": "scene-155",
+          "fromFrame": 38858,
+          "durationFrames": 339,
+          "role": "setup",
+          "narration": "Then from 8 at night until midnight, you write avantguard novels. You have wild massive upside if th"
+        },
+        {
+          "index": 156,
+          "sceneId": "scene-156",
+          "fromFrame": 39197,
+          "durationFrames": 233,
+          "role": "complication",
+          "narration": "pays the bills. We seek moderation in risk. We assume the middle is safe. But moderation is highly s"
+        },
+        {
+          "index": 157,
+          "sceneId": "scene-157",
+          "fromFrame": 39430,
+          "durationFrames": 254,
+          "role": "question",
+          "narration": "The moderate path hides catastrophic risk. If you set up your barbell, how do you know which ideas o"
+        },
+        {
+          "index": 158,
+          "sceneId": "scene-158",
+          "fromFrame": 39684,
+          "durationFrames": 322,
+          "role": "reveal",
+          "narration": "Part 10. The old book. A dusty leatherbound volume from the 19th century sits on a wooden desk next "
+        }
+      ]
+    },
+    {
+      "id": "seq-37",
+      "source": "engine",
+      "fromFrame": 40006,
+      "durationFrames": 988,
+      "durationSeconds": 32.9,
+      "sceneCount": 3,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer"
+      ],
+      "beats": [
+        {
+          "index": 159,
+          "sceneId": "scene-159",
+          "fromFrame": 40006,
+          "durationFrames": 343,
+          "role": "setup",
+          "narration": "It has been in continuous print for over a hundred years. The e-reader was manufactured in a factory"
+        },
+        {
+          "index": 160,
+          "sceneId": "scene-160",
+          "fromFrame": 40349,
+          "durationFrames": 276,
+          "role": "question",
+          "narration": "item survives, the longer its remaining life expectancy. The physical book has survived a century of"
+        },
+        {
+          "index": 161,
+          "sceneId": "scene-161",
+          "fromFrame": 40625,
+          "durationFrames": 369,
+          "role": "reveal",
+          "narration": "It is statistically expected to survive another century. The e-reader will have a dead battery, an o"
+        }
+      ]
+    },
+    {
+      "id": "seq-38",
+      "source": "engine",
+      "fromFrame": 40994,
+      "durationFrames": 1049,
+      "durationSeconds": 35,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 162,
+          "sceneId": "scene-162",
+          "fromFrame": 40994,
+          "durationFrames": 264,
+          "role": "setup",
+          "narration": "People suffer from neomania, an obsession with the new. We assume the future will be a sterile lands"
+        },
+        {
+          "index": 163,
+          "sceneId": "scene-163",
+          "fromFrame": 41258,
+          "durationFrames": 250,
+          "role": "question",
+          "narration": "It won't. The future will look exactly like a Greek taverna. You walk into a local taverna on a warm"
+        },
+        {
+          "index": 164,
+          "sceneId": "scene-164",
+          "fromFrame": 41508,
+          "durationFrames": 156,
+          "role": "complication",
+          "narration": "Wood as furniture has survived for millennia. You eat lamb and drink wine."
+        },
+        {
+          "index": 165,
+          "sceneId": "scene-165",
+          "fromFrame": 41664,
+          "durationFrames": 379,
+          "role": "reveal",
+          "narration": "Wine production is a 6,000-y old technology. You eat with silverware, a tool derived from ancient Me"
+        }
+      ]
+    },
+    {
+      "id": "seq-39",
+      "source": "engine",
+      "fromFrame": 42043,
+      "durationFrames": 1015,
+      "durationSeconds": 33.8,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 166,
+          "sceneId": "scene-166",
+          "fromFrame": 42043,
+          "durationFrames": 264,
+          "role": "setup",
+          "narration": "frozen in the Alps 5,300 years ago. The modern, highly engineered things perish quickly. The mundane"
+        },
+        {
+          "index": 167,
+          "sceneId": "scene-167",
+          "fromFrame": 42307,
+          "durationFrames": 195,
+          "role": "question",
+          "narration": "Try to live your life only using items invented in the last 10 years. You eat highly processed synth"
+        },
+        {
+          "index": 168,
+          "sceneId": "scene-168",
+          "fromFrame": 42502,
+          "durationFrames": 182,
+          "role": "partial_answer",
+          "narration": "You rely on untested pharmaceutical interventions. And you communicate only through experimental app"
+        },
+        {
+          "index": 169,
+          "sceneId": "scene-169",
+          "fromFrame": 42684,
+          "durationFrames": 156,
+          "role": "complication",
+          "narration": "You become violently ill. Your technology fails constantly and your diet destroys your"
+        },
+        {
+          "index": 170,
+          "sceneId": "scene-170",
+          "fromFrame": 42840,
+          "durationFrames": 218,
+          "role": "reveal",
+          "narration": "We believe the new is always better. We fail to use via negativa, the act of"
+        }
+      ]
+    },
+    {
+      "id": "seq-40",
+      "source": "engine",
+      "fromFrame": 43058,
+      "durationFrames": 1222,
+      "durationSeconds": 40.7,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 171,
+          "sceneId": "scene-171",
+          "fromFrame": 43058,
+          "durationFrames": 209,
+          "role": "setup",
+          "narration": "True health is not found in adding a newly patented vitamin pill to a terrible diet. It is found in "
+        },
+        {
+          "index": 172,
+          "sceneId": "scene-172",
+          "fromFrame": 43267,
+          "durationFrames": 228,
+          "role": "question",
+          "narration": "It is found in removing chronic stress. The old way survived because the people who built them suffe"
+        },
+        {
+          "index": 173,
+          "sceneId": "scene-173",
+          "fromFrame": 43495,
+          "durationFrames": 235,
+          "role": "partial_answer",
+          "narration": "Part 11. The builder's son. A large stone house shutters, cracks, and collapses into a cloud of heav"
+        },
+        {
+          "index": 174,
+          "sceneId": "scene-174",
+          "fromFrame": 43730,
+          "durationFrames": 216,
+          "role": "complication",
+          "narration": "In ancient Babylon, 3,700 years ago, Hammurabi carves his code into a massive stain steelely."
+        },
+        {
+          "index": 175,
+          "sceneId": "scene-175",
+          "fromFrame": 43946,
+          "durationFrames": 334,
+          "role": "reveal",
+          "narration": "Rule 229 addresses the A builder constructs a stone house for a wealthy merchant. He wants to save m"
+        }
+      ]
+    },
+    {
+      "id": "seq-41",
+      "source": "engine",
+      "fromFrame": 44280,
+      "durationFrames": 1159,
+      "durationSeconds": 38.6,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 176,
+          "sceneId": "scene-176",
+          "fromFrame": 44280,
+          "durationFrames": 199,
+          "role": "setup",
+          "narration": "and the merchant is crushed to death inside. The builder does not pay a fine. The builder is not sue"
+        },
+        {
+          "index": 177,
+          "sceneId": "scene-177",
+          "fromFrame": 44479,
+          "durationFrames": 370,
+          "role": "question",
+          "narration": "Under Hammurabi's code, the builder is put to death. It is the ultimate perfect alignment of risk. T"
+        },
+        {
+          "index": 178,
+          "sceneId": "scene-178",
+          "fromFrame": 44849,
+          "durationFrames": 173,
+          "role": "partial_answer",
+          "narration": "foundation. He builds a system that can withstand an earthquake simply because his own life depends "
+        },
+        {
+          "index": 179,
+          "sceneId": "scene-179",
+          "fromFrame": 45022,
+          "durationFrames": 172,
+          "role": "complication",
+          "narration": "This is skin in the game. You don't have to check the builder's math. His life is the guarantee."
+        },
+        {
+          "index": 180,
+          "sceneId": "scene-180",
+          "fromFrame": 45194,
+          "durationFrames": 245,
+          "role": "reveal",
+          "narration": "Contrast that with modern banking executives. An executive at a major bank takes massive, highly com"
+        }
+      ]
+    },
+    {
+      "id": "seq-42",
+      "source": "engine",
+      "fromFrame": 45439,
+      "durationFrames": 1006,
+      "durationSeconds": 33.5,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 181,
+          "sceneId": "scene-181",
+          "fromFrame": 45439,
+          "durationFrames": 264,
+          "role": "setup",
+          "narration": "He makes The market shifts. The bank completely blows up. The entire global economy shutters."
+        },
+        {
+          "index": 182,
+          "sceneId": "scene-182",
+          "fromFrame": 45703,
+          "durationFrames": 156,
+          "role": "question",
+          "narration": "The taxpayers are forced to bail the bank out. The executive keeps his $120 million."
+        },
+        {
+          "index": 183,
+          "sceneId": "scene-183",
+          "fromFrame": 45859,
+          "durationFrames": 250,
+          "role": "partial_answer",
+          "narration": "He faces no criminal charges. He has all the upside and zero The Davos elite operate on this exact p"
+        },
+        {
+          "index": 184,
+          "sceneId": "scene-184",
+          "fromFrame": 46109,
+          "durationFrames": 156,
+          "role": "complication",
+          "narration": "Bureaucrats and highly insulated policy makers fly into Switzerland on private jets."
+        },
+        {
+          "index": 185,
+          "sceneId": "scene-185",
+          "fromFrame": 46265,
+          "durationFrames": 180,
+          "role": "reveal",
+          "narration": "They decree that a certain industry must be heavily regulated or shut down. They fly back to their m"
+        }
+      ]
+    },
+    {
+      "id": "seq-43",
+      "source": "engine",
+      "fromFrame": 46445,
+      "durationFrames": 979,
+      "durationSeconds": 32.6,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 186,
+          "sceneId": "scene-186",
+          "fromFrame": 46445,
+          "durationFrames": 278,
+          "role": "setup",
+          "narration": "When the regulations destroy a local town and the workers starve, the bureaucrat does not lose a sin"
+        },
+        {
+          "index": 187,
+          "sceneId": "scene-187",
+          "fromFrame": 46723,
+          "durationFrames": 183,
+          "role": "question",
+          "narration": "When decision makers have no skin in the game, the system silently accumulates massive hidden risks."
+        },
+        {
+          "index": 188,
+          "sceneId": "scene-188",
+          "fromFrame": 46906,
+          "durationFrames": 228,
+          "role": "complication",
+          "narration": "The society becomes the turkey waiting for Thanksgiving. Corporate limited liability was designed to"
+        },
+        {
+          "index": 189,
+          "sceneId": "scene-189",
+          "fromFrame": 47134,
+          "durationFrames": 290,
+          "role": "reveal",
+          "narration": "but it evolved to protect inverse heroes from their own disastrous This brings the entire mechanism "
+        }
+      ]
+    },
+    {
+      "id": "seq-44",
+      "source": "engine",
+      "fromFrame": 47424,
+      "durationFrames": 1145,
+      "durationSeconds": 38.2,
+      "sceneCount": 5,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication",
+        "reveal"
+      ],
+      "beats": [
+        {
+          "index": 190,
+          "sceneId": "scene-190",
+          "fromFrame": 47424,
+          "durationFrames": 204,
+          "role": "setup",
+          "narration": "Part 12. The envelope. A thick sealed envelope rests on the center of a polished mahogany desk."
+        },
+        {
+          "index": 191,
+          "sceneId": "scene-191",
+          "fromFrame": 47628,
+          "durationFrames": 242,
+          "role": "question",
+          "narration": "Nero Tulip, a man who has spent his entire life studying the math of randomness, walks up to the des"
+        },
+        {
+          "index": 192,
+          "sceneId": "scene-192",
+          "fromFrame": 47870,
+          "durationFrames": 298,
+          "role": "partial_answer",
+          "narration": "He slices it open. His friend, Fat Tony, the man who bet on the Gulf War Oil, the man who lived the "
+        },
+        {
+          "index": 193,
+          "sceneId": "scene-193",
+          "fromFrame": 48168,
+          "durationFrames": 158,
+          "role": "complication",
+          "narration": "Nero pulls the heavy paper from the envelope. It is the final statement of Tony's estate."
+        },
+        {
+          "index": 194,
+          "sceneId": "scene-194",
+          "fromFrame": 48326,
+          "durationFrames": 243,
+          "role": "reveal",
+          "narration": "Fat Tony has died, but he leaves behind $20 million. The envelope is the ultimate proof of the shape"
+        }
+      ]
+    },
+    {
+      "id": "seq-45",
+      "source": "engine",
+      "fromFrame": 48569,
+      "durationFrames": 1099,
+      "durationSeconds": 36.6,
+      "sceneCount": 4,
+      "curiosityArc": [
+        "setup",
+        "question",
+        "partial_answer",
+        "complication"
+      ],
+      "beats": [
+        {
+          "index": 195,
+          "sceneId": "scene-195",
+          "fromFrame": 48569,
+          "durationFrames": 261,
+          "role": "setup",
+          "narration": "Tony never once successfully predicted the specific events of his life. He simply ensured that every"
+        },
+        {
+          "index": 196,
+          "sceneId": "scene-196",
+          "fromFrame": 48830,
+          "durationFrames": 250,
+          "role": "question",
+          "narration": "while his downside remained bolted to the floor. The envelope is the final scorecard of a man who tr"
+        },
+        {
+          "index": 197,
+          "sceneId": "scene-197",
+          "fromFrame": 49080,
+          "durationFrames": 257,
+          "role": "complication",
+          "narration": "The world is fundamentally unpredictable, meaning safety is found not in foresight, but in construct"
+        },
+        {
+          "index": 198,
+          "sceneId": "scene-198",
+          "fromFrame": 49337,
+          "durationFrames": 331,
+          "role": "reveal",
+          "narration": "Once you cap your losses, you open yourself to the convex chaos of the universe, allowing volatility"
+        }
+      ]
+    },
+    {
+      "id": "seq-46",
+      "source": "engine",
+      "fromFrame": 49668,
+      "durationFrames": 224,
+      "durationSeconds": 7.5,
+      "sceneCount": 1,
+      "curiosityArc": [
+        "setup"
+      ],
+      "beats": [
+        {
+          "index": 199,
+          "sceneId": "scene-199",
+          "fromFrame": 49668,
+          "durationFrames": 224,
+          "role": "reveal",
+          "narration": "The only task remaining is to stand firm and accept the natural disorder, leaving your options open "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "shard": 0,
+ "of": 1,
+ "name": "lookdev antifragile",
+ "inputHash": "079aae6bc0774554",
+ "jobs": [
+  "lookdev",
+  "cold-open",
+  "people",
+  "hero"
+ ],
+ "failed": [],
+ "files": {
+  "raw/lookdev-f120.png": "00227897bfb910d36fa8e1f66cb5f54299aa30404f5eb07e97072010f7bb41c1",
+  "raw/lookdev-f318.png": "419cf08a27fe0c199909bc853270f1f1f0a3119d0765d035f9b8f594037a61e2",
+  "raw/lookdev-f528.png": "b4cae512f8957d4add4219d45a4b6378304f46ba5c177aecb582473024e6d6aa",
+  "raw/lookdev-f738.png": "b887eb8426eb3524b8cb96005c06f547a0f5ed5f9d034e44d6514a0152eb1c9f",
+  "raw/lookdev-f948.png": "8f250c61affb3caf2ede202e06e394ed3f0ac7a9ed8eca305690cc5ffaf9675b",
+  "raw/lookdev-f1179.png": "a324c512e40bdc642f221d0e9d23ea28537d1258259077f9541cf0d43d9cfc8d",
+  "raw/lookdev-f1419.png": "28c8c466ba18d19b896bced3e68e4d835239fb5688dcc190de90a0a9d2f026a6",
+  "raw/lookdev-f1596.png": "fd05b0b01d5d8c1dc5de397012c55e1c68df5c0c14a32603f8ee90db5d6da29d",
+  "clips/cold-open.mp4": "d901cc34fae64fe7ef38eb243d7eb70e750a7f90136caa51c8a862bbf1f16efe",
+  "clips/people.mp4": "8024fcf25b120bbb5d11391d5d950d31baee1071dc99a16d04d7975f7bfddc72",
+  "clips/hero.mp4": "b594ed991144a4506cace7e72ed6e2f2d0a507bad62974265a12cc2ce93131d5"
+ },
+ "bundleSec": 5.815,
+ "totalSec": 2287.589,
+ "run": "49478810519",
+ "commit": "864b290e9ab2f0b4fd1c1f5344080102a14e125c"
+}

@@ -1,0 +1,647 @@
+{
+  "slug": "antifragile",
+  "world": {
+    "era": "timeless ideas (ancient Greece and Babylon to the 2010s)",
+    "eraEvidence": "the narration moves between myth, ancient history and 1930s-2010s cases",
+    "worldId": "ideas-timeless",
+    "approxYear": 2012,
+    "setting": "A book of ideas told through twelve physical demonstrations: a post-office counter, a gym, a clinic, a trading desk, an olive press, a taverna, a Babylonian stele, a desk with an envelope. Settings jump era per part; each part is staged as its own small set.",
+    "register": "explanatory nonfiction, concrete objects before meaning, flat and diagrammatic",
+    "forbid": [
+      "caveAllegory",
+      "mythOfEr",
+      "kallipolis",
+      "ringOfGyges",
+      "thirtyTyrants",
+      "tripartiteSoul",
+      "fiveRegimes",
+      "shipOfState",
+      "codeWindow",
+      "laptopMockup",
+      "funnelMetrics"
+    ]
+  },
+  "visualProvenance": {
+    "bookId": "antifragile",
+    "worldId": "ideas-timeless",
+    "allowedMotifs": [
+      "shield",
+      "coin",
+      "balance",
+      "fire",
+      "hourglass",
+      "clock",
+      "book",
+      "medical",
+      "road",
+      "boulder",
+      "crack",
+      "dominoCascade",
+      "key",
+      "door",
+      "home",
+      "family",
+      "work",
+      "target",
+      "magnifier",
+      "ladder",
+      "law",
+      "star",
+      "tree",
+      "storm",
+      "lightbulb",
+      "zap",
+      "water",
+      "alarmClock",
+      "summit",
+      "wallet",
+      "chains",
+      "puppeteer",
+      "crash",
+      "ledge",
+      "sword",
+      "grave",
+      "trophy",
+      "compass"
+    ],
+    "forbiddenMotifs": [
+      "caveAllegory",
+      "mythOfEr",
+      "kallipolis",
+      "ringOfGyges",
+      "thirtyTyrants",
+      "tripartiteSoul",
+      "fiveRegimes",
+      "shipOfState"
+    ],
+    "allowedCharacters": [
+      "narrator",
+      "everyman",
+      "taleb",
+      "tony",
+      "nero",
+      "thales",
+      "seneca",
+      "king",
+      "son",
+      "grandmother",
+      "chef",
+      "doctor",
+      "child",
+      "banker",
+      "builder",
+      "clerk"
+    ],
+    "allowedLocations": [
+      "room",
+      "highway",
+      "forest",
+      "hospital",
+      "office",
+      "street",
+      "library",
+      "cafe",
+      "court"
+    ],
+    "allowedProps": [
+      "coin",
+      "shield",
+      "sword",
+      "book",
+      "hourglass",
+      "balance",
+      "fire",
+      "medical"
+    ]
+  },
+  "cast": {
+    "narrator": {
+      "name": "Narrator",
+      "role": "the voice that frames each part; never staged as a person",
+      "look": "Off-screen narrator voice; a calm neutral presence, never a face.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "adult",
+        "build": "average",
+        "outfit": "suit",
+        "suit": "#3A3F47",
+        "shirt": "#EDEDED",
+        "skin": "#D9A77C",
+        "hair": "#3B2F25"
+      }
+    },
+    "everyman": {
+      "name": "Everyman",
+      "role": "the ordinary person whose job, savings or health sits under a hidden shock: the corporate employee, the mid-level editor, the accountant-novelist",
+      "look": "A woman in her late 30s, average build, shoulder-length dark brown hair, grey cardigan over a white blouse, a lanyard badge, holding a stack of papers.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "badge",
+        "hairStyle": "ponytail",
+        "gender": "f",
+        "age": "adult",
+        "build": "average",
+        "outfit": "casual",
+        "suit": "#4A4F57",
+        "shirt": "#F2F2F2",
+        "skin": "#E0B08A",
+        "hair": "#4B2E1E"
+      }
+    },
+    "taleb": {
+      "name": "The lifter",
+      "role": "the man at the barbell: Taleb's own body as the demonstration of overcompensation (330 lb to 335 lb)",
+      "look": "A broad, muscular man in his 50s, short grey-black hair, black sleeveless gym shirt, chalk on his hands, no necktie.",
+      "variant": {
+        "headwear": "none",
+        "beard": "stubble",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "buzz",
+        "gender": "m",
+        "age": "adult",
+        "build": "heavy",
+        "outfit": "casual",
+        "suit": "#1F2328",
+        "shirt": "#2B2B2B",
+        "skin": "#C99A73",
+        "hair": "#2E2A28"
+      }
+    },
+    "tony": {
+      "name": "Fat Tony",
+      "role": "the trader who bets on shape, not prediction: $300,000 into $18 million in the 1991 oil bet; dies and leaves $20 million",
+      "look": "A very heavy man in his 50s, slicked black hair, charcoal pinstripe suit with an open collar, a gold chain, a smirk.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "necklace",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "adult",
+        "build": "heavy",
+        "outfit": "suit",
+        "suit": "#2D2D36",
+        "shirt": "#E8E1D0",
+        "skin": "#D6A57C",
+        "hair": "#15110E"
+      }
+    },
+    "nero": {
+      "name": "Nero Tulip",
+      "role": "the quiet reader who opens the envelope at the end of the book",
+      "look": "A lean man in his 40s, wavy dark hair, round glasses, rumpled tweed jacket over a blue shirt, holding a letter opener.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": true,
+        "accessory": "none",
+        "hairStyle": "curly",
+        "gender": "m",
+        "age": "adult",
+        "build": "slight",
+        "outfit": "coat",
+        "suit": "#6B5B45",
+        "shirt": "#8FB3D1",
+        "skin": "#E3B791",
+        "hair": "#3A2C22"
+      }
+    },
+    "thales": {
+      "name": "Thales",
+      "role": "the philosopher mocked for being poor who buys options on every olive press",
+      "look": "A thin ancient Greek man in his 50s, grey curly hair and beard, plain cream himation robe, sandals, holding a small bag of coins.",
+      "variant": {
+        "headwear": "none",
+        "beard": "full",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "curly",
+        "gender": "m",
+        "age": "old",
+        "build": "slight",
+        "outfit": "robe",
+        "suit": "#E3D8BE",
+        "shirt": "#E3D8BE",
+        "skin": "#C8946A",
+        "hair": "#9A9A9A"
+      }
+    },
+    "seneca": {
+      "name": "Seneca",
+      "role": "the richest Stoic of Rome who rehearses poverty every day: the two-ended bar in one man",
+      "look": "An elderly Roman senator, white cropped hair, white toga with a purple band, stern lined face, holding a heel of stale bread.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "old",
+        "build": "average",
+        "outfit": "robe",
+        "suit": "#F2EFE6",
+        "shirt": "#6A2A5B",
+        "skin": "#D2A27A",
+        "hair": "#E6E6E6"
+      }
+    },
+    "king": {
+      "name": "The king",
+      "role": "bound by a vow to crush his son with a stone; solves it with 1,000 pebbles",
+      "look": "A stern king in his 50s, dark beard, golden crown, deep red robe with fur trim.",
+      "variant": {
+        "headwear": "crown",
+        "beard": "full",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "adult",
+        "build": "heavy",
+        "outfit": "robe",
+        "suit": "#7B1E26",
+        "shirt": "#C9A227",
+        "skin": "#C8946A",
+        "hair": "#2A1E16"
+      }
+    },
+    "son": {
+      "name": "The prince",
+      "role": "the king's son lying under the pebbles, unharmed",
+      "look": "A teenage boy, short light-brown hair, plain linen tunic, wide frightened eyes.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "child",
+        "build": "slight",
+        "outfit": "casual",
+        "suit": "#D9CBA8",
+        "shirt": "#D9CBA8",
+        "skin": "#E8B98F",
+        "hair": "#8A6A44"
+      }
+    },
+    "grandmother": {
+      "name": "The grandmother",
+      "role": "the frail widow in black who scolds armed militiamen in the Lebanese civil war",
+      "look": "A tiny elderly woman, white hair in a bun, black dress and black headscarf, one hand raised, finger pointing.",
+      "variant": {
+        "headwear": "headscarf",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "bun",
+        "gender": "f",
+        "age": "old",
+        "build": "slight",
+        "outfit": "dress",
+        "suit": "#161616",
+        "shirt": "#161616",
+        "skin": "#D9A77C",
+        "hair": "#E8E8E8"
+      }
+    },
+    "chef": {
+      "name": "The chef",
+      "role": "the bistro owner whose bankruptcy feeds the next restaurant",
+      "look": "A man in his 40s, short black hair, tired eyes, white chef's jacket stained with sauce, an apron, a ladle in hand.",
+      "variant": {
+        "headwear": "none",
+        "beard": "stubble",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "adult",
+        "build": "average",
+        "outfit": "apron",
+        "suit": "#F4F4F4",
+        "shirt": "#F4F4F4",
+        "skin": "#D2A27A",
+        "hair": "#1A1410"
+      }
+    },
+    "doctor": {
+      "name": "The healer",
+      "role": "the doctor who needs to cut to be paid: iatrogenics, 389 children, the pop star's sleeping drug",
+      "look": "A middle-aged doctor, slicked grey hair, white coat, round glasses, a stethoscope, holding a scalpel.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": true,
+        "accessory": "collar",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "adult",
+        "build": "average",
+        "outfit": "uniform",
+        "suit": "#F2F4F5",
+        "shirt": "#9CC3D5",
+        "skin": "#E3B791",
+        "hair": "#8C8C8C"
+      }
+    },
+    "child": {
+      "name": "The child",
+      "role": "a child in the 1930s clinic chair with mouth open, one of the 389",
+      "look": "A small child about 7, short sandy hair, striped sweater, mouth open wide.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "child",
+        "build": "slight",
+        "outfit": "casual",
+        "suit": "#C0562E",
+        "shirt": "#E8D8B0",
+        "skin": "#EBC09A",
+        "hair": "#C99A4B"
+      }
+    },
+    "banker": {
+      "name": "The executive",
+      "role": "the banker with all the upside and none of the downside: skin in the game, the $120 million bonus",
+      "look": "A man in his 50s, polished silver hair, navy three-piece suit, red tie, gold cufflinks, holding a thick envelope of cash.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "tie",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "adult",
+        "build": "average",
+        "outfit": "suit",
+        "suit": "#101A33",
+        "shirt": "#F4F4F4",
+        "skin": "#EBC09A",
+        "hair": "#C7C7C7"
+      }
+    },
+    "builder": {
+      "name": "The builder",
+      "role": "Hammurabi's builder whose life is the guarantee of the house",
+      "look": "A sturdy Babylonian craftsman in his 40s, black curly beard, plain brown tunic, dusty hands, a plumb line.",
+      "variant": {
+        "headwear": "none",
+        "beard": "full",
+        "glasses": false,
+        "accessory": "none",
+        "hairStyle": "curly",
+        "gender": "m",
+        "age": "adult",
+        "build": "heavy",
+        "outfit": "robe",
+        "suit": "#8C6A43",
+        "shirt": "#8C6A43",
+        "skin": "#B9835A",
+        "hair": "#14110F"
+      }
+    },
+    "clerk": {
+      "name": "The clerk",
+      "role": "the post-office clerk who stamps FRAGILE",
+      "look": "A man in his 30s, short dark hair, grey post-office shirt with a name badge, a rubber stamp in his fist.",
+      "variant": {
+        "headwear": "none",
+        "beard": "none",
+        "glasses": false,
+        "accessory": "badge",
+        "hairStyle": "short",
+        "gender": "m",
+        "age": "adult",
+        "build": "average",
+        "outfit": "uniform",
+        "suit": "#6C7580",
+        "shirt": "#9DA7B3",
+        "skin": "#D2A27A",
+        "hair": "#241B14"
+      }
+    }
+  },
+  "places": {
+    "postOffice": {
+      "set": "room",
+      "look": "A cold post-office counter: a brown cardboard box wrapped in clear tape, a rubber stamp, a red ink pad, a scale.",
+      "mentions": 3
+    },
+    "banquet": {
+      "set": "room",
+      "look": "A lavish banquet table under a high ceiling: wine, a roast, and a sword hanging by one horse hair above the seat.",
+      "mentions": 2
+    },
+    "highway": {
+      "set": "highway",
+      "look": "A multi-lane European highway at rush hour, packed bumper to bumper, brake lights glowing.",
+      "mentions": 3
+    },
+    "livingRoom": {
+      "set": "room",
+      "look": "A wartime living room with a shattered window, plaster dust, and armed men in the street outside.",
+      "mentions": 2
+    },
+    "gym": {
+      "set": "room",
+      "look": "A bare gym with a rubber floor, a loaded steel barbell, chalk on the air, a plain black wall.",
+      "mentions": 3
+    },
+    "forest": {
+      "set": "forest",
+      "look": "A forest floor thick with dry deadwood, small fires beaten out, a farmer's yard at its edge.",
+      "mentions": 3
+    },
+    "clinic": {
+      "set": "hospital",
+      "look": "A 1930s New York clinic: a leather examination chair, a bright lamp, a row of doctors in white coats.",
+      "mentions": 3
+    },
+    "oilPit": {
+      "set": "office",
+      "look": "A trading desk in January 1991: a newspaper headline announcing the Gulf War, a steel barrel of crude oil, a blinking board.",
+      "mentions": 2
+    },
+    "courtyard": {
+      "set": "street",
+      "look": "A dusty Greek courtyard in winter sun with a heavy wooden olive press, jars and mocking merchants.",
+      "mentions": 2
+    },
+    "study": {
+      "set": "library",
+      "look": "A quiet study: a dusty leatherbound book beside a plastic e-reader on a wooden desk, a long shelf of old books.",
+      "mentions": 3
+    },
+    "tavern": {
+      "set": "cafe",
+      "look": "A warm Greek taverna at night: wooden chairs, lamb, wine, silverware, leather shoes under the table.",
+      "mentions": 2
+    },
+    "stele": {
+      "set": "court",
+      "look": "Ancient Babylon: a tall black stone stele carved with laws, a collapsed stone house behind it in a cloud of dust.",
+      "mentions": 2
+    },
+    "mahoganyDesk": {
+      "set": "office",
+      "look": "A polished mahogany desk with a thick sealed envelope on its center and a letter opener.",
+      "mentions": 2
+    }
+  },
+  "objects": [
+    {
+      "concept": "shield",
+      "mentions": 18,
+      "why": "Protection from a shock: the robust anvil, the capped downside, the safe end of the bar."
+    },
+    {
+      "concept": "coin",
+      "mentions": 12,
+      "why": "The capped small cost against an open upside: the $300,000 bet, Thales' deposits, the $20 million."
+    },
+    {
+      "concept": "medical",
+      "mentions": 8,
+      "why": "Iatrogenics: the healer's hand, the 389 children, the sleeping drug."
+    },
+    {
+      "concept": "fire",
+      "mentions": 6,
+      "why": "The phoenix, the small forest fires that must burn, the shock that feeds the hydra."
+    },
+    {
+      "concept": "sword",
+      "mentions": 4,
+      "why": "The sword of Damocles: hidden downside hanging by a hair."
+    },
+    {
+      "concept": "hourglass",
+      "mentions": 4,
+      "why": "Time as a stressor: the old book outlasts the e-reader (Lindy)."
+    },
+    {
+      "concept": "balance",
+      "mentions": 4,
+      "why": "Skin in the game: the builder's downside equals the owner's."
+    }
+  ],
+  "signatureObjects": [
+    {
+      "key": "stampedPackage",
+      "name": "The stamped package",
+      "why": "The book opens on a box stamped FRAGILE against an imagined green PLEASE MISHANDLE stamp: no shared icon is a box with a stamp, and it carries the whole triad."
+    },
+    {
+      "key": "stoneAndPebbles",
+      "name": "The stone and the thousand pebbles",
+      "why": "The king's one 10 kg stone cut into 1,000 pebbles: the picture of concave harm; the shared boulder icon cannot show the split."
+    },
+    {
+      "key": "porcelainCup",
+      "name": "The porcelain cup",
+      "why": "The cup that wants a still table against the cat that wants disorder: fragility as dislike of volatility."
+    },
+    {
+      "key": "barbell",
+      "name": "The barbell",
+      "why": "Heavy at both ends, nothing in the middle: the lift (330 to 335 lb) and the two-ended strategy are both this one object."
+    },
+    {
+      "key": "turkey",
+      "name": "The turkey",
+      "why": "1,000 days of feed then Thanksgiving: the concave model that mistakes calm for safety."
+    },
+    {
+      "key": "olivePress",
+      "name": "The olive press",
+      "why": "Thales' option: a small deposit now, the right but not the duty to rent the press at harvest."
+    }
+  ],
+  "heroMoments": [
+    {
+      "title": "The green stamp",
+      "beatsHint": "Part 1",
+      "whyIconic": "The book opens on a box stamped FRAGILE and an imagined stamp reading PLEASE MISHANDLE.",
+      "visualTreatment": "Close on the clerk's fist slamming a red stamp, then a green one that does not exist."
+    },
+    {
+      "title": "One stone, a thousand pebbles",
+      "beatsHint": "Part 2",
+      "whyIconic": "The king's solution that makes harm bend.",
+      "visualTreatment": "A stone chiselled into a heap of pebbles dropped one by one on a calm prince."
+    },
+    {
+      "title": "The turkey on day 1000",
+      "beatsHint": "Part 4",
+      "whyIconic": "A thousand days of gains wiped out by one terminal loss.",
+      "visualTreatment": "A rising line beside a turkey, then the line cut off at Thanksgiving."
+    },
+    {
+      "title": "330 becomes 335",
+      "beatsHint": "Part 5",
+      "whyIconic": "Overcompensation as the mechanism of antifragility.",
+      "visualTreatment": "A barbell lifted, torn fibres, rest, and the bar plate count rising by five."
+    },
+    {
+      "title": "Fat Tony turns $300,000 into $18 million",
+      "beatsHint": "Part 7",
+      "whyIconic": "Shape beats prediction.",
+      "visualTreatment": "A capped loss line and an open upside line on a trading desk."
+    },
+    {
+      "title": "Thales rents the olive presses",
+      "beatsHint": "Part 8",
+      "whyIconic": "The option: small deposit now, the right but not the duty later.",
+      "visualTreatment": "Deposits in the winter courtyard, then a crowd at the presses in summer."
+    },
+    {
+      "title": "The envelope",
+      "beatsHint": "Part 12",
+      "whyIconic": "The book ends on Nero opening Fat Tony's final statement.",
+      "visualTreatment": "A letter opener slicing a thick envelope on a mahogany desk."
+    }
+  ],
+  "spine": [
+    {
+      "act": "setup",
+      "fromFrame": 10,
+      "claim": "Anything that cannot be predicted can still be sorted by how a shock treats it: fragile breaks, robust stays, antifragile improves (the stamped package, Damocles, phoenix, hydra)."
+    },
+    {
+      "act": "development",
+      "fromFrame": 9948,
+      "claim": "Harm and gain are not straight lines; they bend: the stone against the pebbles, the cup against the cat, the turkey that mistakes calm for safety."
+    },
+    {
+      "act": "turn",
+      "fromFrame": 19733,
+      "claim": "Living systems answer acute, recoverable stress by overshooting (330 to 335 lb), and a healer's needless intervention is a hidden downside (389 children)."
+    },
+    {
+      "act": "consequence",
+      "fromFrame": 29885,
+      "claim": "The way to profit from disorder is shape, not forecast: cap the loss, leave the upside open (Fat Tony's $300,000, Thales' olive presses, the two-ended bar)."
+    },
+    {
+      "act": "close",
+      "fromFrame": 39538,
+      "claim": "What survives time and what carries its own risk is trustworthy: the old book, the builder who dies under his own house, and Tony's envelope as the final scorecard."
+    }
+  ],
+  "authored": true
+}

@@ -1,0 +1,2155 @@
+[
+ {
+  "i": 164,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a Greek taverna table",
+   "action": "the camera tours the wooden chair, then the lamb and wine",
+   "payoff": "everyday furniture and food are ancient"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/af-164-taverna.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 520,
+     "cy": 640,
+     "rx": 230,
+     "label": "Wood: millennia old",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 18
+    },
+    {
+     "cx": 1330,
+     "cy": 600,
+     "rx": 260,
+     "label": "Lamb and wine",
+     "labelPos": "top",
+     "tone": "accent",
+     "at": 83
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-164-taverna",
+    "mode": "scene",
+    "prompt": "Wide eye-level 35mm view into a small Greek taverna at night, plain wooden chair at the left third, long wooden table at the right third set with a roast lamb on a clay dish and a carafe of red wine, warm key light from a single hanging bulb above the table on camera-right, whitewashed stone wall behind, dark blue shadows, edges of the table clean, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the modern future is a plain taverna: the wooden chair and the lamb and wine are ancient things still in use",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Wood furniture and lamb with wine survived for millennia",
+   "concreteVisual": "A warm Greek taverna at night; the camera rests on the wooden chair, then the lamb and the wine",
+   "onScreenText": "Wood: millennia old / Lamb and wine",
+   "relationToPrevious": "Opens the taverna scene the previous beat promised; the picture now names the items",
+   "addedInformation": "weak: the picture lists what the narration lists, it adds the place"
+  }
+ },
+ {
+  "i": 165,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "three ordinary objects at the taverna table",
+   "action": "wine jar, silverware, leather shoe appear one after another",
+   "payoff": "each is thousands of years old and still unchanged"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "title": "Everyday and ancient",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Wine: 6,000 years",
+     "image": "scenes/antifragile/af-165-wine.png",
+     "tone": "accent",
+     "at": 31
+    },
+    {
+     "step": "2",
+     "title": "Silverware: Mesopotamia",
+     "image": "scenes/antifragile/af-165-silverware.png",
+     "tone": "accent",
+     "at": 149
+    },
+    {
+     "step": "3",
+     "title": "Leather shoe",
+     "image": "scenes/antifragile/af-165-shoe.png",
+     "tone": "accent",
+     "at": 274
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-165-wine",
+    "mode": "scene",
+    "prompt": "Close eye-level view of a clay wine jar tipped over a plain cup, red wine pouring in a steady stream, rough stone cellar wall behind, warm key light from camera-left, hard-edged, the jar lit against dark stone, empty of people"
+   },
+   {
+    "id": "af-165-silverware",
+    "mode": "scene",
+    "prompt": "Close top-down view of a heavy spoon, fork and blade laid on a worn wooden table beside a rough clay bowl, warm key light from camera-right, soft dark wood behind, clean edges, empty of people"
+   },
+   {
+    "id": "af-165-shoe",
+    "mode": "scene",
+    "prompt": "a pair of worn brown leather shoes beside a wooden chair leg on a dark floor, warm lamplight from camera-left, close low view"
+   }
+  ],
+  "explainedBy": "three taverna objects, each named with its age, show that ancient technology is what we still use",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Wine, silverware and leather shoes are all ancient technologies",
+   "concreteVisual": "Three picture panels in a row: a wine jar pouring, a spoon-fork-blade set, a leather shoe",
+   "onScreenText": "6,000 years / Mesopotamia / Leather shoe",
+   "relationToPrevious": "Moves from the whole taverna to three objects of it, one per named item",
+   "addedInformation": "Ages and origins on each object: 6,000 years, Mesopotamia"
+  }
+ },
+ {
+  "i": 166,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "an ancient shoe against a dead gadget",
+   "action": "wipe from the old thing that lasts to the new thing that perished",
+   "payoff": "the mundane ancient survives, the engineered modern perishes"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 110,
+   "before": {
+    "image": "scenes/antifragile/af-166-iceshoe.png",
+    "label": "5,300 YEARS",
+    "headline": "Still a shoe",
+    "tone": "positive",
+    "focalY": 0.55
+   },
+   "after": {
+    "image": "scenes/antifragile/af-166-deadgadget.png",
+    "label": "A FEW YEARS",
+    "headline": "Already junk",
+    "tone": "danger",
+    "focalY": 0.55
+   },
+   "matchLine": {
+    "y": 0.55,
+    "style": "horizon",
+    "label": "outlasts"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-166-iceshoe",
+    "mode": "scene",
+    "prompt": "Eye-level view across a high alpine glacier hollow, a single worn leather shoe stuffed with dry grass resting on pale blue ice, cold white daylight from the open sky on camera-left, hard shadows, the brown shoe against pale ice, edges clean, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-166-deadgadget",
+    "mode": "scene",
+    "prompt": "Eye-level view of a cracked tablet computer with a black screen and a tangled charging cable lying in a grey scrapyard bin, flat overcast light from above, dull grey metal around, the black tablet against grey, edges dirty with rust, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "one split frame: the 5,300-year-old shoe in the ice beside a dead modern gadget; what is old and plain lasts, what is new and engineered perishes",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Frozen in the Alps for 5,300 years the shoe is intact, while modern engineered things perish quickly",
+   "concreteVisual": "A split frame: left a worn shoe on alpine ice, right a cracked tablet in a scrapyard, a horizon line crossing both",
+   "onScreenText": "5,300 years / A few years / Still a shoe / Already junk / outlasts",
+   "relationToPrevious": "From the three objects to the contrast the narration draws: ancient survives, engineered dies",
+   "addedInformation": "The 5,300-year shoe against a perished gadget"
+  }
+ },
+ {
+  "i": 167,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the everyman in a sterile kitchen",
+   "action": "she eats a pouch of processed food among shelves of synthetic packages",
+   "payoff": "the thought experiment of only living on the new begins"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/af-167-kitchen.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Only items under 10 years old",
+    "at": 23
+   },
+   "actors": [
+    {
+     "id": "everyman",
+     "image": "scenes/antifragile/af-167-everyman.png",
+     "x": 960,
+     "y": 790,
+     "height": 760,
+     "enter": "left",
+     "at": 0,
+     "plane": "mid",
+     "action": "stand"
+    }
+   ],
+   "props": [],
+   "callout": "Processed, synthetic food",
+   "calloutAt": 139,
+   "shotScale": "medium",
+   "focus": "everyman"
+  },
+  "assetRequests": [
+   {
+    "id": "af-167-kitchen",
+    "mode": "scene",
+    "prompt": "Eye-level view of a bare white kitchen counter with open shelves of brightly coloured plastic pouches and tubs, flat cold fluorescent light from the ceiling, grey wall, hard edges, a clean blank space in the centre for a standing figure, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-167-everyman",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a woman in her late 30s, average build, shoulder-length dark brown hair, grey cardigan over a white blouse, lanyard badge, holding a silver foil food pouch to her mouth, uneasy expression, standing, painterly cinema style"
+   }
+  ],
+  "explainedBy": "the everyman eating packaged synthetic food shows what a life lived only on the last ten years of inventions looks like",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Try living only on items invented in the last decade, starting with synthetic food",
+   "concreteVisual": "The everyman in a cold white kitchen eating from a foil pouch, shelves of bright packages behind her",
+   "onScreenText": "Only items under 10 years old / Processed, synthetic food",
+   "relationToPrevious": "Leaves the taverna for the experiment; the person who will suffer it appears",
+   "addedInformation": "Introduces the experiment and the person running it"
+  }
+ },
+ {
+  "i": 168,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "neonNight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a bedside table of untested medicine and unfamiliar apps",
+   "action": "two spotlights pick out the pills and the phone",
+   "payoff": "the same experiment now covers medicine and communication"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/af-168-bedside.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 560,
+     "cy": 600,
+     "rx": 230,
+     "label": "Untested drugs",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 23
+    },
+    {
+     "cx": 1370,
+     "cy": 560,
+     "rx": 220,
+     "label": "Experimental apps",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 90
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-168-bedside",
+    "mode": "scene",
+    "prompt": "Eye-level close view of a bedside table at night: at the left a cluster of unmarked white pill bottles and a blister strip, at the right a smartphone propped up with a grid of glowing unfamiliar coloured app tiles, cold blue key light from the phone screen, dark room behind, the glowing screen against the dark at a squint, clean edges, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "two spotlights separate the two things the experiment now adds: untested medicine and experimental apps",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Add untested pharmaceuticals and experimental apps to the same life",
+   "concreteVisual": "A night bedside table: unmarked pill bottles at left, a phone with unfamiliar app tiles at right",
+   "onScreenText": "Untested drugs / Experimental apps",
+   "relationToPrevious": "Keeps the experiment but moves from food to medicine and communication",
+   "addedInformation": "Medicine and communication join the list"
+  }
+ },
+ {
+  "i": 169,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the everyman made ill by the experiment",
+   "action": "she sits on the bed edge, pale, a hand to her stomach, her phone glitching beside her",
+   "payoff": "the result: sickness and failing technology"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/af-169-bedroom.png",
+    "dim": 0.3,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Everything fails at once",
+    "at": 30
+   },
+   "actors": [
+    {
+     "id": "everyman",
+     "image": "scenes/antifragile/af-169-sick.png",
+     "x": 960,
+     "y": 800,
+     "height": 820,
+     "enter": "fade",
+     "at": 0,
+     "plane": "mid",
+     "action": "overwhelmed"
+    }
+   ],
+   "props": [],
+   "callout": "Body and tech both fail",
+   "calloutAt": 98,
+   "shotScale": "closeUp",
+   "focus": "everyman"
+  },
+  "assetRequests": [
+   {
+    "id": "af-169-bedroom",
+    "mode": "scene",
+    "prompt": "Eye-level view of a dim bedroom at night, an unmade bed edge at the left, a bedside phone at the right with a broken glitching screen throwing cold green light, a half-eaten foil pouch on the floor, dark walls, the lit phone against dark at a squint, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-169-sick",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a woman in her late 30s with shoulder-length dark brown hair, grey cardigan over a white blouse, lanyard badge, seated hunched forward, pale and sickly green face, one hand pressed to her stomach, painterly cinema style"
+   }
+  ],
+  "explainedBy": "the person who lived only on the new is ill and her phone is failing, the result of the experiment",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Living on only new things makes you violently ill and your technology fails",
+   "concreteVisual": "The everyman hunched and pale on a bed edge, a glitching phone glowing beside her",
+   "onScreenText": "Everything fails at once / Body and tech both fail",
+   "relationToPrevious": "Result of the experiment set up in the two previous beats",
+   "addedInformation": "The result: illness and failing tech on one person"
+  }
+ },
+ {
+  "i": 170,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "a block of marble being carved by removal",
+   "action": "the spread names via negativa beside a half-carved block",
+   "payoff": "improvement by taking away"
+  },
+  "editorialSpread": {
+   "image": "scenes/antifragile/af-170-marble.png",
+   "mediaSide": "right",
+   "kicker": "VIA NEGATIVA",
+   "headline": "Improve by subtracting",
+   "points": [
+    {
+     "label": "Taking away",
+     "detail": "what carving does",
+     "at": 102,
+     "tone": "accent"
+    }
+   ],
+   "attribution": "Antifragile"
+  },
+  "assetRequests": [
+   {
+    "id": "af-170-marble",
+    "mode": "scene",
+    "prompt": "Eye-level close view of a rough marble block half-carved into the shape of a figure, white stone chips and dust on the workshop floor, a steel chisel and a wooden mallet resting on the block, warm daylight from a tall window on camera-left, hard, the pale marble against a dark wall at a squint, edges of the cut stone clean, dust dirty, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "a sculptor improves a block by removing stone: via negativa is improvement by subtraction",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "We believe the new is better and forget via negativa, the act of removing",
+   "concreteVisual": "A magazine spread: a half-carved marble block with chips on the floor beside the title VIA NEGATIVA",
+   "onScreenText": "VIA NEGATIVA / Improve by subtracting / Taking away",
+   "relationToPrevious": "Turns from the failed experiment to the principle that answers it",
+   "addedInformation": "Names the principle and gives it a picture: carving as removal"
+  }
+ },
+ {
+  "i": 171,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "adding a vitamin pill against removing refined sugar",
+   "action": "wipe from a pill on a bad diet to a plate without sugar",
+   "payoff": "health comes from removal, not addition"
+  },
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 133,
+   "before": {
+    "image": "scenes/antifragile/af-171-pill.png",
+    "label": "ADD",
+    "headline": "A patented pill on a bad diet",
+    "tone": "danger",
+    "focalY": 0.55
+   },
+   "after": {
+    "image": "scenes/antifragile/af-171-nosugar.png",
+    "label": "REMOVE",
+    "headline": "Refined sugar, gone",
+    "tone": "positive",
+    "focalY": 0.55
+   },
+   "matchLine": {
+    "y": 0.55,
+    "style": "axis",
+    "label": "instead of"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-171-pill",
+    "mode": "scene",
+    "prompt": "Eye-level view of a kitchen table crowded with a burger, fries and a tall soda, a small amber bottle of vitamin capsules at the front, hard warm light from camera-left, dark wall behind, the amber bottle against the dark at a squint, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-171-nosugar",
+    "mode": "scene",
+    "prompt": "Eye-level view of a kitchen table with a plain plate of bread, olives and green vegetables, an empty glass sugar jar lying on its side at the edge, soft warm daylight from camera-left, pale wall behind, clean edges, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the same table twice: with a vitamin pill added on top of a bad diet, and with the refined sugar taken out",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "True health comes from removing refined sugar, not adding a vitamin pill to a terrible diet",
+   "concreteVisual": "A split: left a pill bottle among junk food, right a clean plate with an empty sugar jar",
+   "onScreenText": "ADD / REMOVE / A patented pill on a bad diet / Refined sugar, gone",
+   "relationToPrevious": "The principle gets its first worked example: health",
+   "addedInformation": "The two health choices drawn side by side"
+  }
+ },
+ {
+  "i": 172,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "removing chronic stress, and why the old way survived",
+   "action": "a cluttered desk, then a cleared desk, then an ancient bridge still standing",
+   "payoff": "removal heals, and old things survive"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "title": "Take away, and what lasts",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Chronic stress",
+     "image": "scenes/antifragile/af-172-clutter.png",
+     "tone": "danger",
+     "at": 21
+    },
+    {
+     "step": "2",
+     "title": "Removed",
+     "image": "scenes/antifragile/af-172-clear.png",
+     "tone": "positive",
+     "at": 101
+    },
+    {
+     "step": "3",
+     "title": "Old things last",
+     "image": "scenes/antifragile/af-172-arch.png",
+     "tone": "accent",
+     "at": 191
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-172-clutter",
+    "mode": "scene",
+    "prompt": "Eye-level view of a desk buried in stacked papers, a ringing alarm clock and a buzzing phone, a red warning lamp glowing, hard cold light from above, dark office behind, the red lamp against the dark at a squint, edges dirty, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-172-clear",
+    "mode": "scene",
+    "prompt": "Eye-level view of the same wooden desk cleared to bare wood with a single cup, soft warm daylight from a window on camera-left, pale wall behind, clean edges, empty of people"
+   },
+   {
+    "id": "af-172-arch",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of an ancient Roman stone arch bridge crossing a quiet river at morning, warm low sun from camera-right, long shadows, the dark arch against pale sky at a squint, clean stone edges, empty of people"
+   }
+  ],
+  "explainedBy": "two removals and a survivor: stress taken from the desk, and the old stone arch that still stands because its makers paid for failure",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "True health is found in removing chronic stress, and old things survived because their makers bore the cost",
+   "concreteVisual": "Three panels: a desk drowned in alarms, the same desk cleared, an ancient stone bridge still standing",
+   "onScreenText": "Chronic stress / Removed / Old things last",
+   "relationToPrevious": "Second example of removal, then a pivot to why the old way survived",
+   "addedInformation": "Stress removed; the arch as the survivor"
+  }
+ },
+ {
+  "i": 173,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "atmosphere": "dust",
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "a stone house collapsing in dust",
+   "action": "the part name rides over the collapsing house and leaves",
+   "payoff": "opens Part 11 on the house that falls"
+  },
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "kicker": "PART 11",
+   "title": "The builder's son",
+   "bridge": true,
+   "image": "scenes/antifragile/af-173-collapse.png"
+  },
+  "assetRequests": [
+   {
+    "id": "af-173-collapse",
+    "mode": "scene",
+    "prompt": "Wide eye-level 35mm view of a large two-storey stone house on a dry hillside at midday, its walls splitting and the roof sagging inward, a huge cloud of heavy tan dust rolling up from the base, harsh sun from camera-right, hard shadows, the pale dust against a clear dark-blue sky at a squint, edges of the stone clean, dust dirty, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the part opens on the house that shutters, cracks and collapses into dust",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Part 11 begins with a stone house cracking and falling into a cloud of dust",
+   "concreteVisual": "A wide view of a stone house splitting on a hillside under a rising dust cloud, the part name over it",
+   "onScreenText": "PART 11 / The builder's son",
+   "relationToPrevious": "Cuts from the modern argument to ancient Babylon and the house that starts the story",
+   "addedInformation": "The place and the event the part turns on"
+  }
+ },
+ {
+  "i": 174,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "Hammurabi's stele",
+   "action": "the lens pushes from the whole black column to the carved king and rules",
+   "payoff": "law written in stone 3,700 years ago"
+  },
+  "upClose": {
+   "title": "Babylon",
+   "image": "scenes/antifragile/af-174-stele.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.3,
+    "scale": 2.2
+   },
+   "zoomAt": 61,
+   "lensLabel": "3,700 years",
+   "annotation": {
+    "headline": "Law carved in stone",
+    "detail": "The code of Hammurabi",
+    "side": "right"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-174-stele",
+    "mode": "scene",
+    "prompt": "Eye-level view of a tall black basalt stele in a dim stone hall of ancient Babylon, a seated king relief carved near the top above rows of fine incised grooves, a single shaft of pale light from a high window on camera-left, hard, the pale relief against the black stone at a squint, edges clean, dust motes dirty, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the lens closes on the carved king and rows of grooves of the stele: Hammurabi cut his law into stone",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "In ancient Babylon, 3,700 years ago, Hammurabi carves his code into a massive stele",
+   "concreteVisual": "A tall black basalt column in a dim hall; the lens pushes up to the carved king and the rows of grooves",
+   "onScreenText": "Babylon / 3,700 years / Law carved in stone / The code of Hammurabi",
+   "relationToPrevious": "From the collapsing house to the law that governs it",
+   "addedInformation": "Places the story: the stele and the law written on it"
+  }
+ },
+ {
+  "i": 175,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "the builder's corner-cutting and what follows",
+   "action": "three shards in cause order: thin foundation, storm, collapse",
+   "payoff": "cheap foundation causes the fall"
+  },
+  "comicStrip": {
+   "layout": "fragments",
+   "direction": "ltr",
+   "verbStamp": "cuts corners",
+   "title": "Rule 229",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Thin foundation",
+     "image": "scenes/antifragile/af-175-foundation.png",
+     "tone": "accent",
+     "at": 44
+    },
+    {
+     "step": "2",
+     "title": "Storm comes",
+     "image": "scenes/antifragile/af-175-storm.png",
+     "tone": "neutral",
+     "at": 185
+    },
+    {
+     "step": "3",
+     "title": "House falls",
+     "image": "scenes/antifragile/af-175-fall.png",
+     "tone": "danger",
+     "at": 295
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-175-foundation",
+    "mode": "scene",
+    "prompt": "Eye-level view into a shallow trench where a stone house wall rises on a thin bed of loose rubble, a small leather bag of coins sitting on a block beside it, hard midday sun from camera-right, dark trench shadow, the pale wall against dark earth at a squint, dirty edges, empty of people"
+   },
+   {
+    "id": "af-175-storm",
+    "mode": "scene",
+    "prompt": "a pale stone house on a hillside under a dark dramatic cloudy sky, a bent tree, cold light through a gap in the cloud on camera-right, wide"
+   },
+   {
+    "id": "af-175-fall",
+    "mode": "scene",
+    "prompt": "Eye-level view of the same stone house in the storm, its front wall buckling and the roof sagging inward, a cloud of dust and rain, cold light from camera-right, the pale dust against dark cloud, dirty edges, empty of people"
+   }
+  ],
+  "explainedBy": "cause to effect in three shards: a corner cut in the foundation, a storm, the house collapsing",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Under rule 229 a builder who cuts corners on the foundation sees the house collapse in a storm",
+   "concreteVisual": "Three angled shards: a shallow foundation with a coin bag, a storm over the house, the wall buckling",
+   "onScreenText": "Rule 229 / Thin foundation / Storm comes / House falls / cuts corners",
+   "relationToPrevious": "The first beat of the story told as a chain of three deeds",
+   "addedInformation": "Cause chain in order: saved money, storm, collapse"
+  }
+ },
+ {
+  "i": 176,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "the builder walking away from the ruin",
+   "action": "the builder stands calm before the rubble, the loss named, no penalty",
+   "payoff": "the builder pays nothing while the merchant died"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/af-176-rubble.png",
+    "dim": 0.25,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Merchant dies. Builder walks.",
+    "at": 81
+   },
+   "actors": [
+    {
+     "id": "builder",
+     "image": "scenes/antifragile/af-176-builder.png",
+     "x": 1200,
+     "y": 790,
+     "height": 760,
+     "enter": "right",
+     "at": 0,
+     "plane": "mid",
+     "action": "calm"
+    }
+   ],
+   "props": [],
+   "callout": "No fine, no suit",
+   "calloutAt": 162,
+   "shotScale": "medium",
+   "focus": "builder"
+  },
+  "assetRequests": [
+   {
+    "id": "af-176-rubble",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of the ruin of a large stone house, a heap of broken blocks and a splintered roof beam under settling pale dust, flat grey dawn light from the left, hard, the pale dust against a dark hillside at a squint, a clean open space at the right for a standing figure, no people"
+   },
+   {
+    "id": "af-176-builder",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a sturdy Babylonian craftsman in his 40s, black curly beard, plain brown tunic, dusty hands, a plumb line in one hand, standing calm with an untroubled face, painterly cinema style"
+   }
+  ],
+  "explainedBy": "the builder stands untouched before the ruin while the banner names the merchant's death and his freedom from any penalty",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The merchant dies in the collapse, yet the builder pays no fine and is not sued",
+   "concreteVisual": "The builder stands calm beside the ruin of the house; the merchant is not drawn",
+   "onScreenText": "Merchant dies. Builder walks. / No fine, no suit",
+   "relationToPrevious": "Moves from the collapse to its aftermath and the unfair result",
+   "addedInformation": "The legal outcome, shown as an untroubled builder at the ruin"
+  }
+ },
+ {
+  "i": 177,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "the owner's loss and the builder's loss",
+   "action": "two halves joined by one line: equal downside",
+   "payoff": "the builder bears the same loss as the owner"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "title": "Aligned risk",
+   "matchLine": {
+    "y": 0.55,
+    "style": "axis",
+    "label": "equal"
+   },
+   "columns": [
+    {
+     "heading": "The owner's loss",
+     "image": "scenes/antifragile/af-177-ruinhalf.png",
+     "tone": "danger",
+     "focalY": 0.55,
+     "highlight": "Everything"
+    },
+    {
+     "heading": "The builder's loss",
+     "image": "scenes/antifragile/af-177-emptybench.png",
+     "tone": "danger",
+     "focalY": 0.55,
+     "highlight": "The same"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-177-ruinhalf",
+    "mode": "scene",
+    "prompt": "Eye-level view of a heap of broken stone blocks and a snapped roof beam under pale dust, flat grey light from above, dark hillside behind, the pale dust against dark at a squint, dirty edges, empty of people"
+   },
+   {
+    "id": "af-177-emptybench",
+    "mode": "scene",
+    "prompt": "Eye-level view of an empty stone workshop: a wooden bench with a mallet and a chisel, a plumb line hanging still from a hook, a single shaft of cold light from a high window on camera-left, hard, the plumb line against the dark wall at a squint, clean edges, empty of people"
+   }
+  ],
+  "explainedBy": "the ruin on one side and the builder's empty workshop on the other: the downside is the same on both",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Under the code the builder is put to death: his downside equals the owner's",
+   "concreteVisual": "Two halves split on one line: the ruin and the builder's empty workshop with a still plumb line",
+   "onScreenText": "Aligned risk / The owner's loss / The builder's loss / equal",
+   "relationToPrevious": "The punishment is shown by what is left behind, never the act",
+   "addedInformation": "Risk alignment as two equal losses"
+  }
+ },
+ {
+  "i": 178,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "how the builder's stake produces a safe house",
+   "action": "three steps drawn in order with a picture on each",
+   "payoff": "a life at stake yields an overbuilt foundation that survives an earthquake",
+   "mechanismSpec": {
+    "cause": "the builder's own life depends on the house",
+    "mechanism": [
+     "he overengineers the foundation"
+    ],
+    "effect": "the house withstands an earthquake"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "title": "Why it stands",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "His life is at stake",
+     "image": "scenes/antifragile/af-178-plumb.png",
+     "tone": "accent",
+     "at": 10
+    },
+    {
+     "label": "Foundation overbuilt",
+     "image": "scenes/antifragile/af-178-blocks.png",
+     "tone": "accent",
+     "at": 78
+    },
+    {
+     "label": "Earthquake: still standing",
+     "image": "scenes/antifragile/af-178-standing.png",
+     "tone": "positive",
+     "at": 147
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-178-plumb",
+    "mode": "scene",
+    "prompt": "Close eye-level view of a brass plumb weight on a cord hanging over a deep stone foundation trench, warm key light from camera-left, hard, the bright weight against the dark trench at a squint, clean edges, empty of people"
+   },
+   {
+    "id": "af-178-blocks",
+    "mode": "scene",
+    "prompt": "Eye-level view into a trench packed with huge interlocked squared stone blocks, deep and wide, warm side light from camera-right, hard, pale blocks against dark earth at a squint, edges dirty with dust, empty of people"
+   },
+   {
+    "id": "af-178-standing",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of a stone house standing intact on a hillside while dust and small stones jump on the road in front of it, cracks in the ground around its walls, warm daylight from camera-left, the pale house against a blue sky at a squint, empty of people"
+   }
+  ],
+  "explainedBy": "cause, mechanism and effect in order: a life at stake leads to an overbuilt foundation, which keeps the house standing in an earthquake",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The builder overengineers the foundation to survive an earthquake because his own life depends on it",
+   "concreteVisual": "Three steps with a picture each: a plumb weight over a trench, huge interlocked blocks, the house still standing as the ground shakes",
+   "onScreenText": "His life is at stake / Foundation overbuilt / Earthquake: still standing",
+   "relationToPrevious": "Explains the aligned risk of the previous beat as a three-step mechanism",
+   "addedInformation": "The cause chain: stake, overbuilding, survival"
+  }
+ },
+ {
+  "i": 179,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "the builder in the doorway of his finished house",
+   "action": "a magazine spread beside the builder: nothing for the owner to audit",
+   "payoff": "skin in the game replaces checking the math"
+  },
+  "editorialSpread": {
+   "image": "scenes/antifragile/af-179-doorway.png",
+   "mediaSide": "left",
+   "kicker": "SKIN IN THE GAME",
+   "headline": "Nothing to audit",
+   "points": [
+    {
+     "label": "No math to check",
+     "detail": "the builder carries the risk",
+     "at": 110,
+     "tone": "accent"
+    }
+   ],
+   "attribution": "Hammurabi's builder"
+  },
+  "assetRequests": [
+   {
+    "id": "af-179-doorway",
+    "mode": "scene",
+    "prompt": "Eye-level medium view of a sturdy Babylonian builder with a black curly beard and a plain brown tunic standing in the arched doorway of a finished stone house, one dusty hand resting on the stone lintel, a plumb line in the other hand, warm daylight from camera-left, hard, his dark tunic against the pale stone at a squint, edges of the stone clean, dust dirty"
+   }
+  ],
+  "explainedBy": "the builder in the door of the house he built: his own risk is the guarantee, so there is no math to check",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "This is skin in the game: you need not check the builder's math because his life is the guarantee",
+   "concreteVisual": "The builder at the door of the finished house beside a spread headline",
+   "onScreenText": "SKIN IN THE GAME / Nothing to audit / No math to check",
+   "relationToPrevious": "Names the principle the story has just shown",
+   "addedInformation": "The principle gets a face: the builder and his house"
+  }
+ },
+ {
+  "i": 180,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "neonNight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "a bank executive on a trading floor above a city",
+   "action": "he stands with an envelope of cash before a wall of screens",
+   "payoff": "huge risk is taken by someone with nothing to lose"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/af-180-floor.png",
+    "dim": 0.25,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Billions at stake",
+    "at": 97
+   },
+   "actors": [
+    {
+     "id": "banker",
+     "image": "scenes/antifragile/af-180-banker.png",
+     "x": 1000,
+     "y": 790,
+     "height": 780,
+     "enter": "left",
+     "at": 0,
+     "plane": "mid",
+     "action": "calm"
+    }
+   ],
+   "props": [],
+   "callout": "Other people's money",
+   "calloutAt": 169,
+   "shotScale": "medium",
+   "focus": "banker"
+  },
+  "assetRequests": [
+   {
+    "id": "af-180-floor",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of a glass bank trading floor at dusk, rows of empty desks, a wall of screens glowing orange and green with abstract rising lines, a view of a city skyline through tall windows, cold blue key light from the windows on camera-left, the glowing wall against the dark floor at a squint, a clean open space at the centre for a standing figure, no people, no text, no lettering"
+   },
+   {
+    "id": "af-180-banker",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a man in his 50s, polished silver hair, navy three-piece suit, red tie, gold cufflinks, holding a thick envelope of cash against his chest, a calm confident smile, standing, painterly cinema style"
+   }
+  ],
+  "explainedBy": "the executive stands calm before the screens: he takes enormous risks with billions that are not his",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A bank executive takes massive, highly complex risks with billions of dollars",
+   "concreteVisual": "A silver-haired banker with a cash envelope before a wall of glowing screens above a city",
+   "onScreenText": "Billions at stake / Other people's money",
+   "relationToPrevious": "Contrast with the builder: the modern risk-taker introduced",
+   "addedInformation": "Introduces the executive and the scale of the bet"
+  }
+ },
+ {
+  "i": 181,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "a bank failure spreading to the economy",
+   "action": "three steps drawn in order, each with a picture",
+   "payoff": "one risky bet shutters the whole economy",
+   "mechanismSpec": {
+    "cause": "the market shifts against the bank's bet",
+    "mechanism": [
+     "the bank blows up"
+    ],
+    "effect": "the global economy shutters"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "title": "The domino",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "Market shifts",
+     "image": "scenes/antifragile/af-181-board.png",
+     "tone": "accent",
+     "at": 14
+    },
+    {
+     "label": "Bank blows up",
+     "image": "scenes/antifragile/af-181-tower.png",
+     "tone": "danger",
+     "at": 69
+    },
+    {
+     "label": "Economy shutters",
+     "image": "scenes/antifragile/af-181-street.png",
+     "tone": "danger",
+     "at": 130
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-181-board",
+    "mode": "scene",
+    "prompt": "Eye-level view of a wall of trading screens showing abstract falling orange lines turning red, cold light from the screens, dark room, the glowing wall against black at a squint, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-181-tower",
+    "mode": "scene",
+    "prompt": "Wide low-angle view of a glass bank tower at dusk with its facade cracked and every window dark, sheets of paper swirling in the air around it, cold blue light from the sky on camera-left, the dark tower against a glowing sky at a squint, dirty edges, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-181-street",
+    "mode": "scene",
+    "prompt": "Eye-level view down a city main street at dusk, every shop front closed behind a pulled-down steel shutter, a single streetlight, cold light, the dark shutters against the pale wet road at a squint, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the chain in order: the market moves, the bank blows up, the shops of the whole economy shutter",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The market shifts, the bank blows up and the global economy shutters",
+   "concreteVisual": "Three steps with a picture each: falling screens, a dark cracked bank tower, a street of shuttered shops",
+   "onScreenText": "Market shifts / Bank blows up / Economy shutters",
+   "relationToPrevious": "Consequence of the executive's bet from the previous beat, as a chain",
+   "addedInformation": "The cause chain from one bet to a shuttered economy"
+  }
+ },
+ {
+  "i": 182,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "contrast",
+   "subject": "who pays and who keeps",
+   "action": "a split between taxpayers at a vault and the executive with his money",
+   "payoff": "the public bears the loss, the executive keeps the gain"
+  },
+  "comparisonGrid": {
+   "layout": "fullBleedSplit",
+   "title": "Who pays, who keeps",
+   "matchLine": {
+    "y": 0.5,
+    "style": "vector",
+    "label": "but"
+   },
+   "columns": [
+    {
+     "heading": "Taxpayers",
+     "image": "scenes/antifragile/af-182-vault.png",
+     "tone": "danger",
+     "focalY": 0.5,
+     "highlight": "Pay the bill"
+    },
+    {
+     "heading": "The executive",
+     "image": "scenes/antifragile/af-182-terrace.png",
+     "tone": "positive",
+     "focalY": 0.5,
+     "highlight": "Keeps $120 million"
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-182-vault",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of a long line of ordinary workers in coats carrying thick envelopes of cash toward an enormous steel bank vault door, grey flat daylight from camera-left, the open dark vault against a pale street at a squint, figures small in frame, edges dirty, no text, no lettering"
+   },
+   {
+    "id": "af-182-terrace",
+    "mode": "scene",
+    "prompt": "Eye-level view of a silver-haired man in a navy suit on a sunlit marble terrace holding a thick envelope of cash, a green hillside and a glass of wine on a table beside him, warm daylight from camera-right, hard, his dark suit against the pale terrace at a squint, clean edges, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the same scene split in two: ordinary people paying the bailout at a vault, the executive on a sunny terrace keeping his money",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Taxpayers bail the bank out while the executive keeps $120 million",
+   "concreteVisual": "A split: a line of workers loading cash into a vault, a banker relaxed on a sunny terrace with an envelope",
+   "onScreenText": "Who pays, who keeps / Taxpayers / The executive / Pay the bill / Keeps $120 million",
+   "relationToPrevious": "The result of the collapse: the cost falls on one side, the reward stays on the other",
+   "addedInformation": "The unequal outcome, side by side"
+  }
+ },
+ {
+  "i": 183,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the courthouse the executive never enters",
+   "action": "a spotlight rests on the empty courthouse steps, a sticker names zero downside",
+   "payoff": "he has all the upside and no downside"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/af-183-courthouse.png",
+   "kenBurns": "pullOut",
+   "framing": "fullBleed",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 960,
+     "cy": 640,
+     "rx": 300,
+     "label": "No charges",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 23
+    }
+   ],
+   "stickers": [
+    {
+     "title": "Upside: all",
+     "subtitle": "Downside: none",
+     "icon": "check",
+     "x": 1500,
+     "y": 820,
+     "rot": -3,
+     "tone": "accent",
+     "at": 116
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-183-courthouse",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of the broad empty stone steps and closed double doors of a columned courthouse, a black limousine pulling away at the far right edge, warm low sun from camera-left, hard, the pale columns against the dark doorway at a squint, clean edges, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the courthouse stands untouched and the limousine drives off: no charges, and the executive is left with all the upside and none of the downside",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "He faces no criminal charges: all the upside and zero downside",
+   "concreteVisual": "A courthouse with empty steps and shut doors, a limousine leaving, a spotlight on the steps",
+   "onScreenText": "No charges / Upside: all / Downside: none",
+   "relationToPrevious": "Closes the executive's story and turns to the next group that acts the same way",
+   "addedInformation": "The legal and financial outcome in one picture"
+  }
+ },
+ {
+  "i": 184,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "private jets landing at an alpine airstrip",
+   "action": "the lens pushes from the snowy valley to the row of jets",
+   "payoff": "the insulated decision makers arrive in comfort"
+  },
+  "upClose": {
+   "title": "Davos",
+   "image": "scenes/antifragile/af-184-jets.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.62,
+    "scale": 2
+   },
+   "zoomAt": 60,
+   "lensLabel": "Switzerland",
+   "annotation": {
+    "headline": "Flown in",
+    "detail": "Insulated policy makers",
+    "side": "left"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-184-jets",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of a snowy alpine airstrip in a mountain valley, a row of white private jets parked on cleared tarmac in the centre, a snow-covered peak behind, crisp daylight from camera-right, hard, the white jets against the dark pine slope at a squint, clean edges, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the lens pushes in on a row of private jets in an alpine valley: the insulated decision makers arrive in comfort",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Bureaucrats and insulated policy makers fly into Switzerland on private jets",
+   "concreteVisual": "A snowy mountain airstrip with a row of white private jets; the lens closes on the jets",
+   "onScreenText": "Davos / Switzerland / Flown in / Insulated policy makers",
+   "relationToPrevious": "Moves from the banker to the policy makers who act the same way",
+   "addedInformation": "The place and the mode of arrival"
+  }
+ },
+ {
+  "i": 185,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "the decree and the return home",
+   "action": "wipe from the table where they decree to the mansion they go back to",
+   "payoff": "they decide, then leave the consequences behind"
+  },
+  "beforeAfterWipe": {
+   "direction": "horizontal",
+   "wipeAt": 110,
+   "before": {
+    "image": "scenes/antifragile/af-185-table.png",
+    "label": "THE DECREE",
+    "headline": "Regulate it or shut it down",
+    "tone": "accent",
+    "focalY": 0.55
+   },
+   "after": {
+    "image": "scenes/antifragile/af-185-mansion.png",
+    "label": "THE RETURN",
+    "headline": "Back to the mansion",
+    "tone": "positive",
+    "focalY": 0.55
+   },
+   "matchLine": {
+    "y": 0.55,
+    "style": "eyeline",
+    "label": "then"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-185-table",
+    "mode": "scene",
+    "prompt": "Eye-level view of a long polished conference table in a timber chalet hall, a single official document and a fountain pen at the centre, rows of empty leather chairs, warm key light from a window on camera-left, hard, the pale paper against the dark table at a squint, clean edges, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-185-mansion",
+    "mode": "scene",
+    "prompt": "Eye-level view of a large stone mansion at dusk with every window lit warm gold, a lawn and a gravel drive in front, a white private jet crossing the dusk sky above, soft key light from the windows, the lit windows against a dark blue sky at a squint, clean edges, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the table where the order is signed, then the mansion they return to: the decision and its distance from the consequences",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "They decree an industry regulated or shut down, then fly back to their mansions",
+   "concreteVisual": "A split: a chalet conference table with a document and pen, then a lit mansion at dusk under a private jet",
+   "onScreenText": "THE DECREE / THE RETURN / Regulate it or shut it down / Back to the mansion",
+   "relationToPrevious": "The two actions in order: the decision, then the return home",
+   "addedInformation": "The decree and the return as a before and after"
+  }
+ },
+ {
+  "i": 186,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a town ruined by the regulation",
+   "action": "spotlights on the shut factory gate and the bread line; a sticker for the untouched paycheck",
+   "payoff": "the town pays, the bureaucrat does not"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/af-186-town.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "spotlightMask",
+   "spotlights": [
+    {
+     "cx": 560,
+     "cy": 560,
+     "rx": 260,
+     "label": "Town destroyed",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 37
+    },
+    {
+     "cx": 1380,
+     "cy": 640,
+     "rx": 240,
+     "label": "Workers starve",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 140
+    }
+   ],
+   "stickers": [
+    {
+     "title": "Paycheck: untouched",
+     "subtitle": "the bureaucrat",
+     "icon": "check",
+     "x": 1480,
+     "y": 260,
+     "rot": 3,
+     "tone": "accent",
+     "at": 234
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-186-town",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of a grey mill-town street at dusk, a huge factory gate at the left chained shut with cold lamps unlit behind it, a long line of thin workers in worn coats at the right queuing at a closed bakery window, cold flat light from the overcast sky, the dark gate against the pale street at a squint, dirty edges, no text, no lettering"
+   }
+  ],
+  "explainedBy": "the shut factory and the hungry line show who pays for the decree, while a sticker marks the bureaucrat's untouched paycheck",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "When the regulations destroy a town and the workers starve, the bureaucrat loses nothing",
+   "concreteVisual": "A grey mill town: a chained factory gate, a line of workers at a closed bakery, a paycheck sticker",
+   "onScreenText": "Town destroyed / Workers starve / Paycheck: untouched",
+   "relationToPrevious": "Follows the decree to its victims",
+   "addedInformation": "The effect of the decree on one side, the immunity on the other"
+  }
+ },
+ {
+  "i": 187,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a huge stack of heavy crates on one thin support",
+   "action": "the lens pushes down to the thin support under the pile",
+   "payoff": "risk piles up unseen when decision makers have nothing at stake"
+  },
+  "upClose": {
+   "title": "Hidden risk",
+   "image": "scenes/antifragile/af-187-stack.png",
+   "zoomTarget": {
+    "x": 0.5,
+    "y": 0.78,
+    "scale": 2.4
+   },
+   "zoomAt": 83,
+   "lensLabel": "Out of sight",
+   "annotation": {
+    "headline": "Risk piles up unseen",
+    "detail": "No skin, no check",
+    "side": "right"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-187-stack",
+    "mode": "scene",
+    "prompt": "Eye-level view of a towering stack of heavy wooden crates in a dark warehouse hall resting on one thin steel post at the base, cold key light from a high window on camera-left, hard, the dark stack against the pale floor at a squint, dust in the beam dirty, edges clean, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "a towering pile on one thin post: with no stake in the outcome, hidden risk accumulates silently",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Decision makers without skin in the game silently accumulate massive hidden risk",
+   "concreteVisual": "A dark warehouse, a huge stack of crates on one thin steel post; the lens drops to the post",
+   "onScreenText": "Out of sight / Risk piles up unseen / No skin, no check",
+   "relationToPrevious": "Generalises the banker and bureaucrat stories into the rule",
+   "addedInformation": "The rule drawn as a pile balanced on one thin support"
+  }
+ },
+ {
+  "i": 188,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "the turkey before Thanksgiving",
+   "action": "spotlights on the calm turkey and the chopping block in shadow",
+   "payoff": "a society that feels safe is waiting for its day 1,000"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/af-188-turkey.png",
+   "kenBurns": "pullOut",
+   "framing": "fullBleed",
+   "markerStyle": "circle",
+   "spotlights": [
+    {
+     "cx": 620,
+     "cy": 640,
+     "rx": 230,
+     "label": "Society",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 19
+    },
+    {
+     "cx": 1400,
+     "cy": 700,
+     "rx": 230,
+     "label": "Thanksgiving",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 83
+    }
+   ],
+   "connectors": [
+    {
+     "from": 0,
+     "to": 1,
+     "verb": "waiting for",
+     "tone": "danger",
+     "at": 111
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-188-turkey",
+    "mode": "scene",
+    "prompt": "Eye-level view of a plump brown turkey with a fanned tail standing calm in a sunny farmyard pen at the left third, a wooden chopping block with a heavy axe resting in the long shadow of a barn at the right third, warm low sun from camera-left, hard, the bright turkey against the dark barn shadow at a squint, clean edges, no people"
+   }
+  ],
+  "explainedBy": "the calm turkey and the chopping block in the barn's shadow: society is the turkey waiting for its Thanksgiving",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "A society whose decision makers have no skin in the game is the turkey waiting for Thanksgiving",
+   "concreteVisual": "A sunny pen: a calm turkey at left, a chopping block with an axe in the barn shadow at right, an arrow between",
+   "onScreenText": "Society / Thanksgiving / waiting for",
+   "relationToPrevious": "Returns to the turkey of the opening to carry the rule to the whole society",
+   "addedInformation": "The turkey image applied to society"
+  }
+ },
+ {
+  "i": 189,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "coldFluorescent",
+  "shotIntent": {
+   "job": "document-quote",
+   "subject": "limited liability as a shield for the reckless",
+   "action": "a spread beside a man sheltered from a storm at his desk",
+   "payoff": "a rule meant to encourage business ends up shielding the reckless"
+  },
+  "editorialSpread": {
+   "image": "scenes/antifragile/af-189-umbrella.png",
+   "mediaSide": "right",
+   "kicker": "LIMITED LIABILITY",
+   "headline": "A shield for the reckless",
+   "points": [
+    {
+     "label": "Made to encourage business",
+     "at": 53,
+     "tone": "neutral"
+    },
+    {
+     "label": "Grew to shelter the failing",
+     "at": 159,
+     "tone": "danger"
+    }
+   ],
+   "attribution": "The final settling of accounts"
+  },
+  "assetRequests": [
+   {
+    "id": "af-189-umbrella",
+    "mode": "scene",
+    "prompt": "Eye-level view of a silver-haired man in a navy suit sitting at a polished desk under a huge steel canopy in the middle of a flooded street while heavy rain pours around him, cold grey light from the storm sky on camera-left, hard, the dry dark suit against pale grey rain at a squint, edges of the canopy clean, rain dirty"
+   }
+  ],
+  "explainedBy": "a man dry under a steel canopy while the street floods: limited liability, made to encourage business, now shelters the people who fail",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Corporate limited liability was meant to encourage business but evolved to protect reckless decision makers from their own failures",
+   "concreteVisual": "A spread: a suited man dry under a steel canopy at his desk in a flooding street, two points beside him",
+   "onScreenText": "LIMITED LIABILITY / A shield for the reckless / Made to encourage business / Grew to shelter the failing",
+   "relationToPrevious": "Closes the skin-in-the-game argument with the legal device that protects it",
+   "addedInformation": "Limited liability as the shield, drawn as a canopy"
+  }
+ },
+ {
+  "i": 190,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "candlelight",
+  "heroMoment": true,
+  "shotIntent": {
+   "job": "chapter-interstitial",
+   "subject": "a thick sealed envelope on a mahogany desk",
+   "action": "the part name rides over the desk and leaves",
+   "payoff": "opens Part 12 on the envelope the book ends on"
+  },
+  "chapterInterstitial": {
+   "variant": "fullBleedMask",
+   "kicker": "PART 12",
+   "title": "The envelope",
+   "bridge": true,
+   "image": "scenes/antifragile/af-190-desk.png"
+  },
+  "assetRequests": [
+   {
+    "id": "af-190-desk",
+    "mode": "scene",
+    "prompt": "a dark wooden desk with a cream envelope at its centre, a brass lamp at the right, warm light, dark shelves behind, eye-level"
+   }
+  ],
+  "explainedBy": "the part opens on the envelope alone on the desk: the object the whole book returns to",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Part 12 begins with a thick sealed envelope in the centre of a mahogany desk",
+   "concreteVisual": "A wide shot of a study at night with the envelope in the lamplight, the part name over it",
+   "onScreenText": "PART 12 / The envelope",
+   "relationToPrevious": "Turns from the argument about risk to the final scene",
+   "addedInformation": "Sets the place and the object of the final scene"
+  }
+ },
+ {
+  "i": 191,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Nero Tulip taking the envelope",
+   "action": "Nero steps to the desk and lifts the envelope",
+   "payoff": "the reader of randomness takes the envelope in his hand"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/af-191-emptydesk.png",
+    "dim": 0.2,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Nero Tulip",
+    "at": 29
+   },
+   "actors": [
+    {
+     "id": "nero",
+     "image": "scenes/antifragile/af-191-nero.png",
+     "x": 760,
+     "y": 790,
+     "height": 780,
+     "enter": "left",
+     "at": 0,
+     "plane": "mid",
+     "action": "stepIn",
+     "poses": [
+      {
+       "at": 179,
+       "image": "scenes/antifragile/af-191-nero-env.png"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "image": "scenes/antifragile/af-191-envelope.png",
+     "x": 1180,
+     "y": 700,
+     "width": 340,
+     "at": 0,
+     "fadeAt": 179,
+     "plane": "mid"
+    }
+   ],
+   "callout": "He picks it up",
+   "calloutAt": 202,
+   "shotScale": "medium",
+   "focus": "nero"
+  },
+  "assetRequests": [
+   {
+    "id": "af-191-emptydesk",
+    "mode": "scene",
+    "prompt": "a bare dark wooden desk with a brass lamp at the right, warm light, dark bookshelves behind, open space at the left, eye-level"
+   },
+   {
+    "id": "af-191-nero",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a lean man in his 40s, wavy dark hair, round glasses, rumpled tweed jacket over a blue shirt, standing with arms at his sides, a thoughtful calm face, painterly cinema style"
+   },
+   {
+    "id": "af-191-nero-env",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a lean man in his 40s, wavy dark hair, round glasses, rumpled tweed jacket over a blue shirt, holding a thick cream sealed envelope in both hands at chest height, a thoughtful calm face, painterly cinema style"
+   },
+   {
+    "id": "af-191-envelope",
+    "mode": "cutout",
+    "prompt": "A thick sealed cream paper envelope lying flat, seen from slightly above, soft shadow, nothing written on it, painterly cinema style"
+   }
+  ],
+  "explainedBy": "Nero steps to the desk and the envelope leaves the wood and ends in his hands",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Nero Tulip walks up to the desk and picks up the envelope",
+   "concreteVisual": "Nero in tweed and round glasses steps to the desk; the envelope on it is gone from the wood and in his hands on the cue",
+   "onScreenText": "Nero Tulip / He picks it up",
+   "relationToPrevious": "Second angle of the hero moment: from the object alone to the man who takes it",
+   "addedInformation": "The person arrives and the envelope changes hands"
+  }
+ },
+ {
+  "i": 192,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a letter opener slitting the envelope",
+   "action": "the lens pushes in on the blade at the top edge of the envelope",
+   "payoff": "the envelope opens on the news of Fat Tony"
+  },
+  "upClose": {
+   "title": "Fat Tony",
+   "image": "scenes/antifragile/af-192-slit.png",
+   "zoomTarget": {
+    "x": 0.55,
+    "y": 0.4,
+    "scale": 2.6
+   },
+   "zoomAt": 62,
+   "lensLabel": "The seal",
+   "annotation": {
+    "headline": "Fat Tony has passed away",
+    "detail": "The barbell man",
+    "side": "left"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-192-slit",
+    "mode": "scene",
+    "prompt": "Close eye-level view of a slim brass letter opener sliding along the top edge of a thick cream envelope on a mahogany desk, a clean cut line opening, warm lamplight from camera-right, hard, the bright brass against the dark wood at a squint, edges clean, paper fibres dirty, only the edge of a hand at the frame side"
+   }
+  ],
+  "explainedBy": "the blade runs along the envelope edge as it opens and the news inside is named: Fat Tony has died",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Nero slices the envelope open; his friend Fat Tony, the barbell man who bet on the Gulf War oil, has passed away",
+   "concreteVisual": "A close view of a brass letter opener opening a thick envelope on the mahogany desk",
+   "onScreenText": "The seal / Fat Tony has passed away / The barbell man",
+   "relationToPrevious": "Third angle: from the man to the opening cut",
+   "addedInformation": "The deed of opening and the news it carries"
+  }
+ },
+ {
+  "i": 193,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "closeUp",
+  "lighting": "candlelight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Nero reading the final statement",
+   "action": "Nero lifts a heavy paper from the envelope and reads",
+   "payoff": "what is in the envelope is Tony's estate statement"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/af-193-desklamp.png",
+    "dim": 0.3,
+    "kenBurns": "pushIn"
+   },
+   "banner": {
+    "text": "Tony's estate",
+    "at": 74
+   },
+   "actors": [
+    {
+     "id": "nero",
+     "image": "scenes/antifragile/af-193-nero-read.png",
+     "x": 960,
+     "y": 810,
+     "height": 830,
+     "enter": "fade",
+     "at": 0,
+     "plane": "mid",
+     "action": "leanIn"
+    }
+   ],
+   "props": [],
+   "callout": "The final statement",
+   "calloutAt": 120,
+   "shotScale": "closeUp",
+   "focus": "nero"
+  },
+  "assetRequests": [
+   {
+    "id": "af-193-desklamp",
+    "mode": "scene",
+    "prompt": "a dark wooden desk with an open cream envelope and a small brass tool beside it, a brass lamp casting a warm pool of light, dark shelves behind"
+   },
+   {
+    "id": "af-193-nero-read",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a lean man in his 40s, wavy dark hair, round glasses, rumpled tweed jacket over a blue shirt, holding a thick sheet of cream paper with rows of fine lines in both hands and reading it intently, painterly cinema style"
+   }
+  ],
+  "explainedBy": "Nero reads the heavy sheet drawn from the envelope: it is the final statement of the estate",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Nero pulls the heavy paper out: the final statement of Tony's estate",
+   "concreteVisual": "Nero in the lamplight reading a thick sheet, the torn envelope on the desk behind him",
+   "onScreenText": "Tony's estate / The final statement",
+   "relationToPrevious": "Fourth angle: from the opening to the reading",
+   "addedInformation": "Reveals what the envelope holds"
+  }
+ },
+ {
+  "i": 194,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "data-proof",
+   "subject": "Fat Tony and his $20 million",
+   "action": "the board states the setup, then the finding, then the lesson",
+   "payoff": "the envelope is the proof of the shape"
+  },
+  "evidenceBoard": {
+   "title": "The final statement",
+   "caseBadge": "ESTATE",
+   "image": "scenes/antifragile/af-194-tony.png",
+   "subject": "Fat Tony",
+   "setup": "Bet on the Gulf War oil",
+   "finding": "Dies and leaves $20 million",
+   "findingHighlight": "$20 million",
+   "lessonHeadline": "The proof of the shape",
+   "lessonDetail": "Prediction never mattered",
+   "revealLessonAt": 142,
+   "tone": "accent",
+   "at": 0
+  },
+  "assetRequests": [
+   {
+    "id": "af-194-tony",
+    "mode": "scene",
+    "prompt": "Eye-level medium view of a very heavy man in his 50s with slicked black hair, a charcoal pinstripe suit with an open collar and a gold chain, seated back in a leather chair at a trading desk with a calm smirk, a steel barrel of crude oil beside the desk, warm key light from a desk lamp on camera-right, hard, the pale shirt against the dark suit at a squint, clean edges"
+   }
+  ],
+  "explainedBy": "one board: the man who bet on the oil dies leaving $20 million, and that figure is the proof of the shape",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Fat Tony has died but leaves $20 million; the envelope is the ultimate proof of the shape",
+   "concreteVisual": "A board with Fat Tony in his chair, the facts of the case and a lesson that appears late",
+   "onScreenText": "ESTATE / Fat Tony / Bet on the Gulf War oil / Dies and leaves $20 million / The proof of the shape",
+   "relationToPrevious": "From the reading of the statement to what it proves",
+   "addedInformation": "The number and the lesson it proves"
+  }
+ },
+ {
+  "i": 195,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "neonNight",
+  "shotIntent": {
+   "job": "mechanism-flow",
+   "subject": "how Tony gained without predicting",
+   "action": "three steps in order: no forecast, the world shakes, the upside lands in his accounts",
+   "payoff": "positioning for shocks, not predicting them",
+   "mechanismSpec": {
+    "cause": "Tony never predicted the specific events",
+    "mechanism": [
+     "the world shakes"
+    ],
+    "effect": "his accounts caught the upside"
+   }
+  },
+  "mechanismChain": {
+   "variant": "linearChain",
+   "title": "No forecast needed",
+   "progressiveStep": true,
+   "steps": [
+    {
+     "label": "No forecast",
+     "image": "scenes/antifragile/af-195-blankpad.png",
+     "tone": "neutral",
+     "at": 14
+    },
+    {
+     "label": "The world shakes",
+     "image": "scenes/antifragile/af-195-shake.png",
+     "tone": "accent",
+     "at": 121
+    },
+    {
+     "label": "Upside caught",
+     "image": "scenes/antifragile/af-195-net.png",
+     "tone": "positive",
+     "at": 216
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-195-blankpad",
+    "mode": "scene",
+    "prompt": "Eye-level view of a trading desk with a blank yellow notepad pushed to the side and a stack of forecast reports shoved off the edge, a green desk lamp, hard warm light from camera-left, the bright notepad against the dark desk at a squint, edges clean, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-195-shake",
+    "mode": "scene",
+    "prompt": "Eye-level view of a trading room as the floor shakes, desks sliding, papers and cups flying through the air, a wall of screens flickering orange, cold light from the screens, the bright papers against the dark room at a squint, dirty edges, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-195-net",
+    "mode": "scene",
+    "prompt": "Eye-level view of a wide steel basket held open under a shower of gold coins pouring from above, every coin landing inside, warm key light from camera-right, hard, the gold against the dark background at a squint, clean edges, empty of people"
+   }
+  ],
+  "explainedBy": "three steps in order: he never forecast, the world shook, and the upside fell into his open accounts",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Tony never predicted events; whenever the world shook his accounts caught the upside",
+   "concreteVisual": "Three pictures in order: a blank notepad, a shaking trading room, an open basket catching gold coins",
+   "onScreenText": "No forecast / The world shakes / Upside caught",
+   "relationToPrevious": "Explains why the statement is proof: how he made it without predicting",
+   "addedInformation": "The mechanism of his gain, step by step"
+  }
+ },
+ {
+  "i": 196,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "medium",
+  "lighting": "starkContrast",
+  "shotIntent": {
+   "job": "before-after-wipe",
+   "subject": "prediction against positioning",
+   "action": "wipe from a forecaster's crystal ball to a strongbox bolted to the floor",
+   "payoff": "the final scorecard is a man who traded prediction for positioning"
+  },
+  "beforeAfterWipe": {
+   "direction": "diagonal",
+   "wipeAt": 140,
+   "before": {
+    "image": "scenes/antifragile/af-196-crystal.png",
+    "label": "PREDICTION",
+    "headline": "Guessing the future",
+    "tone": "danger",
+    "focalY": 0.55
+   },
+   "after": {
+    "image": "scenes/antifragile/af-196-strongbox.png",
+    "label": "POSITIONING",
+    "headline": "Downside bolted down",
+    "tone": "positive",
+    "focalY": 0.55
+   },
+   "matchLine": {
+    "y": 0.55,
+    "style": "axis",
+    "label": "replaced by"
+   }
+  },
+  "assetRequests": [
+   {
+    "id": "af-196-crystal",
+    "mode": "scene",
+    "prompt": "Eye-level view of a glass crystal ball with a hairline crack on a small round table covered in a dark cloth, a thin cold blue light from camera-left, hard, the pale ball against the black cloth at a squint, edges clean, empty of people, no text, no lettering"
+   },
+   {
+    "id": "af-196-strongbox",
+    "mode": "scene",
+    "prompt": "Eye-level view of a heavy steel strongbox bolted by four thick iron bolts to a concrete floor, a wide open steel basket hanging above it catching gold coins, warm key light from camera-right, hard, the dark steel against the pale concrete at a squint, clean edges, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "a cracked crystal ball against a strongbox bolted to the floor: prediction traded for positioning",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "His downside stayed bolted to the floor; the envelope is the scorecard of a man who traded prediction for positioning",
+   "concreteVisual": "A split: a cracked crystal ball, then a steel strongbox bolted to concrete under an open basket",
+   "onScreenText": "PREDICTION / POSITIONING / Guessing the future / Downside bolted down / replaced by",
+   "relationToPrevious": "Names what the previous three steps added up to",
+   "addedInformation": "The trade: prediction for positioning"
+  }
+ },
+ {
+  "i": 197,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "coldFluorescent",
+  "atmosphere": "fog",
+  "shotIntent": {
+   "job": "annotate-place",
+   "subject": "a concave sea wall against ruin",
+   "action": "spotlights on the curved wall and on the storm it holds back",
+   "payoff": "safety comes from a barrier against ruin, not from foresight"
+  },
+  "annotatedScene": {
+   "image": "scenes/antifragile/af-197-seawall.png",
+   "kenBurns": "pushIn",
+   "framing": "fullBleed",
+   "markerStyle": "bracket",
+   "spotlights": [
+    {
+     "cx": 900,
+     "cy": 600,
+     "rx": 320,
+     "label": "Concave barrier",
+     "labelPos": "top",
+     "tone": "positive",
+     "at": 81
+    },
+    {
+     "cx": 1500,
+     "cy": 420,
+     "rx": 260,
+     "label": "Ruin kept out",
+     "labelPos": "top",
+     "tone": "danger",
+     "at": 162
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-197-seawall",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of a curved concrete sea wall bending inward around a small harbour of fishing boats, huge grey storm waves breaking against its outer face at the right, cold flat light from the overcast sky on camera-left, the pale wall against the dark water at a squint, clean wall edges, spray dirty, empty of people, no text, no lettering"
+   }
+  ],
+  "explainedBy": "a curved wall holds the storm out of a harbour: a barrier against ruin, not a forecast of the storm",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The world is unpredictable so safety is a concave barrier against ruin, not foresight",
+   "concreteVisual": "A curved sea wall around a harbour with storm waves breaking on it, two bracketed spotlights",
+   "onScreenText": "Concave barrier / Ruin kept out",
+   "relationToPrevious": "Draws the rule the scorecard supports",
+   "addedInformation": "The principle as a physical barrier"
+  }
+ },
+ {
+  "i": 198,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "warmDaylight",
+  "shotIntent": {
+   "job": "comic-strip",
+   "subject": "cap the loss, open to chaos, the weak filtered out",
+   "action": "three panels in order: bolted box, storm over the open field, the strong tree standing",
+   "payoff": "a capped loss lets volatility filter out the weak and reward the strong"
+  },
+  "comicStrip": {
+   "layout": "triptych",
+   "title": "Cap, then open",
+   "panels": [
+    {
+     "step": "1",
+     "title": "Cap the loss",
+     "image": "scenes/antifragile/af-198-capped.png",
+     "tone": "accent",
+     "at": 17
+    },
+    {
+     "step": "2",
+     "title": "Open to chaos",
+     "image": "scenes/antifragile/af-198-storm.png",
+     "tone": "neutral",
+     "at": 131
+    },
+    {
+     "step": "3",
+     "title": "Weak out, strong rewarded",
+     "image": "scenes/antifragile/af-198-field.png",
+     "tone": "positive",
+     "at": 242
+    }
+   ]
+  },
+  "assetRequests": [
+   {
+    "id": "af-198-capped",
+    "mode": "scene",
+    "prompt": "Eye-level view of a steel strongbox bolted to a concrete floor beside a wide open door onto a grey storm sky, hard light from the doorway on camera-right, the dark box against the pale door at a squint, clean edges, empty of people"
+   },
+   {
+    "id": "af-198-storm",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of an open grass field under a huge storm sky, wind bending the grass in one direction, a lone oak at the left and a thin dead tree at the right, hard cold light from a gap in the cloud on camera-left, the dark trees against pale grass at a squint, empty of people"
+   },
+   {
+    "id": "af-198-field",
+    "mode": "scene",
+    "prompt": "Wide eye-level view of the same field after the storm, the thin dead tree snapped and lying on the grass at the right, the lone oak standing at the left with fresh green shoots, warm low sun from camera-left, the green oak against the pale sky at a squint, empty of people"
+   }
+  ],
+  "explainedBy": "three panels: the loss is capped, the field is opened to the storm, and the storm breaks the weak tree while the oak stands and grows",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "Cap your losses, then open yourself to the convex chaos that filters out the weak and rewards the strong",
+   "concreteVisual": "Three panels: a bolted box by an open door, a storm over a field with two trees, the field after with the weak tree down and the oak sprouting",
+   "onScreenText": "Cap the loss / Open to chaos / Weak out, strong rewarded",
+   "relationToPrevious": "Gives the rule its order: cap, open, filter",
+   "addedInformation": "The order of the strategy, shown as one storm"
+  }
+ },
+ {
+  "i": 199,
+  "concept": null,
+  "diagram": null,
+  "callout": null,
+  "cast": [],
+  "shotScale": "wide",
+  "lighting": "noirSpotlight",
+  "shotIntent": {
+   "job": "cutout-drama",
+   "subject": "Fat Tony standing calm before the storm",
+   "action": "Tony stands relaxed at a window while the storm passes over the city behind him",
+   "payoff": "he stood firm, accepted the disorder and left his options open"
+  },
+  "cutoutStage": {
+   "backdrop": {
+    "image": "scenes/antifragile/af-199-window.png",
+    "dim": 0.2,
+    "kenBurns": "pullOut"
+   },
+   "banner": {
+    "text": "Options left open",
+    "at": 119
+   },
+   "actors": [
+    {
+     "id": "tony",
+     "image": "scenes/antifragile/af-199-tony.png",
+     "x": 960,
+     "y": 800,
+     "height": 800,
+     "enter": "fade",
+     "at": 0,
+     "plane": "mid",
+     "action": "calm"
+    }
+   ],
+   "props": [],
+   "callout": "Which he did",
+   "calloutAt": 212,
+   "shotScale": "wide",
+   "focus": "tony"
+  },
+  "assetRequests": [
+   {
+    "id": "af-199-window",
+    "mode": "scene",
+    "prompt": "a dark room with a large window onto a city skyline under dark storm clouds, cold blue light from the sky on camera-right, open space at the centre, wide"
+   },
+   {
+    "id": "af-199-tony",
+    "mode": "cutout",
+    "prompt": "Full-body fictional character: a very heavy man in his 50s with slicked black hair, a charcoal pinstripe suit with an open collar and a gold chain, standing relaxed with hands in his pockets and a calm smirk, painterly cinema style"
+   }
+  ],
+  "explainedBy": "Tony stands relaxed before the storm: he accepted the disorder and kept his options open to it",
+  "noVisual": null,
+  "storyboard": {
+   "claim": "The only task left is to stand firm, accept disorder and leave options open to chaos, which he did",
+   "concreteVisual": "Fat Tony calm at a huge window, a storm over the city behind him",
+   "onScreenText": "Options left open / Which he did",
+   "relationToPrevious": "Final image of the book: the man who lived the argument",
+   "addedInformation": "Closes on the person who embodies the strategy"
+  }
+ }
+]

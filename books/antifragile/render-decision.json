@@ -1,0 +1,33 @@
+{
+  "note": "Operator render decisions: quality-debt acceptances (--accept-quality-debt) and production render authorizations (--authorize-render), each bound to one render input. BLOCK findings are never accepted.",
+  "decisions": [
+    {
+      "kind": "render-authorization",
+      "at": "2026-12-15T11:56:53.206Z",
+      "commit": "c8975244",
+      "tools": "c8975244",
+      "pin": "c8975244fc1f",
+      "configHash": "366291abfaa7e7ee",
+      "renderInputHash": "a2a4629abc32a82c",
+      "reason": "bütn github hesaplarında render başlat ve youtube a hazırla",
+      "keys": [],
+      "preview": {
+        "state": "READY",
+        "at": "2026-12-15T10:18:27.744Z",
+        "mute": {
+          "label": "final",
+          "sample": "fresh",
+          "n": 30,
+          "wrong": 0,
+          "dead": 2,
+          "adds": 21,
+          "pass": true
+        }
+      },
+      "quality": {
+        "status": "PASS",
+        "reviews": 0
+      }
+    }
+  ]
+}

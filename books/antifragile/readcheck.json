@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-15T09:49:47.579Z",
+  "n": 200,
+  "total": 200,
+  "sources": [
+    "readcheck",
+    "recheck-1",
+    "recheck-2",
+    "recheck-3"
+  ],
+  "evidence": {
+    "status": "OK",
+    "signals": [
+      "full run: readers 1: 140 items written 43 s after the input (a fresh reader needs >= 105 s)",
+      "full run: judges 1: 140 items written 38 s after the input (a fresh reader needs >= 105 s)",
+      "full run: readers 2: 60 items written 29 s after the input (a fresh reader needs >= 45 s)",
+      "full run: judges 2: 60 items written 34 s after the input (a fresh reader needs >= 45 s)"
+    ]
+  },
+  "binding": "BOUND",
+  "tallied": {
+    "baseRun": "antifragile-prep-0de1311c7934",
+    "folders": {
+      "readcheck": {
+        "run": "antifragile-prep-0de1311c7934",
+        "evidenceSha256": "cd28ee072bd3f181d50aa13f31fe5200a41532f89f1e043c2eb2096675f396b8"
+      },
+      "recheck-1": {
+        "run": "antifragile-prep-e2120b7205de",
+        "evidenceSha256": "3286b76274a91f0031eefa799cc224d1c518810f7cabed09a0cedc3eb00ca61d"
+      },
+      "recheck-2": {
+        "run": "antifragile-prep-b37222653c62",
+        "evidenceSha256": "04bb9296c3d7d6f4eb5b954a619874f85dfdcc94e20782a021d5c2a1774eaf5c"
+      },
+      "recheck-3": {
+        "run": "antifragile-prep-e8ace97d63c7",
+        "evidenceSha256": "f964a0492c25a4b22c0ac5df9e9656d4eb089d42d3f42e4a24ef59c4995c33ee"
+      }
+    }
+  },
+  "totals": {
+    "CORRECT": 172,
+    "NEUTRAL": 28,
+    "WRONG": 0
+  },
+  "wrongRate": 0,
+  "blame": {
+    "nothing-fits": 5,
+    "people": 8,
+    "words": 13,
+    "diagram": 1,
+    "icon": 1
+  },
+  "iconBlame": {},
+  "beats": [
+    {
+      "i": 5,
+      "verdict": "NEUTRAL",
+      "blame": "nothing-fits",
+      "why": "Generic one package with no counter or tape detail.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 6,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Silent figure with no text conveys nothing of the stamping clerk.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 12,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess garbles the point that the green ink does not exist.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 16,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Unlabelled figure does not show Damocles at the banquet.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 22,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Unlabelled figure does not show Hercules and the hydra.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 25,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Figure gives no cue of people mistaking themselves for the anvil.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 29,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Vague bound-to label misses the king vowing to crush his son.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 34,
+      "verdict": "NEUTRAL",
+      "blame": "diagram",
+      "why": "Comparison names the items but not that the weight is identical.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 38,
+      "verdict": "NEUTRAL",
+      "blame": "nothing-fits",
+      "why": "Empty cutout stage with no words; guess says nothing about smooth traffic or planners.",
+      "from": "recheck-2",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 47,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess mixes the vault step into a need rather than a contrast.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 52,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Random cafe label suggests starting there, not avoiding it.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 54,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess invents astronauts and misses the tourist watching TV.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 57,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Only a window label, no grandmother shown.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 59,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "'Terrified of her' lacks who is terrified (militia men), so the guess is vague.",
+      "from": "recheck-2",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 64,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess misses the turkey and the statistician-turkey irony.",
+      "from": "recheck-2",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 80,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess omits that suppression stores up bigger trouble.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 83,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Question about built for heat is vague about the forest fire.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 116,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Bare question gives no sense of experts being dangerous.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 126,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Little shown beyond someone asking.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 129,
+      "verdict": "NEUTRAL",
+      "blame": "icon",
+      "why": "Lecture shown but no birds, so the illusion is lost.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 132,
+      "verdict": "NEUTRAL",
+      "blame": "people",
+      "why": "Name label only, no sense of mockery or poverty.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 147,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess garbles Nothing as losing nothing, muddling the rehearsal of total loss.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 152,
+      "verdict": "NEUTRAL",
+      "blame": "nothing-fits",
+      "why": "Only a label shows; the middle-path point is not conveyed.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 158,
+      "verdict": "NEUTRAL",
+      "blame": "nothing-fits",
+      "why": "Only a chapter title; the old book vs e-reader contrast is absent.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 172,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess reads chronic stress removal but misses builders bearing consequences.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 173,
+      "verdict": "NEUTRAL",
+      "blame": "nothing-fits",
+      "why": "Chapter title only; the collapsing house is not conveyed.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 188,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Turkey waiting for Thanksgiving is only vaguely read as society paying.",
+      "from": "readcheck",
+      "concept": null,
+      "callout": null
+    },
+    {
+      "i": 199,
+      "verdict": "NEUTRAL",
+      "blame": "words",
+      "why": "Guess is circular and misses standing firm and accepting disorder.",
+      "from": "recheck-2",
+      "concept": null,
+      "callout": null
+    }
+  ]
+}

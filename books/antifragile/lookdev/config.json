@@ -1,0 +1,357 @@
+{
+  "meta": {
+    "slug": "antifragile",
+    "title": "Antifragile: Things That Gain from Disorder",
+    "author": "Nassim Nicholas Taleb",
+    "genre": "nonfiction",
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "durationInFrames": 1641,
+    "multiplane": true,
+    "cinema": 4,
+    "lookdev": true,
+    "hud": {
+      "enabled": false
+    },
+    "artDirection": {
+      "stylePack": "swissModernist",
+      "style": "anamorphic widescreen cinema frame, painterly cinematic lighting, shallow depth, lens bloom, phthalo green, cadmium orange and lead white color palette",
+      "mood": "swissBauhaus",
+      "polarity": "dark",
+      "typography": "condensed",
+      "annotationStyle": "bracket",
+      "nodeShape": "hex",
+      "layoutGrammar": "swissPoster",
+      "transitionFamily": "print",
+      "captionAlign": "left",
+      "captionStyle": "editorialBar",
+      "surfaceFinish": "studioClean",
+      "castMode": "illustrated",
+      "captions": "minimal",
+      "hud": "off",
+      "motionDoctrine": true,
+      "palette": {
+        "bg": "#031D00",
+        "bgAlt": "#062A00",
+        "surface": "#13370A",
+        "surfaceBorder": "#35502F",
+        "ink": "#E0F1DD",
+        "muted": "#B2C8AD",
+        "accent": "#FFAA79",
+        "accent2": "#D4BC78",
+        "danger": "#EF6661",
+        "positive": "#62BB78"
+      },
+      "fontDisplay": "\"Bebas Neue\"",
+      "fontBody": "\"Inter\"",
+      "dnaMedium": "anamorphicCinema",
+      "dnaTexture": "filmGrain",
+      "frame": "anamorphic239",
+      "captionArch": "condensedCaps",
+      "captionRecipe": {
+        "face": "displayRoman",
+        "size": 41,
+        "block": "box",
+        "align": "center",
+        "mark": "color",
+        "edge": "leftBar"
+      },
+      "cinematography": {
+        "editingStyle": "documentaryJump",
+        "cameraTempo": "observational",
+        "colorContract": {
+          "baseLight": "lowKey",
+          "actShiftHueDelta": 12,
+          "flashbackGrade": "coolFade",
+          "spotAccent": "accent2"
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "durationFrames": 171,
+      "shotScale": "wide",
+      "lighting": "noirSpotlight",
+      "hud": {
+        "hidden": true
+      },
+      "hookPoster": {
+        "kicker": "ANTIFRAGILE",
+        "setup": "What most people believe about this book",
+        "payoff": "Antifragile just means resilient?",
+        "payoffCue": "resilient",
+        "changeCue": "resilient",
+        "beforeImage": "scenes/antifragile/lookdev-hook-one-box.png",
+        "afterImage": "scenes/antifragile/lookdev-hook-two-boxes.png",
+        "beforeLabel": "ROBUST",
+        "afterLabel": "ANTIFRAGILE",
+        "anomalyBadge": "Not the same thing",
+        "revealMode": "wipe",
+        "tone": "accent"
+      },
+      "id": "lookdev-hook",
+      "fromFrame": 0
+    },
+    {
+      "durationFrames": 210,
+      "shotScale": "twoShot",
+      "lighting": "noirSpotlight",
+      "cutoutStage": {
+        "backdrop": {
+          "image": "scenes/antifragile/lookdev-trading-room.png",
+          "dim": 0.25,
+          "kenBurns": "pushIn"
+        },
+        "banner": {
+          "text": "SHAPE, NOT FORECAST",
+          "at": 10
+        },
+        "actors": [
+          {
+            "id": "tony",
+            "image": "scenes/antifragile/lookdev-tony.png",
+            "x": 620,
+            "y": 760,
+            "height": 760,
+            "enter": "left",
+            "at": 0,
+            "plane": "mid",
+            "action": "calm",
+            "says": {
+              "text": "I just need the right shape.",
+              "at": 40,
+              "side": "right",
+              "tone": "accent"
+            }
+          },
+          {
+            "id": "analyst",
+            "image": "scenes/antifragile/lookdev-analyst.png",
+            "x": 1300,
+            "y": 760,
+            "height": 720,
+            "flip": true,
+            "enter": "right",
+            "at": 10,
+            "plane": "mid",
+            "action": "overwhelmed"
+          }
+        ],
+        "props": [],
+        "callout": "Capped loss, open upside",
+        "calloutAt": 80,
+        "shotScale": "twoShot",
+        "focus": "tony"
+      },
+      "id": "lookdev-tony-stage",
+      "fromFrame": 171
+    },
+    {
+      "durationFrames": 210,
+      "shotScale": "wide",
+      "lighting": "starkContrast",
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-barbell.png",
+        "kenBurns": "pushIn",
+        "framing": "fullBleed",
+        "markerStyle": "spotlightMask",
+        "spotlights": [
+          {
+            "cx": 430,
+            "cy": 540,
+            "rx": 210,
+            "label": "Safe end",
+            "labelPos": "top",
+            "tone": "accent",
+            "at": 20
+          },
+          {
+            "cx": 1490,
+            "cy": 540,
+            "rx": 210,
+            "label": "Wild end",
+            "labelPos": "top",
+            "tone": "accent",
+            "at": 70
+          },
+          {
+            "cx": 960,
+            "cy": 545,
+            "rx": 230,
+            "ry": 90,
+            "label": "Nothing in the middle",
+            "labelPos": "bottom",
+            "tone": "danger",
+            "at": 120
+          }
+        ]
+      },
+      "id": "lookdev-barbell",
+      "fromFrame": 381
+    },
+    {
+      "durationFrames": 210,
+      "shotScale": "medium",
+      "lighting": "warmDaylight",
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-turkey.png",
+        "kenBurns": "pullOut",
+        "framing": "fullBleed",
+        "markerStyle": "circle",
+        "spotlights": [
+          {
+            "cx": 780,
+            "cy": 560,
+            "rx": 200,
+            "label": "Day 1,000: safest day",
+            "labelPos": "top",
+            "tone": "positive",
+            "at": 20
+          },
+          {
+            "cx": 1330,
+            "cy": 620,
+            "rx": 170,
+            "label": "The farmer's grain",
+            "labelPos": "right",
+            "tone": "danger",
+            "at": 90
+          }
+        ],
+        "connectors": [
+          {
+            "from": 1,
+            "to": 0,
+            "verb": "holds the option",
+            "tone": "danger",
+            "at": 130
+          }
+        ]
+      },
+      "id": "lookdev-turkey",
+      "fromFrame": 591
+    },
+    {
+      "durationFrames": 210,
+      "shotScale": "medium",
+      "lighting": "coldFluorescent",
+      "editorialSpread": {
+        "image": "scenes/antifragile/lookdev-clinic.png",
+        "mediaSide": "left",
+        "kicker": "PART 6",
+        "headline": "The healer's hand",
+        "quote": "The doctor needs to cut to get paid.",
+        "points": [
+          {
+            "label": "389 children",
+            "detail": "1930s New York clinic",
+            "at": 30
+          },
+          {
+            "label": "174, then 99, then 52",
+            "detail": "each new doctor finds new tonsils to cut",
+            "at": 70,
+            "tone": "accent"
+          }
+        ],
+        "attribution": "Antifragile, Part 6"
+      },
+      "id": "lookdev-healer",
+      "fromFrame": 801
+    },
+    {
+      "durationFrames": 240,
+      "shotScale": "wide",
+      "lighting": "auto",
+      "diagram": {
+        "type": "spectrum",
+        "title": "Which way does the payoff bend?",
+        "labels": [
+          "Concave: gains capped, loss open",
+          "Convex: loss capped, gains open"
+        ],
+        "values": [
+          0.85
+        ],
+        "at": 20
+      },
+      "id": "lookdev-convexity",
+      "fromFrame": 1011
+    },
+    {
+      "durationFrames": 240,
+      "shotScale": "closeUp",
+      "lighting": "noirSpotlight",
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-oil.png",
+        "kenBurns": "pushIn",
+        "framing": "fullBleed",
+        "markerStyle": "pin",
+        "spotlights": [
+          {
+            "cx": 650,
+            "cy": 560,
+            "rx": 210,
+            "label": "Maximum loss: $300,000",
+            "labelPos": "top",
+            "tone": "danger",
+            "at": 20
+          },
+          {
+            "cx": 1350,
+            "cy": 480,
+            "rx": 240,
+            "label": "Upside: open",
+            "labelPos": "top",
+            "tone": "positive",
+            "at": 90
+          }
+        ],
+        "stickers": [
+          {
+            "title": "$300,000 → $18 million",
+            "subtitle": "January 1991",
+            "icon": "spark",
+            "x": 1450,
+            "y": 820,
+            "rot": -3,
+            "tone": "accent",
+            "at": 140
+          }
+        ]
+      },
+      "id": "lookdev-fat-tony-bet",
+      "fromFrame": 1251
+    },
+    {
+      "durationFrames": 150,
+      "shotScale": "closeUp",
+      "lighting": "noirSpotlight",
+      "thumbnailHero": true,
+      "annotatedScene": {
+        "image": "scenes/antifragile/lookdev-cup.png",
+        "kenBurns": "none",
+        "framing": "fullBleed",
+        "markerStyle": "circle",
+        "spotlights": [
+          {
+            "cx": 960,
+            "cy": 560,
+            "rx": 260,
+            "label": "Fragile",
+            "labelPos": "top",
+            "tone": "danger",
+            "at": 0
+          }
+        ]
+      },
+      "id": "lookdev-thumb",
+      "fromFrame": 1491
+    }
+  ],
+  "captions": [],
+  "promises": [],
+  "audioEvents": []
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "antifragile",
+  "outDir": "scenes/antifragile",
+  "artLock": "anamorphic widescreen cinema frame, painterly cinematic lighting, shallow depth, lens bloom, phthalo green, cadmium orange and lead white color palette",
+  "scenes": [
+    {
+      "id": "lookdev-hook-one-box",
+      "prompt": "A sealed brown cardboard shipping box with a red stamp glyph of a wine glass on its side, sitting on a cold steel post-office counter, single hard overhead light, dark green shadows, empty of people",
+      "mode": "scene"
+    },
+    {
+      "id": "lookdev-hook-two-boxes",
+      "prompt": "Two brown cardboard shipping boxes on a steel post-office counter, one with a red wine glass stamp and one with a green upward arrow stamp, hard overhead light, dark green shadows, empty of people",
+      "mode": "scene"
+    },
+    {
+      "id": "lookdev-trading-room",
+      "prompt": "An empty 1991 commodities trading room at dusk, rows of desks with glowing green lamps, a steel oil barrel by the window, anamorphic cinema frame, no people",
+      "mode": "scene"
+    },
+    {
+      "id": "lookdev-tony",
+      "prompt": "Full-body fictional character: a very heavy man in his 50s with slicked black hair, charcoal pinstripe suit, open collar, gold chain, calm smirk, standing relaxed, painterly cinema style",
+      "mode": "cutout",
+      "cutout": true
+    },
+    {
+      "id": "lookdev-analyst",
+      "prompt": "Full-body fictional character: a thin anxious analyst in his 30s with round glasses, grey suit, clutching a stack of printed charts against his chest, painterly cinema style",
+      "mode": "cutout",
+      "cutout": true
+    },
+    {
+      "id": "lookdev-barbell",
+      "prompt": "A steel barbell resting on a rubber gym floor with heavy iron plates only at both far ends and a bare bar in the middle, bare concrete wall, one harsh side light, wide anamorphic framing, empty of people",
+      "mode": "scene"
+    },
+    {
+      "id": "lookdev-turkey",
+      "prompt": "A plump brown turkey standing in a sunny farmyard beside a tin bowl of golden grain, a red barn and a wooden fence behind it, calm golden hour light, painterly cinematic",
+      "mode": "scene"
+    },
+    {
+      "id": "lookdev-clinic",
+      "prompt": "A 1930s clinic examination room: an empty leather examination chair under a bright round lamp, a tray of steel instruments, tiled wall, cold light, empty of people",
+      "mode": "scene"
+    },
+    {
+      "id": "lookdev-oil",
+      "prompt": "A steel oil barrel beside a folded paper sheet on a dark desk, a blurred trading board glowing orange behind, 1991 mood, anamorphic cinema frame, empty of people",
+      "mode": "scene"
+    },
+    {
+      "id": "lookdev-cup",
+      "prompt": "A single white porcelain coffee cup on a wooden table that is shaking, a hairline crack running down the cup, dark phthalo green background, hard rim light, cadmium orange glow behind, empty of people",
+      "mode": "scene"
+    }
+  ]
+}

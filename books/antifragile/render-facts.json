@@ -1,0 +1,124 @@
+{
+  "note": "Three facts per run: technical (output file), quality (firewall PASS/FAIL), decision (operator). Append-only; FAIL records are never removed.",
+  "runs": [
+    {
+      "at": "2026-12-15T11:57:24.006Z",
+      "kind": "preflight",
+      "mode": "production",
+      "commit": "c8975244",
+      "tools": "c8975244",
+      "pin": "c8975244fc1f",
+      "configHash": "366291abfaa7e7ee",
+      "renderInputHash": "a2a4629abc32a82c",
+      "quality": {
+        "status": "PASS",
+        "blocks": 0,
+        "reviews": 0
+      },
+      "preview": {
+        "state": "READY",
+        "covered": false,
+        "mute": {
+          "label": "final",
+          "sample": "fresh",
+          "n": 30,
+          "wrong": 0,
+          "dead": 2,
+          "adds": 21,
+          "pass": true
+        }
+      },
+      "decision": {
+        "kind": "PASS",
+        "ok": true,
+        "accepted": false,
+        "reason": null,
+        "covered": 0,
+        "newFindings": 0,
+        "goneFindings": 0
+      },
+      "authorization": {
+        "at": "2026-12-15T11:56:53.206Z",
+        "recordedNow": true,
+        "kind": "render-authorization"
+      },
+      "technical": "NOT_RUN",
+      "credentials": {
+        "ok": true,
+        "source": "main checkout (read in place, not copied)",
+        "active": 10,
+        "usable": 10,
+        "verified": 10,
+        "refused": 0
+      }
+    },
+    {
+      "at": "2026-12-15T13:21:15.930Z",
+      "kind": "technical",
+      "technical": "FAIL",
+      "file": "out\\antifragile.mp4",
+      "frames": 49892,
+      "expectedFrames": 49892,
+      "decodes": true,
+      "problems": [
+        "A/V sync: the film runs 5.528s longer than its 49892 frames on the composition clock (120 chunk + 9 segment join holds) — the chunk joins are not repaired; captions timed to the source (clean.vtt) would drift by up to 5.528s"
+      ],
+      "media": {
+        "narrationFile": "public\\audio\\antifragile.mastered.m4a",
+        "joinRepair": {
+          "status": "NOT_REPAIRED",
+          "reason": "the audio length does not match the chunk geometry (last chunk leaves -3456 samples; a short last chunk is repaired only up to 3072 samples) — not repaired"
+        },
+        "sync": {
+          "verdict": "FAIL",
+          "startOffsetSec": 0,
+          "endOffsetSec": -0.0293,
+          "endToleranceSec": 0.076,
+          "audioDiscontinuities": 0,
+          "clock": "OFF",
+          "clockToleranceSec": 0.0667,
+          "problems": [
+            "the film runs 5.528s longer than its 49892 frames on the composition clock (120 chunk + 9 segment join holds) — the chunk joins are not repaired; captions timed to the source (clean.vtt) would drift by up to 5.528s"
+          ]
+        },
+        "video": {
+          "packets": 49892,
+          "endSec": 1668.5947,
+          "holds": 129,
+          "chunkHolds": 120,
+          "segmentHolds": 9,
+          "offGridHolds": 0,
+          "stretchSec": 5.528,
+          "stretchPct": 0.332
+        },
+        "audio": {
+          "packets": 78214,
+          "endSec": 1668.5653,
+          "excessOverNarrationSec": 5.565
+        },
+        "joinDropouts": {
+          "status": "DEFECT_REPORTED",
+          "count": 129,
+          "totalSec": 3.415,
+          "maxSec": 0.0445,
+          "filmZeroRuns": 131,
+          "sourceZeroRuns": 2,
+          "first": [
+            13.391,
+            26.773,
+            40.149
+          ]
+        },
+        "loudness": {
+          "integratedLufs": -15.5,
+          "lraLu": 3.6,
+          "samplePeakDbfs": -3.7,
+          "status": "REPORT_ONLY"
+        }
+      },
+      "checkedBy": "c8975244fc1f5c7c02e18fa227d44b6781f81e92",
+      "tools": "c8975244",
+      "pin": "c8975244fc1f"
+    }
+  ]
+}
