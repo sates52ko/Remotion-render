@@ -1,0 +1,273 @@
+{
+ "artDirection": {
+  "stylePack": "denimMonograph",
+  "style": "monochrome graphite drawing with a single bright accent color, precise shading, deep crimson, chartreuse and shell pink color palette",
+  "mood": "slateDenim",
+  "polarity": "dark",
+  "typography": "poppins",
+  "annotationStyle": "circle",
+  "nodeShape": "hex",
+  "layoutGrammar": "swissPoster",
+  "transitionFamily": "editorial",
+  "captionAlign": "left",
+  "captionStyle": "editorialBar",
+  "surfaceFinish": "studioClean",
+  "castMode": "illustrated",
+  "captions": "minimal",
+  "hud": "off",
+  "motionDoctrine": true,
+  "palette": {
+   "bg": "#2A0815",
+   "bgAlt": "#361520",
+   "surface": "#42222D",
+   "surfaceBorder": "#5A3F47",
+   "ink": "#F7E6EA",
+   "muted": "#D1BAC0",
+   "accent": "#B8CB80",
+   "accent2": "#97CCAE",
+   "danger": "#EF6661",
+   "positive": "#62BB78"
+  },
+  "fontDisplay": "\"Space Grotesk\"",
+  "fontBody": "\"Inter\"",
+  "dnaMedium": "graphiteAccent",
+  "dnaTexture": "graphiteSheen",
+  "frame": "fullBleed16x9",
+  "captionArch": "typewriterStrip",
+  "captionRecipe": {
+   "face": "bodyCaps",
+   "size": 38,
+   "block": "shadow",
+   "align": "left",
+   "mark": "outline",
+   "edge": "bottomRule"
+  }
+ },
+ "scenes": {
+  "scene-0": {
+   "device": "hookPoster",
+   "stageMood": "slateDenim",
+   "durationFrames": 177,
+   "spec": {
+    "kicker": "Mayor Hober Mallow",
+    "setup": "No fleet. No battle.",
+    "payoff": "He just waits.",
+    "payoffAt": 147,
+    "beforeImage": "scenes/foundation/ld-kitchen-lit.png",
+    "afterImage": "scenes/foundation/ld-kitchen-dark.png",
+    "beforeLabel": "Gadgets running",
+    "afterLabel": "Gadgets broken",
+    "changeAt": 130,
+    "revealMode": "wipe"
+   }
+  },
+  "scene-5": {
+   "device": "annotatedScene",
+   "stageMood": "slateDenim",
+   "durationFrames": 284,
+   "spec": {
+    "image": "scenes/foundation/c1-trantor-orbit.png",
+    "kenBurns": "pushIn",
+    "markerStyle": "circle",
+    "spotlights": [
+     {
+      "cx": 960,
+      "cy": 540,
+      "rx": 360,
+      "label": "Trantor",
+      "note": "the Imperial capital",
+      "at": 12
+     }
+    ]
+   }
+  },
+  "scene-7": {
+   "device": "cutoutStage",
+   "stageMood": "slateDenim",
+   "durationFrames": 372,
+   "spec": {
+    "backdrop": {
+     "image": "scenes/foundation/ld-courtroom.png",
+     "dim": 0.3,
+     "kenBurns": "pushIn"
+    },
+    "actors": [
+     {
+      "id": "chen",
+      "image": "scenes/foundation/ld-chen.png",
+      "x": 900,
+      "y": 470,
+      "height": 640,
+      "enter": "fade",
+      "at": 10,
+      "action": "leanIn",
+      "actionAt": 160
+     }
+    ],
+    "props": [
+     {
+      "image": "scenes/foundation/c1-iridescent-box.png",
+      "x": 1380,
+      "y": 640,
+      "width": 300,
+      "fromX": 1700,
+      "fromY": 640,
+      "at": 12
+     }
+    ],
+    "banner": {
+     "text": "Linge Chen",
+     "at": 40
+    },
+    "shotScale": "medium",
+    "focus": "chen"
+   }
+  },
+  "scene-15": {
+   "device": "beforeAfterWipe",
+   "stageMood": "cobaltBlueprint",
+   "durationFrames": 264,
+   "spec": {
+    "direction": "diagonal",
+    "wipeAt": 120,
+    "before": {
+     "image": "scenes/foundation/c1-trantor-orbit.png",
+     "label": "Trantor",
+     "headline": "The capital"
+    },
+    "after": {
+     "image": "scenes/foundation/c1-terminus-planet.png",
+     "label": "Terminus",
+     "headline": "The galaxy's rim"
+    }
+   }
+  },
+  "scene-16": {
+   "device": "editorialSpread",
+   "stageMood": "monoclePrint",
+   "durationFrames": 338,
+   "spec": {
+    "image": "scenes/foundation/c1-exile-ships.png",
+    "mediaSide": "right",
+    "kicker": "Their task",
+    "headline": "An Encyclopedia",
+    "points": [
+     {
+      "label": "The sensible view",
+      "detail": "trust the math",
+      "at": 150
+     }
+    ]
+   }
+  },
+  "scene-19": {
+   "device": "comicStrip",
+   "stageMood": "monoclePrint",
+   "durationFrames": 288,
+   "spec": {
+    "layout": "triptych",
+    "panels": [
+     {
+      "title": "Assassination",
+      "image": "scenes/foundation/c1-empty-throne.png",
+      "at": 10
+     },
+     {
+      "title": "Viceregal revolt",
+      "image": "scenes/foundation/c1-revolt-fleet.png",
+      "at": 85
+     },
+     {
+      "title": "Depression",
+      "image": "scenes/foundation/c1-closed-market.png",
+      "at": 160
+     }
+    ]
+   }
+  },
+  "scene-20": {
+   "device": "mechanismChain",
+   "stageMood": "monoclePrint",
+   "durationFrames": 350,
+   "spec": {
+    "variant": "linearChain",
+    "progressiveStep": true,
+    "steps": [
+     {
+      "label": "It explains the trends",
+      "image": "scenes/foundation/c1-galaxy-worlds.png",
+      "at": 10
+     },
+     {
+      "label": "A path with less suffering",
+      "image": "scenes/foundation/c1-curve-short.png",
+      "at": 131
+     },
+     {
+      "label": "So: trust the math",
+      "image": "scenes/foundation/c1-pad-insert.png",
+      "at": 252
+     }
+    ]
+   }
+  },
+  "scene-32": {
+   "device": "chapterInterstitial",
+   "stageMood": "cobaltBlueprint",
+   "durationFrames": 365,
+   "spec": {
+    "variant": "fullBleedMask",
+    "kicker": "Attempt two",
+    "title": "Knowledge will save us",
+    "subtitle": "50 years later",
+    "bridge": true,
+    "image": "scenes/foundation/c1-terminus-city.png",
+    "at": 0
+   }
+  },
+  "scene-46": {
+   "device": "upClose",
+   "stageMood": "monoclePrint",
+   "durationFrames": 192,
+   "spec": {
+    "image": "scenes/foundation/c2-archivists.png",
+    "zoomTarget": {
+     "x": 0.45,
+     "y": 0.5,
+     "scale": 2
+    },
+    "zoomAt": 84,
+    "lensLabel": "Priests of information",
+    "annotation": {
+     "headline": "Keepers of a relic",
+     "detail": "12,000 years to preserve",
+     "side": "right"
+    }
+   }
+  },
+  "scene-186": {
+   "device": "comparisonGrid",
+   "stageMood": "monoclePrint",
+   "durationFrames": 194,
+   "spec": {
+    "layout": "fullBleedSplit",
+    "columns": [
+     {
+      "heading": "Imperial generator",
+      "tag": "six stories",
+      "image": "scenes/foundation/c5-power-hall.png",
+      "highlight": "obsolete",
+      "bullets": []
+     },
+     {
+      "heading": "Foundation generator",
+      "tag": "a walnut",
+      "image": "scenes/foundation/c5-walnut-desk.png",
+      "highlight": "supreme",
+      "bullets": []
+     }
+    ]
+   }
+  }
+ }
+}
